@@ -73,3 +73,11 @@ This library can already be used and will continue to grow. The expected feature
 
  * (-) Support for runtime look-and-feel switches for bundled feedback implementations;
  * (-) Easily pluggable to some other validation frameworks like Commons Validator framework from Jakarta, etc.
+
+# Downloads
+
+The main site is hosted on GitHub: [http://padrig64.github.com/ValidationFramework/](http://padrig64.github.com/ValidationFramework/)
+
+The source code is also hosted on GitHub: [https://github.com/padrig64/ValidationFramework/](https://github.com/padrig64/ValidationFramework/)
+
+Maven artifacts will soon be available on Maven Central.
