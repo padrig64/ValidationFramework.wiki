@@ -2,13 +2,14 @@
 
 # Description
 
-The ValidationFramework is a set of base classes, interfaces and utilities to help in implementing full-featured validation. Although it is mainly targeted for validation of user input, it can be applied to other domains as well.
+The ValidationFramework is a set of base classes, interfaces and utilities to help in implementing full-featured validation in Java. Although it is mainly targeted for validation of user input, it can be applied to other domains as well.
 
-The ValidationFramework is provides facilities to implement the validation process from the moment it is triggered, till the processing the of the validation result(s). It is based on the following four concepts:
+The ValidationFramework provides facilities to implement the complete validation process from the moment it is triggered, till the processing of the validation result(s). It is based on the following four concepts:
+
  1. Triggers: they trigger the whole validation process (for instance, whenever the user presses a key, whenever some data needs to be stored in a database, etc.);
  1. Data Providers: they read, gather and provide the data to be validated whenever the validation process is triggered (for instance, reading a value from an input field, retrieving some data from a database, etc.);
- 1. Rules: they validate the data provided by the data providers (for instance, checking the length of a string, checking that some data is of a specific type, checking that a value is within a specific range, etc.) and produce validation results (for instance, string too long, value valid, value invalid, value out of range, XML not matching XSD, etc.);
- 1. Result Handlers: they perform some action based on the validation results produced by the rules (for instance, giving feedback to the user by showing an error to the user, enabling/disabling some components, logging, connecting to a server, etc.).
+ 1. Rules: they validate the data provided by the data providers (for instance, checking the length of a string, checking that some data is of a specific type, checking that a value is within a specific range, checking that an XML string matches an XSD schema, etc.) and produce validation results (for instance, string too long, value valid, value invalid, value out of range, parse error at a specific line, etc.);
+ 1. Result Handlers: they perform some action based on the validation results produced by the rules (for instance, giving feedback to the user by showing an error dialog, enabling/disabling some components, logging errors, connecting to a server, etc.).
 
 It is provided under the [Simplified BSD License (2-clause)](https://raw.github.com/padrig64/ValidationFramework/master/LICENSE.txt).
 
@@ -17,13 +18,14 @@ It is provided under the [Simplified BSD License (2-clause)](https://raw.github.
 Most of the Java validation frameworks and engines available on the internet have at least one of the following issues:
  * They are very simple to use, but not flexible enough: their limit is quickly reached;
  * They are very flexible, but become very complex to use: they require a lot of configuration and/or code to be written to achieve goals;
- * They are not free and/or open-source, or their license is not permissive enough, making it hard to integrate with other projects and to use in commercial products.
+ * They do not cover the whole process of validation, from the moment it is triggered till the end processing of the results;
+ * They are not free and/or open-source, or their license is not permissive enough to integrate with other projects and to be used in commercial products.
 
-The ValidationFramework is meant to overcome these issues. The ultimate goal is to be very flexible, yet very easy to use and ready to use, to remain free and to have a very permissive license.
+The ValidationFramework is meant to overcome all these issues. The ultimate goal is to be very flexible, and yet very easy and ready to use, to cover the whole validation process from A to Z, and to be provided under a permissive license.
 
 # Features
 
-This library is still in development and will continue growing. The following features below are expected. Items marked with (v) are already implemented and are part of the framework. Items marked with (~) are partially implemented in the framework. Items marked with (-) are yet to be implemented but will be part of the framework. But this does not mean that they cannot be achieved using this framework.
+This library can already be used and will continue to grow. The expected features are given in the list below. Items marked with (v) are already implemented and are part of the framework. Items marked with (~) are partially implemented in the framework. Items marked with (-) are yet to be implemented but will be part of the framework in the future. But this does not mean that they cannot be achieved using this framework.
 
 **Input validation**
 
