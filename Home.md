@@ -1,5 +1,15 @@
 -
 
+# Goal
+
+Most of the Java validation frameworks and engines available on the internet have at least one of the following issues:
+ * They are very simple to use, but not flexible enough: their limit is quickly reached;
+ * They are very flexible, but become very complex to use: they require a lot of configuration and/or code to be written to achieve goals;
+ * They do not cover the whole process of validation, from the moment it is triggered till the end processing of the results;
+ * They are not free and/or open-source, or their license is not permissive enough to integrate with other projects and to be used in commercial products.
+
+The ValidationFramework is meant to overcome all these issues. The ultimate goal is to be very flexible, and yet very easy and ready to use, to cover the whole validation process from A to Z, and to be provided under a permissive license.
+
 # Description
 
 The ValidationFramework is a set of base classes, interfaces and utilities to help in implementing full-featured validation in Java. Although it is mainly targeted for validation of user input, it can be applied to other domains as well.
@@ -12,13 +22,3 @@ The ValidationFramework provides facilities to implement the complete validation
  1. Result Handlers: they perform some action based on the validation results produced by the rules (for instance, giving feedback to the user by showing an error dialog, enabling/disabling some components, logging errors, connecting to a server, etc.).
 
 The ValidationFramework is provided under the [Simplified BSD License (2-clause)](https://raw.github.com/padrig64/ValidationFramework/master/LICENSE.txt).
-
-# Goal
-
-Most of the Java validation frameworks and engines available on the internet have at least one of the following issues:
- * They are very simple to use, but not flexible enough: their limit is quickly reached;
- * They are very flexible, but become very complex to use: they require a lot of configuration and/or code to be written to achieve goals;
- * They do not cover the whole process of validation, from the moment it is triggered till the end processing of the results;
- * They are not free and/or open-source, or their license is not permissive enough to integrate with other projects and to be used in commercial products.
-
-The ValidationFramework is meant to overcome all these issues. The ultimate goal is to be very flexible, and yet very easy and ready to use, to cover the whole validation process from A to Z, and to be provided under a permissive license.
