@@ -2,7 +2,7 @@
 
 # Goal
 
-Most of the Java validation frameworks and engines available on the internet have at least one of the following issues:
+Most of the Java validation frameworks and engines available on the internet suffer from one or more of the following issues:
  * They are very simple to use, but not flexible enough: their limit is quickly reached;
  * They are very flexible, but become very complex to use: they require a lot of configuration and/or code to be written to achieve goals;
  * They do not cover the whole process of validation, from the moment it is triggered till the end processing of the results;
