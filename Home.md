@@ -1,8 +1,10 @@
+***
+
 # Description
 
 The Validation Framework is a set of base classes, interfaces and utilities to help in implementing full-featured input validation: from the validation triggers to the resulting feedback and assistance to the user.
 
-# Why
+# Goal
 
 TODO
 
