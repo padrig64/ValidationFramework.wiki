@@ -1,6 +1,6 @@
-# Features
+The ValidationFramework can already be used and will continue to grow. The expected features are given in the list below.
 
-This library can already be used and will continue to grow. The expected features are given in the list below. Items marked with (v) are already implemented and are part of the framework. Items marked with (~) are partially implemented in the framework. Items marked with (-) are yet to be implemented but will be part of the framework in the future. But this does not mean that they cannot be achieved using this framework.
+Items marked with (v) are already implemented and are part of the framework. Items marked with (~) are partially implemented in the framework. Items marked with (-) are yet to be implemented but will be part of the framework in the future. But this does not mean that they cannot be achieved using this framework.
 
 **Input validation**
 
