@@ -23,9 +23,9 @@ The ValidationFramework provides facilities to implement the complete validation
 
 # Project details
 
-* HOWTO
-* Architecture
-* Project access
+* [HOWTOs](https://github.com/padrig64/ValidationFramework/wiki/Howtos)
+* [Architecture](https://github.com/padrig64/ValidationFramework/wiki/Architecture)
+* [Project access](https://github.com/padrig64/ValidationFramework/wiki/Project-access)
 
 # License
 
