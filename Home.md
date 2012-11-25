@@ -8,10 +8,7 @@ TODO
 
 # Features
 
-This library is still in development and will continue growing. The following features are expected.
-
-(v) are already implemented
-( ) are yet to be implemented
+This library is still in development and will continue growing. The following features below are expected. Items marked with (v) are already implemented and are part of the framework. Items marked with ( ) are yet to be implemented but will be part of the framework. But this does not mean that they cannot be achieved using this framework.
 
 **Input validation**
 
@@ -57,5 +54,4 @@ This library is still in development and will continue growing. The following fe
 
 **Misc**
 
- * ( ) Support for runtime look-and-feel switches for bundled feedback implementations;
- * ( ) Easily pluggable to some other validation frameworks like Commons Validator framework from Jakarta, etc.
+ * ( ) Support for runtime look-and-feel switches for bundled feedback implementations;- * ( ) Easily pluggable to some other validation frameworks like Commons Validator framework from Jakarta, etc.
