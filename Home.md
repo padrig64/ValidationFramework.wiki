@@ -44,14 +44,15 @@ This library is still in development and will continue growing. The following fe
  * (v) Allow validation not only for GUI components through pluggable architecture (however, GUI validation is the focus of the framework);
  * (v) Flexibility of use (one validator for the whole application, or one validator per input component, or whatever);
  * (v) Ease of use (for the programmer), possibly through a simple DSL;
- * ( ) Extended DSL for even more convenient use;
- * (v) Allow to plug custom rules (of course);
- * (v) Allow to plug custom feedbacks;
- * (v) Allow to plug custom decorations;
- * (v) Allow to plug custom validation/feedback algorithms;
- * ( ) Set the validation to a certain state (for example, forcing invalidation and/or its feedback);
- * ( ) Anything useful you can imagine.
+ * (-) Extended DSL for even more convenient use;
+ * (+) Allow to plug custom rules (of course);
+ * (+) Allow to plug custom feedbacks;
+ * (+) Allow to plug custom decorations;
+ * (+) Allow to plug custom validation/feedback algorithms;
+ * (-) Set the validation to a certain state (for example, forcing invalidation and/or its feedback);
+ * (-) Anything useful you can imagine.
 
 **Misc**
 
- * ( ) Support for runtime look-and-feel switches for bundled feedback implementations;- * ( ) Easily pluggable to some other validation frameworks like Commons Validator framework from Jakarta, etc.
+ * (-) Support for runtime look-and-feel switches for bundled feedback implementations;
+ * (-) Easily pluggable to some other validation frameworks like Commons Validator framework from Jakarta, etc.
