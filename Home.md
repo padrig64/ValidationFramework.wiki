@@ -22,11 +22,3 @@ Most of the Java validation frameworks and engines available on the internet hav
  * They are not free and/or open-source, or their license is not permissive enough to integrate with other projects and to be used in commercial products.
 
 The ValidationFramework is meant to overcome all these issues. The ultimate goal is to be very flexible, and yet very easy and ready to use, to cover the whole validation process from A to Z, and to be provided under a permissive license.
-
-# Downloads
-
-The main site is hosted on GitHub: [http://padrig64.github.com/ValidationFramework/](http://padrig64.github.com/ValidationFramework/)
-
-The source code is also hosted on GitHub: [https://github.com/padrig64/ValidationFramework/](https://github.com/padrig64/ValidationFramework/)
-
-Maven artifacts will soon be available on Maven Central.
