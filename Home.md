@@ -10,6 +10,8 @@ The ValidationFramework is provides facilities to implement the validation proce
  1. Rules: they validate the data provided by the data providers (for instance, checking the length of a string, checking that some data is of a specific type, checking that a value is within a specific range, etc.) and produce validation results (for instance, string too long, value valid, value invalid, value out of range, XML not matching XSD, etc.);
  1. Result Handlers: they perform some action based on the validation results produced by the rules (for instance, giving feedback to the user by showing an error to the user, enabling/disabling some components, logging, connecting to a server, etc.).
 
+It is provided under the [Simplified BSD License (2-clause)](https://raw.github.com/padrig64/ValidationFramework/master/LICENSE.txt).
+
 # Goal
 
 Most of the Java validation frameworks and engines available on the internet have at least one of the following issues:
@@ -63,7 +65,7 @@ This library is still in development and will continue growing. The following fe
  * (v) Allow to plug custom validation/feedback algorithms;
  * (V) Consistent implementation of input validation throughout a whole application;
  * (-) Set the validation to a certain state (for example, forcing invalidation and/or its feedback);
- * (-) Anything useful you can imagine.
+ * (~) Anything useful you can imagine.
 
 **Misc**
 
