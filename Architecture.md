@@ -11,28 +11,6 @@ Other artifacts will be added in the future, for instance, layers to support com
 
 # Packages
 
-The ValidationFramework has the following basic package structure:
-* validationframework
-** api
-*** trigger
-*** dataprovider
-*** rule
-*** resulthandler
-*** validator
-** base
-*** trigger
-*** dataprovider
-*** rule
-*** resulthandler
-*** validator
-** swing
-*** trigger
-*** dataprovider
-*** rule
-*** resulthandler
-
-It is encourage for
-
 TODO
 
 # Core classes
