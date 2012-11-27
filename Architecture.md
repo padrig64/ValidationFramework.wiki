@@ -10,9 +10,10 @@ The ValidationFramework currently provides the following Maven artifacts:
 Other artifacts will be added in the future, for instance, layers to support components from the JIDE and SwingX library, layers to support JavaFX, etc.
 
 # Packages
+TODO
 
 # Core classes
+TODO
 
 # Swing support classes
-
-# JavaFX support classes
+TODO
