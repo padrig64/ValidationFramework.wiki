@@ -23,8 +23,9 @@ The ValidationFramework provides facilities to implement the complete validation
 
 # Documentation
 
-* [HOWTOs](https://github.com/padrig64/ValidationFramework/wiki/Howtos)
+* [Getting started](https://github.com/padrig64/ValidationFramework/wiki/Howtos)
 * [Architecture](https://github.com/padrig64/ValidationFramework/wiki/Architecture)
+* [HOWTOs](https://github.com/padrig64/ValidationFramework/wiki/Howtos)
 * Online Javadoc: coming soon... (see Javadoc comments in [source code](https://github.com/padrig64/ValidationFramework/))
 
 # Project access
