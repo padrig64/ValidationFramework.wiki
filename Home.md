@@ -2,13 +2,13 @@
 
 # Goal
 
-Most of Java validation frameworks and engines available on the internet suffer from one or more of the following issues:
+Most of Java validation frameworks and engines available on the internet suffer from at least one of the following issues:
  * they are very simple to use, but not flexible enough: their limit is quickly reached;
  * they are very flexible, but tend to be complex to use: they require a lot of configuration and/or code to be written to achieve goals;
  * they do not cover the whole process of validation, from the moment it is triggered till the end processing of the results;
  * they are not free and/or open-source, or their license is not permissive enough to integrate with other projects and to be used in commercial products.
 
-The ValidationFramework is meant to overcome all these issues. The ultimate goal is to be very flexible, and yet very easy and ready to use, to cover the whole validation process from A to Z, and to be provided under a permissive license.
+The ValidationFramework is meant to overcome all these issues. The ultimate goal is to be very flexible, and yet very easy and ready to use, to cover the whole validation process from A to Z, and to be available under a permissive license.
 
 # Description
 
@@ -21,10 +21,11 @@ The ValidationFramework provides facilities to implement the complete validation
  1. Rules: they validate the data provided by the data providers (for instance, checking the length of a string, checking that some data is of a specific type, checking that a value is within a specific range, checking that an XML string matches an XSD schema, etc.) and produce validation results (for instance, string too long, value valid, value invalid, value out of range, parse error at a specific line, etc.);
  1. Result Handlers: they perform some action based on the validation results produced by the rules (for instance, giving feedback to the user by showing an error dialog, enabling/disabling some components, logging errors, connecting to a server, etc.).
 
-# Project details
+# Documentation
 
 * [HOWTOs](https://github.com/padrig64/ValidationFramework/wiki/Howtos)
 * [Architecture](https://github.com/padrig64/ValidationFramework/wiki/Architecture)
+* Online Javadoc: coming soon... (see Javadoc comments in [source code](https://github.com/padrig64/ValidationFramework/))
 
 # Project access
 
