@@ -9,11 +9,13 @@ The ValidationFramework currently provides the following Maven artifacts:
 
 Other artifacts will be added in the future, for instance, a layer to support components from the JIDE and SwingX library (artifact **validationframework-swingx**), a layer to support JavaFX (artifact **validationframework-javafx**), etc.
 
-# Packages
+# Main packages
 
-* **validationframework.api**: 
-* **validationframework.core**:
-* **validationframework.swing**:
+* **validationframework.api**: Package containing all the base interfaces used and proposed by the framework. These interfaces are used to define triggers, data providers, rules, result handlers and basic validators connecting everything together.
+* **validationframework.core**: Package containing some base implementations of the interfaces from the **api** package. Abstract implementations, default simple rules validating string input, boolean results manipulation, etc. are examples of package contents.
+* **validationframework.swing**: Packaging containing implementations related to AWT/Swing. Triggers based on Swing components, data providers retrieving the data from component models, result handlers based on component decoration, etc., are examples of package contents.
+
+Please refer to the Javadoc for further package decomposition and documentation.
 
 # Core classes
 TODO
