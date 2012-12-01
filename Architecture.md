@@ -7,7 +7,7 @@ The ValidationFramework currently provides the following Maven artifacts:
 * **validationframework-swing**: this artifact is a layer built on top of the core and provides support of AWT/Swing by providing a specific implementation of triggers, data providers, rules and result handlers. Default sets of triggers based on components events (model change, focus loss, etc.), data providers retrieving the data from the components (model value, input text, etc.), rules depending on component formatters, and result handlers based on component decorations are provided.
 * **validationframework-experimental**: this artifact some experimental implementations and utility classes that may one day be part of the validationframework-core or validationframework-swing artifacts. The classes of this artifact are not yet stable and their use is discouraged, unless you know what you are doing.
 
-Other artifacts will be added in the future, for instance, a layer to support components from the JIDE and SwingX library (**validationframework-swingx**), a layer to support JavaFX (**validationframework-javafx**), etc.
+Other artifacts will be added in the future, for instance, a layer to support components from the JIDE and SwingX library ( **validationframework-swingx** ), a layer to support JavaFX ( **validationframework-javafx** ), etc.
 
 # Packages
 
