@@ -21,8 +21,9 @@ Please refer to the Javadoc for further package decomposition and documentation.
 
 ## Triggers
 
-![Triggers](http://yuml.me/diagram/scruffy/class/[Trigger{bg:green}]^-.-[AbstractTrigger{bg:lightblue}],
-[AbstractTrigger]^-[ManualTrigger{bg:lightblue}])
+![Triggers](http://yuml.me/diagram/scruffy/class/[Trigger{bg:palegreen}]^-.-[AbstractTrigger{bg:lightblue}], [AbstractTrigger]^-[ManualTrigger{bg:lightblue}], [AbstractTrigger]^-[ComponentPropertyChangeTrigger{bg:orange}], [Disposable]^-.-[ComponentPropertyChangeTrigger],
+[AbstractTrigger]^-[JButtonActionTrigger{bg:orange}], [Disposable]^-.-[JButtonActionTrigger],
+[AbstractTrigger]^-[JCheckBoxModelChangedTrigger{bg:orange}], [Disposable]^-.-[JCheckBoxModelChangedTrigger])
 
 ## Data providers
 TODO
