@@ -19,7 +19,21 @@ Please refer to the Javadoc for further package decomposition and documentation.
 
 # Core classes
 
-![Test](http://yuml.me/diagram/scruffy/class/[Customer]1-0..*[Address])
+## Triggers
+
+![Triggers](http://yuml.me/diagram/scruffy/class/[Trigger{bg:green}]^-.-[AbstractTrigger{bg:lightblue}],
+[AbstractTrigger]^-[ManualTrigger{bg:lightblue}])
+
+## Data providers
+TODO
+
+## Rules
+TODO
+
+## Result handlers
+TODO
+
+## Validators
 TODO
 
 # Swing support classes
