@@ -19,7 +19,7 @@ Please refer to the Javadoc for further package decomposition and documentation.
 
 # Core classes
 
-
+![Test](http://yuml.me/diagram/scruffy/class/[Customer]1-0..*[Address])
 TODO
 
 # Swing support classes
