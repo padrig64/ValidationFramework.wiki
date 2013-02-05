@@ -25,6 +25,13 @@ Please refer to the Javadoc for further package decomposition and documentation.
 [AbstractTrigger]^-[JButtonActionTrigger{bg:orange}], [Disposable]^-.-[JButtonActionTrigger],
 [AbstractTrigger]^-[JCheckBoxModelChangedTrigger{bg:orange}], [Disposable]^-.-[JCheckBoxModelChangedTrigger])
 
+Trigger
+  | _ _ AbstractTrigger
+           |____ ManualTrigger
+           |____ ComponentPropertyChangeTrigger
+           |____ JButtonActionTrigger
+           |____ JCheckBoxModelChangedTrigger
+
 ## Data providers
 TODO
 
