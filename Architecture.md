@@ -20,7 +20,7 @@ Please refer to the Javadoc for further package decomposition and documentation.
 # Core classes
 
 ## Triggers
-[[images/Triggers.png|Triggers class diagram]]
+[[images/CoreTriggers.class.png|Core triggers class diagram]]
 
 ## Data providers
 TODO
@@ -35,4 +35,15 @@ TODO
 TODO
 
 # Swing support classes
+
+## Triggers
+[[images/CoreTriggers.class.png|Core triggers class diagram]]
+
+## Data providers
+TODO
+
+## Rules
+TODO
+
+## Result handlers
 TODO
