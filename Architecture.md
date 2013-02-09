@@ -20,7 +20,7 @@ Please refer to the Javadoc for further package decomposition and documentation.
 # Core classes
 
 ## Triggers
-TODO
+[[images/Triggers.png|Triggers class diagram]]
 
 ## Data providers
 TODO
