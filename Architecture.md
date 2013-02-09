@@ -23,7 +23,7 @@ Please refer to the Javadoc for further package decomposition and documentation.
 [[images/CoreTriggers.class.png|Core triggers class diagram]]
 
 ## Data providers
-TODO
+[[images/CoreDataProviders.class.png|Core data providers class diagram]]
 
 ## Rules
 TODO
