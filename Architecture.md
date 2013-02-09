@@ -37,7 +37,7 @@ TODO
 # Swing support classes
 
 ## Triggers
-[[images/CoreTriggers.class.png|Core triggers class diagram]]
+[[images/SwingTriggers.class.png|Swing triggers class diagram]]
 
 ## Data providers
 TODO
