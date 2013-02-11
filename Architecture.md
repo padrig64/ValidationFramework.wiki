@@ -40,7 +40,7 @@ TODO
 [[images/SwingTriggers.class.png|Swing triggers class diagram]]
 
 ## Data providers
-TODO
+[[images/SwingDataProviders.class.png|Swing data providers class diagram]]
 
 ## Rules
 TODO
