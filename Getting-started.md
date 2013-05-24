@@ -8,7 +8,7 @@ Here is a list of all triggers available:
 
 Component type      | Trigger class                             | Description
 --------------------|-------------------------------------------|-------------------------------------------
--                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent().
+-                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent()
 Component           | ComponentPropertyChangeTrigger            | Triggered whenever any of the specified component property is changed
 JComponent          | JComponentFocusGainedTrigger              | Triggered whenever the component gains the focus
 JComponent          | JComponentFocusLostTrigger                | Triggered whenever the component loses the focus
