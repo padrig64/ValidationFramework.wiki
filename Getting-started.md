@@ -4,9 +4,9 @@ TODO
 
 ## Triggers
 
-Component           | Trigger class                             | Description
+Component type      | Trigger class                             | Description
 --------------------|-------------------------------------------|-------------------------------------------
-Manual              | ManualTrigger                             | Triggered upon call to fireTriggerEvent().
+-                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent().
 Component           | ComponentPropertyChangeTrigger            |
 JComponent          | JComponentFocusGainedTrigger              |
 JComponent          | JComponentFocusLostTrigger                |
