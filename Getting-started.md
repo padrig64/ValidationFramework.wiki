@@ -9,35 +9,35 @@ Here is a list of all triggers available:
 Component type      | Trigger class                             | Description
 --------------------|-------------------------------------------|-------------------------------------------
 -                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent().
-Component           | ComponentPropertyChangeTrigger            |
-JComponent          | JComponentFocusGainedTrigger              |
-JComponent          | JComponentFocusLostTrigger                |
-JButton             | JButtonActionTrigger                      |
-JCheckBox           | JCheckBoxModelChangedTrigger              |
-JComboBox           | JComboBoxCanceledTrigger                  |
-JComboBox           | JComboBoxClosedTrigger                    |
-JComboBox           | JComboBoxModelChangedTrigger              |
-JComboBox           | JComboBoxOpenedTrigger                    |
-JEditorPane         | JEditorPaneDocumentChangedTrigger         |
-JFormattedTextField | JFormattedTextFieldDocumentChangedTrigger |
-JFormattedTextField | JFormattedTextFieldFocusGainedTrigger     |
-JFormattedTextField | JFormattedTextFieldFocusLostTrigger       |
-JList               | JListModelChangedTrigger                  |
-JList               | JListSelectionChangedTrigger              |
-JPasswordField      | JPasswordFieldDocumentChangedTrigger      |
-JRadioButton        | JRadioButtonModelChangedTrigger           |
-JSlider             | JSliderModelChangedTrigger                |
-JSpinner            | JSpinnerEditorModelChangedTrigger         |
-JSpinner            | JSpinnerModelChangedTrigger               |
-JTable              | JTableComboBoxEditorModelChangedTrigger   |
-JTable              | JTableTextEditorModelChangedTrigger       |
-JTextArea           | JTextAreaDocumentChangedTrigger           |
-JTextComponent      | JTextComponentDocumentChangedTrigger      |
-JTextField          | JTextFieldDocumentChangedTrigger          |
-JTextField          | JTextFieldFocusGainedTrigger              |
-JTextField          | JTextFieldFocusLostTrigger                |
-JTextPane           | JTextPaneDocumentChangedTrigger           |
-JToggleButton       | JToggleButtonModelChangedTrigger          |
+Component           | ComponentPropertyChangeTrigger            | Triggered whenever any of the specified component property is changed
+JComponent          | JComponentFocusGainedTrigger              | Triggered whenever the component gains the focus
+JComponent          | JComponentFocusLostTrigger                | Triggered whenever the component loses the focus
+JButton             | JButtonActionTrigger                      | Triggered whenever the button is actioned
+JCheckBox           | JCheckBoxModelChangedTrigger              | Same as JToggleButtonModelChangedTrigger and provided for convenience
+JComboBox           | JComboBoxCanceledTrigger                  | Triggered whenever the combobox is closed by cancelation
+JComboBox           | JComboBoxClosedTrigger                    | Triggered whenever the combobox is closed without cancelation
+JComboBox           | JComboBoxModelChangedTrigger              | Triggered whenever the combobox value changes
+JComboBox           | JComboBoxOpenedTrigger                    | Triggered whenever the combobox is opened
+JEditorPane         | JEditorPaneDocumentChangedTrigger         | Same as JTextComponentDocumentChangedTrigger and provided for convenience
+JFormattedTextField | JFormattedTextFieldDocumentChangedTrigger | Same as JTextComponentDocumentChangedTrigger and provided for convenience
+JFormattedTextField | JFormattedTextFieldFocusGainedTrigger     | Same as JComponentFocusGainedTrigger and provided for convenience
+JFormattedTextField | JFormattedTextFieldFocusLostTrigger       | Same as JComponentFocusLostTrigger and provided for convenience
+JList               | JListModelChangedTrigger                  | Triggered whenever the content of the list changes
+JList               | JListSelectionChangedTrigger              | Triggered whenever the selection in the list changes
+JPasswordField      | JPasswordFieldDocumentChangedTrigger      | Same as JTextComponentDocumentChangedTrigger and provided for convenience
+JRadioButton        | JRadioButtonModelChangedTrigger           | Same as JToggleButtonModelChangedTrigger and provided for convenience
+JSlider             | JSliderModelChangedTrigger                | Triggered whenever the slider value changes
+JSpinner            | JSpinnerEditorModelChangedTrigger         | Triggered whenever the content of the text editor in the spinner changes
+JSpinner            | JSpinnerModelChangedTrigger               | Triggered whenever the value of the spinner changes
+JTable              | JTableComboBoxEditorModelChangedTrigger   | Triggered whenever the value of combobox editor for a specified cell in the table changes
+JTable              | JTableTextEditorModelChangedTrigger       | Triggered whenever the content of the text editor for a specified cell in the table changes
+JTextArea           | JTextAreaDocumentChangedTrigger           | Same as JTextComponentDocumentChangedTrigger and provided for convenience
+JTextComponent      | JTextComponentDocumentChangedTrigger      | Triggered whenever the content of the text component changes
+JTextField          | JTextFieldDocumentChangedTrigger          | Same as JTextComponentDocumentChangedTrigger and provided for convenience
+JTextField          | JTextFieldFocusGainedTrigger              | Same as JComponentFocusGainedTrigger and provided for convenience
+JTextField          | JTextFieldFocusLostTrigger                | Same as JComponentFocusLostTrigger and provided for convenience
+JTextPane           | JTextPaneDocumentChangedTrigger           | Same as JTextComponentDocumentChangedTrigger and provided for convenience
+JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered whenever the toggle button is selected/de-selected
 
 ## Data providers
 
