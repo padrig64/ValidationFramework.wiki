@@ -39,6 +39,18 @@ JToggleButton       | JToggleButtonModelChangedTrigger          |
 
 ## Data providers
 
+Component type | Data provider class | Description
+---------------|---------------------|------------
+
+TODO
+
 ## Rules
 
+Component type | Rule class | Description
+---------------|------------|------------
+
+TODO
+
 ## Result handlers
+
+TODO
