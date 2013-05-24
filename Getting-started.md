@@ -4,6 +4,8 @@ TODO
 
 ## Triggers
 
+Here is a list of all triggers available:
+
 Component type      | Trigger class                             | Description
 --------------------|-------------------------------------------|-------------------------------------------
 -                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent().
@@ -39,6 +41,8 @@ JToggleButton       | JToggleButtonModelChangedTrigger          |
 
 ## Data providers
 
+Here is a list of all data providers available:
+
 Component type | Data provider class | Description
 ---------------|---------------------|------------
 
@@ -46,11 +50,15 @@ TODO
 
 ## Rules
 
+Here is a list of all rules available:
+
 Component type | Rule class | Description
 ---------------|------------|------------
 
 TODO
 
 ## Result handlers
+
+Here is a list of all result handlers available:
 
 TODO
