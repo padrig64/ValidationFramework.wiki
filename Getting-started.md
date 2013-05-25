@@ -124,6 +124,7 @@ TabIconBooleanFeedback                    | Boolean |
 ## Transformers
 
 Here is a list of all concrete transformers available in the validationframework-core module:
+
 Transformer          | Input                 | Output  | Description
 ---------------------|-----------------------|---------|------------
 AndBooleanAggregator | Collection\<Boolean\> | Boolean | Performs the AND operation on all input booleans of the collection
