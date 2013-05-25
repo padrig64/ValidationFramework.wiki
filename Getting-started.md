@@ -4,11 +4,12 @@ TODO
 
 ## Triggers
 
-Here is a list of all triggers available in the validationframework-core and validationframework-swing modules:
+Here is a list of all concrete triggers available in the validationframework-core and validationframework-swing modules:
 
 Component           | Trigger                                   | Description
 --------------------|-------------------------------------------|---------------------------------------------
 -                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent()
+-                   | ResultCollector                           | Triggered whenever it processes the result of another validator
 Component           | ComponentPropertyChangeTrigger            | Triggered whenever any of the specified component property is changed
 JComponent          | JComponentFocusGainedTrigger              | Triggered whenever the component gains the focus
 JComponent          | JComponentFocusLostTrigger                | Triggered whenever the component loses the focus
@@ -41,10 +42,11 @@ JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered when
 
 ## Data providers
 
-Here is a list of all data providers available in the validationframework-core and validationframework-swing modules:
+Here is a list of all concrete data providers available in the validationframework-core and validationframework-swing modules:
 
 Component           | Data provider                             | Output              | Description
 --------------------|-------------------------------------------|---------------------|-----------------------
+-                   | ResultCollector                           | <RHI>               | Gets the result of another validator
 ButtonGroup         | ButtonGroupSelectedIndexProvider          | Integer             | Gets the index of the selected checkbox, radio button or toggle button in the button group
 ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | ButtonModel         | Gets the model of the selected checkbox, radio button or toggle button in the button group
 JCheckBox           | JCheckBoxValueProvider                    | Boolean             | Same as JToggleButtonValueProvider and provided for convenience 
@@ -76,7 +78,7 @@ JToggleButton       | JToggleButtonValueProvider                | Boolean       
 
 ## Rules
 
-Here is a list of all rules available:
+Here is a list of all concrete rules available in the validationframework-core and validationframework-swing modules:
 
 Rule                                 | Input               | Output  | Description
 -------------------------------------|---------------------|---------|------------
@@ -102,11 +104,19 @@ StringLengthLessThanRule             | String              | Boolean |
 StringRegexRule                      | String              | Boolean |
 TransformerRule                      | <RI>                | <RO>    |
 
- 
-TODO
-
 ## Result handlers
 
-Here is a list of all result handlers available:
+Here is a list of all concrete result handlers available in the validationframework-core and validationframework-swing modules:
 
-TODO
+Result handler                            | Input   | Description
+------------------------------------------|---------|------------
+CellIconBooleanFeedback                   | Boolean |
+ComponentDisablingBooleanResultHandler    | Boolean |
+ComponentEnablingBooleanResultHandler     | Boolean |
+ComponentInvisibilityBooleanResultHandler | Boolean |
+ComponentVisibilityBooleanResultHandler   | Boolean |
+CompositeResultHandler                    | <RHI>   |
+IconBooleanFeedback                       | Boolean |
+PrintStreamResultHandler                  | <RHI>   |
+ResultCollector                           | <RHI>   |
+TabIconBooleanFeedback                    | Boolean |
