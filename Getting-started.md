@@ -78,9 +78,31 @@ JToggleButton       | JToggleButtonValueProvider                | Boolean       
 
 Here is a list of all rules available:
 
-Component | Rule | Description
-----------|------|------------
+Rule                                 | Input               | Output  | Description
+-------------------------------------|---------------------|---------|------------
+AggregationRule                      | Collection<RI>      | <RO>    |
+AndBooleanRule                       | Collection<Boolean> | Boolean | 
+AndCompositeBooleanRule              | <RI>                | Boolean |
+JFormattedTextFieldFormatterRule     | String              | Boolean |
+JSpinnerFormatterRule                | String              | Boolean |
+NotNullBooleanRule                   | Object              | Boolean |
+NullBooleanRule                      | Object              | Boolean |
+NumberEqualToRule                    | Number              | Boolean |
+NumberGreaterThanOrEqualToRule       | Number              | Boolean |
+NumberGreaterThanRule                | Number              | Boolean |
+NumberLessThanOrEqualToRule          | Number              | Boolean |
+NumberLessThanRule                   | Number              | Boolean |
+OrBooleanRule                        | Collection<Boolean> | Boolean |
+OrCompositeBooleanRule               | <RI>                | Boolean |
+StringLengthEqualToRule              | String              | Boolean |
+StringLengthGreaterThanOrEqualToRule | String              | Boolean |
+StringLengthGreaterThanRule          | String              | Boolean |
+StringLengthLessThanOrEqualToRule    | String              | Boolean |
+StringLengthLessThanRule             | String              | Boolean |
+StringRegexRule                      | String              | Boolean |
+TransformerRule                      | <RI>                | <RO>    |
 
+ 
 TODO
 
 ## Result handlers
