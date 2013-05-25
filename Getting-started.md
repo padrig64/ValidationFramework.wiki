@@ -46,7 +46,7 @@ Here is a list of all concrete data providers available in the validationframewo
 
 Component           | Data provider                             | Output              | Description
 --------------------|-------------------------------------------|---------------------|-----------------------
--                   | ResultCollector                           | <RHI>               | Gets the result of another validator
+-                   | ResultCollector                           | \<RHI\>             | Gets the result of another validator
 ButtonGroup         | ButtonGroupSelectedIndexProvider          | Integer             | Gets the index of the selected checkbox, radio button or toggle button in the button group
 ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | ButtonModel         | Gets the model of the selected checkbox, radio button or toggle button in the button group
 JCheckBox           | JCheckBoxValueProvider                    | Boolean             | Same as JToggleButtonValueProvider and provided for convenience 
@@ -65,7 +65,7 @@ JRadioButton        | JRadioButtonValueProvider                 | Boolean       
 JSlider             | JSliderValueProvider                      | Integer             |
 JSpinner            | JSpinnerEditorTextProvider                | String              |
 JSpinner            | JSpinnerEditorValueProvider               | Object              |
-JSpinner            | JSpinnerModelValueProvider                | <DPO>               |
+JSpinner            | JSpinnerModelValueProvider                | \<DPO\>             |
 JTable              | JTableComboBoxEditorSelectedIndexProvider | Integer             |
 JTable              | JTableComboBoxEditorSelectedValueProvider | Object              |
 JTable              | JTableTextEditorTextProvider              | String              |
@@ -82,7 +82,7 @@ Here is a list of all concrete rules available in the validationframework-core a
 
 Rule                                 | Input               | Output  | Description
 -------------------------------------|---------------------|---------|------------
-AggregationRule                      | Collection<RI>      | <RO>    |
+AggregationRule                      | Collection<RI>      | \<RO\>  |
 AndBooleanRule                       | Collection<Boolean> | Boolean | 
 AndCompositeBooleanRule              | <RI>                | Boolean |
 JFormattedTextFieldFormatterRule     | String              | Boolean |
@@ -102,7 +102,7 @@ StringLengthGreaterThanRule          | String              | Boolean |
 StringLengthLessThanOrEqualToRule    | String              | Boolean |
 StringLengthLessThanRule             | String              | Boolean |
 StringRegexRule                      | String              | Boolean |
-TransformerRule                      | <RI>                | <RO>    |
+TransformerRule                      | <RI>                | \<RO\>  |
 
 ## Result handlers
 
@@ -117,6 +117,6 @@ ComponentInvisibilityBooleanResultHandler | Boolean |
 ComponentVisibilityBooleanResultHandler   | Boolean |
 CompositeResultHandler                    | \<RHI\> |
 IconBooleanFeedback                       | Boolean |
-PrintStreamResultHandler                  | <RHI>   |
-ResultCollector                           | <RHI>   |
+PrintStreamResultHandler                  | \<RHI\> |
+ResultCollector                           | \<RHI\> |
 TabIconBooleanFeedback                    | Boolean |
