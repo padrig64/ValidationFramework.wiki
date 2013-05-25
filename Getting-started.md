@@ -6,7 +6,7 @@ TODO
 
 Here is a list of all triggers available in the validationframework-core and validationframework-swing modules:
 
-Component type      | Trigger class                             | Description
+Component class     | Trigger class                             | Description
 --------------------|-------------------------------------------|---------------------------------------------
 -                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent()
 Component           | ComponentPropertyChangeTrigger            | Triggered whenever any of the specified component property is changed
@@ -43,7 +43,7 @@ JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered when
 
 Here is a list of all data providers available in the validationframework-core and validationframework-swing modules:
 
-Component type      | Data provider class                       | Description
+Component class     | Data provider class                       | Description
 --------------------|-------------------------------------------|---------------------------------------------
 ButtonGroup         | ButtonGroupSelectedIndexProvider          | Gets the index of the selected checkbox, radio button or toggle button in the button group
 ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | Gets the model of the selected checkbox, radio button or toggle button in the button group
@@ -78,8 +78,8 @@ JToggleButton       | JToggleButtonValueProvider                | Gets the resul
 
 Here is a list of all rules available:
 
-Component type | Rule class | Description
----------------|------------|------------
+Component class | Rule class | Description
+----------------|------------|------------
 
 TODO
 
