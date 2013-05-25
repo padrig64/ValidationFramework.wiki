@@ -44,37 +44,37 @@ JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered when
 
 Here is a list of all concrete data providers available in the validationframework-core and validationframework-swing modules:
 
-Component           | Data provider                             | Output              | Description
---------------------|-------------------------------------------|---------------------|-----------------------
--                   | ResultCollector                           | \<RHI\>             | Gets the result of another validator
-ButtonGroup         | ButtonGroupSelectedIndexProvider          | Integer             | Gets the index of the selected checkbox, radio button or toggle button in the button group
-ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | ButtonModel         | Gets the model of the selected checkbox, radio button or toggle button in the button group
-JCheckBox           | JCheckBoxValueProvider                    | Boolean             | Same as JToggleButtonValueProvider and provided for convenience 
-JComboBox           | JComboBoxSelectedIndexProvider            | Integer             | Gets the selected index of the combobox
-JComboBox           | JComboBoxSelectedValueProvider            | Object              | Gets the selected value of the combobox
-JEditorPane         | JEditorPaneTextProvider                   | String              | Same as JTextComponentTextProvider and provided for convenience
-JFormattedTextField | JFormattedTextFieldLastValidValueProvider | Object              | Gets the result of JFormattedTextField#getValue()
-JFormattedTextField | JFormattedTextFieldTextProvider           | String              | Same as JTextComponentTextProvider and provided for convenience
-JFormattedTextField | JFormattedTextFieldValueProvider          | Object              |
-JList               | JListSelectedIndexProvider                | Integer             |
+Component           | Data provider                             | Output                | Description
+--------------------|-------------------------------------------|-----------------------|---------------------
+-                   | ResultCollector                           | \<RHI\>               | Gets the result of another validator
+ButtonGroup         | ButtonGroupSelectedIndexProvider          | Integer               | Gets the index of the selected checkbox, radio button or toggle button in the button group
+ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | ButtonModel           | Gets the model of the selected checkbox, radio button or toggle button in the button group
+JCheckBox           | JCheckBoxValueProvider                    | Boolean               | Same as JToggleButtonValueProvider and provided for convenience 
+JComboBox           | JComboBoxSelectedIndexProvider            | Integer               | Gets the selected index of the combobox
+JComboBox           | JComboBoxSelectedValueProvider            | Object                | Gets the selected value of the combobox
+JEditorPane         | JEditorPaneTextProvider                   | String                | Same as JTextComponentTextProvider and provided for convenience
+JFormattedTextField | JFormattedTextFieldLastValidValueProvider | Object                | Gets the result of JFormattedTextField#getValue()
+JFormattedTextField | JFormattedTextFieldTextProvider           | String                | Same as JTextComponentTextProvider and provided for convenience
+JFormattedTextField | JFormattedTextFieldValueProvider          | Object                |
+JList               | JListSelectedIndexProvider                | Integer               |
 JList               | JListSelectedIndicesProvider              | Collection\<Integer\> |
-JList               | JListSelectedValueProvider                | Object              |
+JList               | JListSelectedValueProvider                | Object                |
 JList               | JListSelectedValuesProvider               | Collection\<Object\>  |
-JPasswordField      | JPasswordFieldPasswordProvider            | char[]              |
-JRadioButton        | JRadioButtonValueProvider                 | Boolean             | Same as JToggleButtonValueProvider and provided for convenience 
-JSlider             | JSliderValueProvider                      | Integer             |
-JSpinner            | JSpinnerEditorTextProvider                | String              |
-JSpinner            | JSpinnerEditorValueProvider               | Object              |
-JSpinner            | JSpinnerModelValueProvider                | \<DPO\>             |
-JTable              | JTableComboBoxEditorSelectedIndexProvider | Integer             |
-JTable              | JTableComboBoxEditorSelectedValueProvider | Object              |
-JTable              | JTableTextEditorTextProvider              | String              |
-JTable              | JTableTextEditorValueProvider             | Object              |
-JTextArea           | JTextAreaTextProvider                     | String              | Same as JTextComponentTextProvider and provided for convenience
-JTextComponent      | JTextComponentTextProvider                | String              | Gets the result of JTextComponent#getText()
-JTextField          | JTextFieldTextProvider                    | String              | Same as JTextComponentTextProvider and provided for convenience
-JTextPane           | JTextPaneTextProvider                     | String              | Same as JTextComponentTextProvider and provided for convenience
-JToggleButton       | JToggleButtonValueProvider                | Boolean             | Gets the result of JToggleButton#isSelected()
+JPasswordField      | JPasswordFieldPasswordProvider            | char[]                |
+JRadioButton        | JRadioButtonValueProvider                 | Boolean               | Same as JToggleButtonValueProvider and provided for convenience 
+JSlider             | JSliderValueProvider                      | Integer               |
+JSpinner            | JSpinnerEditorTextProvider                | String                |
+JSpinner            | JSpinnerEditorValueProvider               | Object                |
+JSpinner            | JSpinnerModelValueProvider                | \<DPO\>               |
+JTable              | JTableComboBoxEditorSelectedIndexProvider | Integer               |
+JTable              | JTableComboBoxEditorSelectedValueProvider | Object                |
+JTable              | JTableTextEditorTextProvider              | String                |
+JTable              | JTableTextEditorValueProvider             | Object                |
+JTextArea           | JTextAreaTextProvider                     | String                | Same as JTextComponentTextProvider and provided for convenience
+JTextComponent      | JTextComponentTextProvider                | String                | Gets the result of JTextComponent#getText()
+JTextField          | JTextFieldTextProvider                    | String                | Same as JTextComponentTextProvider and provided for convenience
+JTextPane           | JTextPaneTextProvider                     | String                | Same as JTextComponentTextProvider and provided for convenience
+JToggleButton       | JToggleButtonValueProvider                | Boolean               | Gets the result of JToggleButton#isSelected()
 
 ## Rules
 
