@@ -7,7 +7,7 @@ TODO
 Here is a list of all triggers available in the validationframework-core and validationframework-swing modules:
 
 Component type      | Trigger class                             | Description
---------------------|-------------------------------------------|-------------------------------------------
+--------------------|-------------------------------------------|---------------------------------------------
 -                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent()
 Component           | ComponentPropertyChangeTrigger            | Triggered whenever any of the specified component property is changed
 JComponent          | JComponentFocusGainedTrigger              | Triggered whenever the component gains the focus
@@ -44,22 +44,22 @@ JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered when
 Here is a list of all data providers available in the validationframework-core and validationframework-swing modules:
 
 Component type      | Data provider class                       | Description
---------------------|-------------------------------------------|------------
+--------------------|-------------------------------------------|---------------------------------------------
 ButtonGroup         | ButtonGroupSelectedIndexProvider          | Gets the index of the selected checkbox, radio button or toggle button in the button group
 ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | Gets the model of the selected checkbox, radio button or toggle button in the button group
-JCheckBox           | JCheckBoxValueProvider                    | Gets the selected/unselected state of the checkbox: 
+JCheckBox           | JCheckBoxValueProvider                    | Same as JToggleButtonValueProvider and provided for convenience 
 JComboBox           | JComboBoxSelectedIndexProvider            | Gets the selected index of the combobox
 JComboBox           | JComboBoxSelectedValueProvider            | Gets the selected value of the combobox
 JEditorPane         | JEditorPaneTextProvider                   | Same as JTextComponentTextProvider and provided for convenience
-JFormattedTextField | JFormattedTextFieldLastValidValueProvider | Gets result of JFormattedTextField#getValue()
-JFormattedTextField | JFormattedTextFieldTextProvider           |
+JFormattedTextField | JFormattedTextFieldLastValidValueProvider | Gets the result of JFormattedTextField#getValue()
+JFormattedTextField | JFormattedTextFieldTextProvider           | Same as JTextComponentTextProvider and provided for convenience
 JFormattedTextField | JFormattedTextFieldValueProvider          |
 JList               | JListSelectedIndexProvider                |
 JList               | JListSelectedIndicesProvider              |
 JList               | JListSelectedValueProvider                |
 JList               | JListSelectedValuesProvider               |
 JPasswordField      | JPasswordFieldPasswordProvider            |
-JRadioButton        | JRadioButtonValueProvider                 |
+JRadioButton        | JRadioButtonValueProvider                 | Same as JToggleButtonValueProvider and provided for convenience 
 JSlider             | JSliderValueProvider                      |
 JSpinner            | JSpinnerEditorTextProvider                |
 JSpinner            | JSpinnerEditorValueProvider               |
@@ -68,11 +68,11 @@ JTable              | JTableComboBoxEditorSelectedIndexProvider |
 JTable              | JTableComboBoxEditorSelectedValueProvider |
 JTable              | JTableTextEditorTextProvider              |
 JTable              | JTableTextEditorValueProvider             |
-JTextArea           | JTextAreaTextProvider                     |
-JTextComponent      | JTextComponentTextProvider                |
-JTextField          | JTextFieldTextProvider                    |
-JTextPane           | JTextPaneTextProvider                     |
-JToggleButton       | JToggleButtonValueProvider                |
+JTextArea           | JTextAreaTextProvider                     | Same as JTextComponentTextProvider and provided for convenience
+JTextComponent      | JTextComponentTextProvider                | Gets the result of JTextComponent#getText()
+JTextField          | JTextFieldTextProvider                    | Same as JTextComponentTextProvider and provided for convenience
+JTextPane           | JTextPaneTextProvider                     | Same as JTextComponentTextProvider and provided for convenience
+JToggleButton       | JToggleButtonValueProvider                | Gets the result of JToggleButton#isSelected()
 
 ## Rules
 
