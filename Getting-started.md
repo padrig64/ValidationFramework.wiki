@@ -115,7 +115,7 @@ ComponentDisablingBooleanResultHandler    | Boolean |
 ComponentEnablingBooleanResultHandler     | Boolean |
 ComponentInvisibilityBooleanResultHandler | Boolean |
 ComponentVisibilityBooleanResultHandler   | Boolean |
-CompositeResultHandler                    | <RHI>   |
+CompositeResultHandler                    | \<RHI\> |
 IconBooleanFeedback                       | Boolean |
 PrintStreamResultHandler                  | <RHI>   |
 ResultCollector                           | <RHI>   |
