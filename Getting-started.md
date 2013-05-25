@@ -4,7 +4,7 @@ TODO
 
 ## Triggers
 
-Here is a list of all triggers available:
+Here is a list of all triggers available in the validationframework-core and validationframework-swing modules:
 
 Component type      | Trigger class                             | Description
 --------------------|-------------------------------------------|-------------------------------------------
@@ -41,17 +41,17 @@ JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered when
 
 ## Data providers
 
-Here is a list of all data providers available:
+Here is a list of all data providers available in the validationframework-core and validationframework-swing modules:
 
 Component type      | Data provider class                       | Description
 --------------------|-------------------------------------------|------------
-ButtonGroup         | ButtonGroupSelectedIndexProvider          |
-ButtonGroup         | ButtonGroupSelectedButtonModelProvider    |
-JCheckBox           | JCheckBoxValueProvider                    |
-JComboBox           | JComboBoxSelectedIndexProvider            |
-JComboBox           | JComboBoxSelectedValueProvider            |
-JEditorPane         | JEditorPaneTextProvider                   |
-JFormattedTextField | JFormattedTextFieldLastValidValueProvider |
+ButtonGroup         | ButtonGroupSelectedIndexProvider          | Gets the index of the selected checkbox, radio button or toggle button in the button group
+ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | Gets the model of the selected checkbox, radio button or toggle button in the button group
+JCheckBox           | JCheckBoxValueProvider                    | Gets the selected/unselected state of the checkbox: 
+JComboBox           | JComboBoxSelectedIndexProvider            | Gets the selected index of the combobox
+JComboBox           | JComboBoxSelectedValueProvider            | Gets the selected value of the combobox
+JEditorPane         | JEditorPaneTextProvider                   | Same as JTextComponentTextProvider and provided for convenience
+JFormattedTextField | JFormattedTextFieldLastValidValueProvider | Gets result of JFormattedTextField#getValue()
 JFormattedTextField | JFormattedTextFieldTextProvider           |
 JFormattedTextField | JFormattedTextFieldValueProvider          |
 JList               | JListSelectedIndexProvider                |
