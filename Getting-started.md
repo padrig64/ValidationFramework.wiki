@@ -57,9 +57,9 @@ JFormattedTextField | JFormattedTextFieldLastValidValueProvider | Object        
 JFormattedTextField | JFormattedTextFieldTextProvider           | String              | Same as JTextComponentTextProvider and provided for convenience
 JFormattedTextField | JFormattedTextFieldValueProvider          | Object              |
 JList               | JListSelectedIndexProvider                | Integer             |
-JList               | JListSelectedIndicesProvider              | Collection<Integer> |
+JList               | JListSelectedIndicesProvider              | Collection\<Integer\> |
 JList               | JListSelectedValueProvider                | Object              |
-JList               | JListSelectedValuesProvider               | Collection<Object>  |
+JList               | JListSelectedValuesProvider               | Collection\<Object\>  |
 JPasswordField      | JPasswordFieldPasswordProvider            | char[]              |
 JRadioButton        | JRadioButtonValueProvider                 | Boolean             | Same as JToggleButtonValueProvider and provided for convenience 
 JSlider             | JSliderValueProvider                      | Integer             |
@@ -80,29 +80,29 @@ JToggleButton       | JToggleButtonValueProvider                | Boolean       
 
 Here is a list of all concrete rules available in the validationframework-core and validationframework-swing modules:
 
-Rule                                 | Input               | Output  | Description
--------------------------------------|---------------------|---------|------------
-AggregationRule                      | Collection<RI>      | \<RO\>  |
-AndBooleanRule                       | Collection<Boolean> | Boolean | 
-AndCompositeBooleanRule              | <RI>                | Boolean |
-JFormattedTextFieldFormatterRule     | String              | Boolean |
-JSpinnerFormatterRule                | String              | Boolean |
-NotNullBooleanRule                   | Object              | Boolean |
-NullBooleanRule                      | Object              | Boolean |
-NumberEqualToRule                    | Number              | Boolean |
-NumberGreaterThanOrEqualToRule       | Number              | Boolean |
-NumberGreaterThanRule                | Number              | Boolean |
-NumberLessThanOrEqualToRule          | Number              | Boolean |
-NumberLessThanRule                   | Number              | Boolean |
-OrBooleanRule                        | Collection<Boolean> | Boolean |
-OrCompositeBooleanRule               | <RI>                | Boolean |
-StringLengthEqualToRule              | String              | Boolean |
-StringLengthGreaterThanOrEqualToRule | String              | Boolean |
-StringLengthGreaterThanRule          | String              | Boolean |
-StringLengthLessThanOrEqualToRule    | String              | Boolean |
-StringLengthLessThanRule             | String              | Boolean |
-StringRegexRule                      | String              | Boolean |
-TransformerRule                      | <RI>                | \<RO\>  |
+Rule                                 | Input                 | Output  | Description
+-------------------------------------|-----------------------|---------|------------
+AggregationRule                      | Collection\<RI\>      | \<RO\>  |
+AndBooleanRule                       | Collection\<Boolean\> | Boolean | 
+AndCompositeBooleanRule              | \<RI\>                | Boolean |
+JFormattedTextFieldFormatterRule     | String                | Boolean |
+JSpinnerFormatterRule                | String                | Boolean |
+NotNullBooleanRule                   | Object                | Boolean |
+NullBooleanRule                      | Object                | Boolean |
+NumberEqualToRule                    | Number                | Boolean |
+NumberGreaterThanOrEqualToRule       | Number                | Boolean |
+NumberGreaterThanRule                | Number                | Boolean |
+NumberLessThanOrEqualToRule          | Number                | Boolean |
+NumberLessThanRule                   | Number                | Boolean |
+OrBooleanRule                        | Collection\<Boolean\> | Boolean |
+OrCompositeBooleanRule               | \<RI\>                | Boolean |
+StringLengthEqualToRule              | String                | Boolean |
+StringLengthGreaterThanOrEqualToRule | String                | Boolean |
+StringLengthGreaterThanRule          | String                | Boolean |
+StringLengthLessThanOrEqualToRule    | String                | Boolean |
+StringLengthLessThanRule             | String                | Boolean |
+StringRegexRule                      | String                | Boolean |
+TransformerRule                      | \<RI\>                | \<RO\>  |
 
 ## Result handlers
 
