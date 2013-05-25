@@ -43,10 +43,36 @@ JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered when
 
 Here is a list of all data providers available:
 
-Component type | Data provider class | Description
----------------|---------------------|------------
-
-TODO
+Component type      | Data provider class                       | Description
+--------------------|-------------------------------------------|------------
+ButtonGroup         | ButtonGroupSelectedIndexProvider          |
+ButtonGroup         | ButtonGroupSelectedButtonModelProvider    |
+JCheckBox           | JCheckBoxValueProvider                    |
+JComboBox           | JComboBoxSelectedIndexProvider            |
+JComboBox           | JComboBoxSelectedValueProvider            |
+JEditorPane         | JEditorPaneTextProvider                   |
+JFormattedTextField | JFormattedTextFieldLastValidValueProvider |
+JFormattedTextField | JFormattedTextFieldTextProvider           |
+JFormattedTextField | JFormattedTextFieldValueProvider          |
+JList               | JListSelectedIndexProvider                |
+JList               | JListSelectedIndicesProvider              |
+JList               | JListSelectedValueProvider                |
+JList               | JListSelectedValuesProvider               |
+JPasswordField      | JPasswordFieldPasswordProvider            |
+JRadioButton        | JRadioButtonValueProvider                 |
+JSlider             | JSliderValueProvider                      |
+JSpinner            | JSpinnerEditorTextProvider                |
+JSpinner            | JSpinnerEditorValueProvider               |
+JSpinner            | JSpinnerModelValueProvider                |
+JTable              | JTableComboBoxEditorSelectedIndexProvider |
+JTable              | JTableComboBoxEditorSelectedValueProvider |
+JTable              | JTableTextEditorTextProvider              |
+JTable              | JTableTextEditorValueProvider             |
+JTextArea           | JTextAreaTextProvider                     |
+JTextComponent      | JTextComponentTextProvider                |
+JTextField          | JTextFieldTextProvider                    |
+JTextPane           | JTextPaneTextProvider                     |
+JToggleButton       | JToggleButtonValueProvider                |
 
 ## Rules
 
