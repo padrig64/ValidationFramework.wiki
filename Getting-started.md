@@ -94,13 +94,13 @@ JSpinner            | JSpinnerEditorValueProvider               | Object        
 JSpinner            | JSpinnerModelValueProvider                | \<DPO\>               | Provides the return value of JSpinner#getValue() after transforming it.
 JTable              | JTableComboBoxEditorSelectedIndexProvider | Integer               | Provides the selected index of the combobox editor for a specific cell.
 JTable              | JTableComboBoxEditorSelectedValueProvider | Object                | Provides the selected value of the combobox editor for a specific cell, after transforming the value.
-JTable              | JTableTextEditorTextProvider              | String                | Provides the
-JTable              | JTableTextEditorValueProvider             | Object                |
+JTable              | JTableTextEditorTextProvider              | String                | Provides the text of the text editor for a specific cell.
+JTable              | JTableTextEditorValueProvider             | Object                | Uses the formatted textfield's formatter inside editor of a specific cell to parse the current text in the editor and transforms the parsed object before returning it.
 JTextArea           | JTextAreaTextProvider                     | String                | Same as JTextComponentTextProvider and provided for convenience.
-JTextComponent      | JTextComponentTextProvider                | String                | Gets the result of JTextComponent#getText().
+JTextComponent      | JTextComponentTextProvider                | String                | Provides the return value of JTextComponent#getText().
 JTextField          | JTextFieldTextProvider                    | String                | Same as JTextComponentTextProvider and provided for convenience.
 JTextPane           | JTextPaneTextProvider                     | String                | Same as JTextComponentTextProvider and provided for convenience.
-JToggleButton       | JToggleButtonValueProvider                | Boolean               | Gets the result of JToggleButton#isSelected().
+JToggleButton       | JToggleButtonValueProvider                | Boolean               | Provides the return value of JToggleButton#isSelected().
 
 ## Rules
 
