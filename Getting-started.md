@@ -1,3 +1,5 @@
+This page gives information to help you get started quickly.
+
 # Basics
 
 Each validation is implemented using a validator. A validator needs the following elements:
@@ -27,6 +29,10 @@ TODO
 ## Validation of multiple dependent fields
 
 TODO
+
+# Project setup
+
+Simply grab the JAR files from the latest build of the ValidationFramework from the [build/ directory](https://github.com/padrig64/ValidationFramework/tree/master/build) and put them into your class path.
 
 # Quick reference
 
