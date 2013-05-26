@@ -16,7 +16,11 @@ Refer to the quick reference below for a quick overview of triggers, data provid
 
 You may even implement your own in order to fill some needs very specific to your project. The interfaces are very simple.
 
-# Examples
+# Project setup
+
+Simply grab the JAR files from the latest build of the ValidationFramework from the [build/](https://github.com/padrig64/ValidationFramework/tree/master/build) directory and put them into your class path.
+
+# Code examples
 
 ## Validation of a single field
 
@@ -30,9 +34,9 @@ TODO
 
 TODO
 
-# Project setup
+## More examples
 
-Simply grab the JAR files from the latest build of the ValidationFramework from the [build/ directory](https://github.com/padrig64/ValidationFramework/tree/master/build) and put them into your class path.
+For more examples, you may check the [validationframework-demo](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-demo) module from the source code.
 
 # Quick reference
 
