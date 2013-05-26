@@ -181,5 +181,5 @@ Here is a list of all concrete transformers available in the validationframework
 Transformer          | Input                 | Output  | Description
 ---------------------|-----------------------|---------|------------------------------------------------------
 AndBooleanAggregator | Collection\<Boolean\> | Boolean | Performs the AND operation with all input booleans of the collection.
-CastTranformer       | \<I\>                 | \<O\>   | Casts the input of type <I> to \<O\>.
+CastTranformer       | \<I\>                 | \<O\>   | Casts the input of type \<I\> to \<O\>.
 OrBooleanAggregator  | Collection\<Boolean\> | Boolean | Performs the OR operation with all input booleans of the collection.
