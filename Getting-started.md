@@ -1,12 +1,14 @@
 # Basics
 
-Each validation is implemented using a validator. A validator needs:
+Each validation is implemented using a validator. A validator needs the following elements:
  * one or more triggers to start the validation process: triggers can be initiated, for instance, on each key stroke in an input field, when a checkbox is ticked, when some event happens in the system, etc.;
  * one or more data providers to retrieve the data to be validated whenever the triggers are initiated: data providers can, for instance, read the text from an input field, get some data from the database, etc.;
  * one or more rules to validate the provided data and produce validation results: rules can, for instance, make sure the number entered by the user is of the correct format, check whether some text matches a regular expression, verify that some mandatory fields are filled in, check several fields against each other, etc.; validation results can be, for instance, a boolean (true for valid, false for invalid), an enumeration (OK, STRING_TOO_LONG, STRING_TOO_SHORT, and so on), etc.;
  * one or more result handlers to process the rule results: result handlers can, for instance, give feedback to the user by making the border of the input field red, show an error icon, show a green check mark, make some components (in-)sensitive, make some components (in-)visible, etc..
 
-Refer to the quick reference below for a quick overview of triggers, data providers, rules, result handlers and validators the ValidationFramework provides by default, or browse through the different Java packages.
+Some data providers, rules, result handlers and validators may use transformers to convert the manipulated data. For transformers may be used to convert formatted textfield input before passing it to the rules, to aggregate all the boolean results from all rules before passing the overall result to the result handlers, etc..
+
+Refer to the quick reference below for a quick overview of triggers, data providers, rules, result handlers, validators and transformers the ValidationFramework provides by default, or browse through the different Java packages.
 
 You may even implement your own in order to fill some needs very specific to your project. The interfaces are very simple. 
 
@@ -70,29 +72,29 @@ Here is a list of all concrete data providers available in the validationframewo
 
 Component           | Data provider                             | Output                | Description
 --------------------|-------------------------------------------|-----------------------|---------------------
--                   | ResultCollector                           | \<RHI\>               | Gets the result of another validator.
-ButtonGroup         | ButtonGroupSelectedIndexProvider          | Integer               | Gets the index of the selected checkbox, radio button or toggle button in the button group.
-ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | ButtonModel           | Gets the model of the selected checkbox, radio button or toggle button in the button group.
+-                   | ResultCollector                           | \<RHI\>               | Provides the result of another validator.
+ButtonGroup         | ButtonGroupSelectedIndexProvider          | Integer               | Provides the index of the selected checkbox, radio button or toggle button in the button group.
+ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | ButtonModel           | Provides the return value of ButtonGroup#getSelection().
 JCheckBox           | JCheckBoxValueProvider                    | Boolean               | Same as JToggleButtonValueProvider and provided for convenience.
-JComboBox           | JComboBoxSelectedIndexProvider            | Integer               | Gets the selected index of the combobox.
-JComboBox           | JComboBoxSelectedValueProvider            | Object                | Gets the selected value of the combobox.
+JComboBox           | JComboBoxSelectedIndexProvider            | Integer               | Provides the return value of JComboBox#getSelectedIndex().
+JComboBox           | JComboBoxSelectedValueProvider            | Object                | Provides the return value of JComboBox#getSelectedItem() after transforming it.
 JEditorPane         | JEditorPaneTextProvider                   | String                | Same as JTextComponentTextProvider and provided for convenience.
-JFormattedTextField | JFormattedTextFieldLastValidValueProvider | Object                | Gets the result of JFormattedTextField#getValue().
+JFormattedTextField | JFormattedTextFieldLastValidValueProvider | Object                | Provides the return value of JFormattedTextField#getValue() after transforming it.
 JFormattedTextField | JFormattedTextFieldTextProvider           | String                | Same as JTextComponentTextProvider and provided for convenience.
-JFormattedTextField | JFormattedTextFieldValueProvider          | Object                |
-JList               | JListSelectedIndexProvider                | Integer               |
-JList               | JListSelectedIndicesProvider              | Collection\<Integer\> |
-JList               | JListSelectedValueProvider                | Object                |
-JList               | JListSelectedValuesProvider               | Collection\<Object\>  |
-JPasswordField      | JPasswordFieldPasswordProvider            | char[]                |
-JRadioButton        | JRadioButtonValueProvider                 | Boolean               | Same as JToggleButtonValueProvider and provided for convenience .
-JSlider             | JSliderValueProvider                      | Integer               |
-JSpinner            | JSpinnerEditorTextProvider                | String                |
-JSpinner            | JSpinnerEditorValueProvider               | Object                |
-JSpinner            | JSpinnerModelValueProvider                | \<DPO\>               |
-JTable              | JTableComboBoxEditorSelectedIndexProvider | Integer               |
-JTable              | JTableComboBoxEditorSelectedValueProvider | Object                |
-JTable              | JTableTextEditorTextProvider              | String                |
+JFormattedTextField | JFormattedTextFieldValueProvider          | Object                | Uses the formatted textfield's formatter to parse the current text and transforms the parsed object before returning it.
+JList               | JListSelectedIndexProvider                | Integer               | Provides the return value of JList#getSelectedIndex().
+JList               | JListSelectedIndicesProvider              | Collection\<Integer\> | Provides the return values of JList#getSelectedIndices() in a collection.
+JList               | JListSelectedValueProvider                | Object                | Provides the return value of JList#getSelectedValue() after transforming it.
+JList               | JListSelectedValuesProvider               | Collection\<Object\>  | Provides the return values of JList#getSelectedValues() after transforming them, in a collection.
+JPasswordField      | JPasswordFieldPasswordProvider            | char[]                | Provides the return value of JPasswordField#getPassword().
+JRadioButton        | JRadioButtonValueProvider                 | Boolean               | Same as JToggleButtonValueProvider and provided for convenience.
+JSlider             | JSliderValueProvider                      | Integer               | Provides the return value of JSlider#getValue().
+JSpinner            | JSpinnerEditorTextProvider                | String                | Provides the text of the text editor in the spinner.
+JSpinner            | JSpinnerEditorValueProvider               | Object                | Uses the formatted textfield's formatter inside the spinner to parse the current text in the spinner and transforms the parsed object before returning it.
+JSpinner            | JSpinnerModelValueProvider                | \<DPO\>               | Provides the return value of JSpinner#getValue() after transforming it.
+JTable              | JTableComboBoxEditorSelectedIndexProvider | Integer               | Provides the selected index of the combobox editor for a specific cell.
+JTable              | JTableComboBoxEditorSelectedValueProvider | Object                | Provides the selected value of the combobox editor for a specific cell, after transforming the value.
+JTable              | JTableTextEditorTextProvider              | String                | Provides the
 JTable              | JTableTextEditorValueProvider             | Object                |
 JTextArea           | JTextAreaTextProvider                     | String                | Same as JTextComponentTextProvider and provided for convenience.
 JTextComponent      | JTextComponentTextProvider                | String                | Gets the result of JTextComponent#getText().
