@@ -3,7 +3,7 @@
 Each validation is implemented using a validator. A validator needs:
  * one or more triggers to start the validation process: triggers can be initiated, for instance, on each key stroke in an input field, when a checkbox is ticked, when some event happens in the system, etc.;
  * one or more data providers to retrieve the data to be validated whenever the triggers are initiated: data providers can, for instance, read the text from an input field, get some data from the database, etc.;
- * one or more rules to validate the provided data and produce validation results: rules can, for instance, make sure the number entered by the user is of the correct format, check whether some text matches a regular expression, verify that some mandatory fields are filled in, check several fields against each other, etc.; validation results can be, for instance, a boolean (true for valid, false for invalid), an enumeration (OK, STRING_TOO_LONG, STRING_TOO_SHORT, etc.), etc.;
+ * one or more rules to validate the provided data and produce validation results: rules can, for instance, make sure the number entered by the user is of the correct format, check whether some text matches a regular expression, verify that some mandatory fields are filled in, check several fields against each other, etc.; validation results can be, for instance, a boolean (true for valid, false for invalid), an enumeration (OK, STRING_TOO_LONG, STRING_TOO_SHORT, and so on), etc.;
  * one or more result handlers to process the rule results: result handlers can, for instance, give feedback to the user by making the border of the input field red, show an error icon, show a green check mark, make some components (in-)sensitive, make some components (in-)visible, etc..
 
 Refer to the quick reference below for a quick overview of triggers, data providers, rules, result handlers and validators the ValidationFramework provides by default, or browse through the different Java packages.
@@ -150,11 +150,11 @@ TabIconBooleanFeedback                    | Boolean |
 Here is a list of all concrete validators available in the validationframework-core module:
 
 Validator                  | Rule input | Rule output | Result handler input | Description
----------------------------|------------|-------------|----------------------|------------
-AndSimpleValidator         | \<RI\>     | Boolean     | Boolean              |
+---------------------------|------------|-------------|----------------------|--------------------------------
+AndSimpleValidator         | \<RI\>     | Boolean     | Boolean              | Upon any trigger, all data providers will be used, all retrieved data will be checked against all rules, all boolean results will be combined using the AND operator, and the combined result will be processed by all result handlers
 DefaultMappableValidator   | \<RI\>     | \<RO\>      | \<RO\>               |
 DefaultSimpleValidator     | \<RI\>     | \<RO\>      | \<RO\>               |
-OrSimpleValidator          | \<RI\>     | Boolean     | Boolean              |
+OrSimpleValidator          | \<RI\>     | Boolean     | Boolean              | Upon any trigger, all data providers will be used, all retrieved data will be checked against all rules, all boolean results will be combined using the AND operator, and the combined result will be processed by all result handlers
 ResultAggregationValidator | \<RI\>     | \<RO\>      | \<RHI\>              |
 ResultCollectorValidator   | \<RI\>     | \<RO\>      | \<RO\>               |
 
@@ -163,7 +163,7 @@ ResultCollectorValidator   | \<RI\>     | \<RO\>      | \<RO\>               |
 Here is a list of all concrete transformers available in the validationframework-core module:
 
 Transformer          | Input                 | Output  | Description
----------------------|-----------------------|---------|------------
+---------------------|-----------------------|---------|------------------------------------------------------
 AndBooleanAggregator | Collection\<Boolean\> | Boolean | Performs the AND operation on all input booleans of the collection
 CastTranformer       | \<I\>                 | \<O\>   | Casts the input to \<O\>
 OrBooleanAggregator  | Collection\<Boolean\> | Boolean | Performs the OR operation on all input booleans of the collection
