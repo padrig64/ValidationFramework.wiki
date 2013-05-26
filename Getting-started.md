@@ -8,9 +8,11 @@ Each validation is implemented using a validator. A validator needs the followin
 
 Some data providers, rules, result handlers and validators may use transformers to convert the manipulated data. For transformers may be used to convert formatted textfield input before passing it to the rules, to aggregate all the boolean results from all rules before passing the overall result to the result handlers, etc..
 
+Typically, in case of validation of input fields, one validator is used to validate one input field. You may use additional validators to perform group validation: for instance, one validator for each input field, one validator to validate the fields against each other, and one validator to aggregate the results of several groups and enable/disable an Apply button. So the ValidationFramework allows to structure easily the validation inside dialog windows, main frames, etc.
+
 Refer to the quick reference below for a quick overview of triggers, data providers, rules, result handlers, validators and transformers the ValidationFramework provides by default, or browse through the different Java packages.
 
-You may even implement your own in order to fill some needs very specific to your project. The interfaces are very simple. 
+You may even implement your own in order to fill some needs very specific to your project. The interfaces are very simple.
 
 # Examples
 
@@ -29,6 +31,8 @@ TODO
 # Quick reference
 
 ## Triggers
+
+Triggers start the validation process when validation is needed.
 
 Here is a list of all concrete triggers available in the validationframework-core and validationframework-swing modules:
 
@@ -68,6 +72,8 @@ JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered when
 
 ## Data providers
 
+Data provides retrieve the data to be validation the triggers are initiated.
+
 Here is a list of all concrete data providers available in the validationframework-core and validationframework-swing modules:
 
 Component           | Data provider                             | Output                | Description
@@ -104,6 +110,8 @@ JToggleButton       | JToggleButtonValueProvider                | Boolean       
 
 ## Rules
 
+Rules validate the data from the data providers and produce results.
+
 Here is a list of all concrete rules available in the validationframework-core and validationframework-swing modules:
 
 Rule                                 | Input                 | Output  | Description
@@ -132,6 +140,8 @@ TransformerRule                      | \<RI\>                | \<RO\>  |
 
 ## Result handlers
 
+Result handlers process the results of the rules.
+
 Here is a list of all concrete result handlers available in the validationframework-core and validationframework-swing modules:
 
 Result handler                            | Input   | Description
@@ -149,6 +159,8 @@ TabIconBooleanFeedback                    | Boolean |
 
 ## Validators
 
+Validators glue all triggers, data providers, rules and result handlers together.
+
 Here is a list of all concrete validators available in the validationframework-core module:
 
 Validator                  | Rule input | Rule output | Result handler input | Description
@@ -161,6 +173,8 @@ ResultAggregationValidator | \<RI\>     | \<RO\>      | \<RHI\>              |
 ResultCollectorValidator   | \<RI\>     | \<RO\>      | \<RO\>               |
 
 ## Transformers
+
+Transformers can be used in some data providers, rules, result handlers and validators to convert or aggregate the manipulated data.
 
 Here is a list of all concrete transformers available in the validationframework-core module:
 
