@@ -36,7 +36,7 @@ TODO
 
 ## More examples
 
-For more examples, you may check the [validationframework-demo](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-demo) module from the source code.
+For more examples, you may check the [validationframework-demo](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-demo) module in the source code.
 
 # Quick reference
 
