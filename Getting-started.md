@@ -125,12 +125,13 @@ Rules validate the data from the data providers and produce results.
 Here is a list of all concrete rules available in the validationframework-core and validationframework-swing modules:
 
 Rule                                 | Input                 | Output  | Description
--------------------------------------|-----------------------|---------|------------
+-------------------------------------|-----------------------|---------|--------------------------------------
 AggregationRule                      | Collection\<RI\>      | \<RO\>  |
 AndBooleanRule                       | Collection\<Boolean\> | Boolean | 
 AndCompositeBooleanRule              | \<RI\>                | Boolean |
 JFormattedTextFieldFormatterRule     | String                | Boolean |
 JSpinnerFormatterRule                | String                | Boolean |
+NegateBooleanRule                    | \<RI\>                | Boolean | Negates the boolean result of another rule.
 NotNullBooleanRule                   | Object                | Boolean |
 NullBooleanRule                      | Object                | Boolean |
 NumberEqualToRule                    | Number                | Boolean |
