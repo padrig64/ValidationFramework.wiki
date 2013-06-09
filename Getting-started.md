@@ -50,6 +50,7 @@ Component           | Trigger                                   | Description
 --------------------|-------------------------------------------|---------------------------------------------
 -                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent().
 -                   | ResultCollector                           | Triggered whenever it processes the result of another validator.
+-                   | InvokeLaterTrigger                        | Trigger wrapper to re-schedule later on the Event Dispatch Thread.
 Component           | ComponentPropertyChangeTrigger            | Triggered whenever any of the specified component property is changed.
 JComponent          | JComponentFocusGainedTrigger              | Triggered whenever the component gains the focus.
 JComponent          | JComponentFocusLostTrigger                | Triggered whenever the component loses the focus.
