@@ -38,8 +38,8 @@ The ValidationFramework provides facilities to implement the complete validation
 * Wiki: https://github.com/padrig64/ValidationFramework/wiki
 * Source code: https://github.com/padrig64/ValidationFramework/
 * Binaries: https://github.com/padrig64/ValidationFramework/tree/master/build
-* Snapshot Artifacts in Sonatype OSS Maven Repository: https://oss.sonatype.org/content/groups/public/com/google/code/validationframework/
-* Release Artifacts in Maven Central: coming soon...
+* Snapshot artifacts in Sonatype OSS Maven Repository: https://oss.sonatype.org/content/groups/public/com/google/code/validationframework/
+* Release artifacts in Maven Central: coming soon...
 
 # License
 
