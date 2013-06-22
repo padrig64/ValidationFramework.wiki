@@ -34,7 +34,6 @@ The ValidationFramework provides facilities to implement the complete validation
 
 # Project access
 
-* Website: http://padrig64.github.com/ValidationFramework/
 * Wiki: https://github.com/padrig64/ValidationFramework/wiki
 * Source code: https://github.com/padrig64/ValidationFramework/
 * Binaries: https://github.com/padrig64/ValidationFramework/tree/master/build
