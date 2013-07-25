@@ -195,4 +195,4 @@ Transformer          | Input                 | Output  | Description
 AndBooleanAggregator | Collection\<Boolean\> | Boolean | Performs the AND operation with all input booleans of the collection.
 CastTranformer       | \<I\>                 | \<O\>   | Casts the input of type \<I\> to \<O\>.
 OrBooleanAggregator  | Collection\<Boolean\> | Boolean | Performs the OR operation with all input booleans of the collection.
-ToStringTransformer  | Object                | String  | Uses the toString() method of the input object.
+ToStringTransformer  | \<I\>                 | String  | Uses the toString() method of the input object of type \<I\>.
