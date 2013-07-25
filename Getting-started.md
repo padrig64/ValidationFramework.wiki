@@ -183,6 +183,7 @@ DefaultSimpleValidator     | \<RI\>     | \<RO\>      | \<RO\>               | U
 OrSimpleValidator          | \<RI\>     | Boolean     | Boolean              | Upon any trigger, all data providers will be used, all retrieved data will be checked against all rules, all boolean results will be combined using the AND operator, and the combined result will be processed by all result handlers.
 ResultAggregationValidator | \<RI\>     | \<RO\>      | \<RHI\>              | Upon any trigger, all data providers will be used, all retrieved data will be checked against all rules, all results will be combined using a specified aggregator (transformer), and the aggregated result will be processed by all result handlers.
 ResultCollectorValidator   | \<RI\>     | \<RO\>      | \<RO\>               | Upon any trigger and any result produced by the rules collected from other validators, all data providers will used (including the result collectors giving the results from the other validators), all provided data will be gather into a collection and passed to all the rules, all results will be processed by all result handlers.
+GeneralValidator           | \<RI\>     | \<RO\>      | \<RO\>               | All-purpose validator doing all the above and allowing to transform the data providers output, rules input, rules output and results handler input.
 
 ## Transformers
 
