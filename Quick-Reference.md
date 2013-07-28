@@ -11,7 +11,7 @@ Component           | Trigger                                   | Description
 -                   | ActionTrigger                             | Triggered whenever the Action (and therefore ActionListener) is performed.
 -                   | InvokeLaterTrigger                        | Trigger wrapper to re-schedule later on the Event Dispatch Thread.
 Component           | ComponentKeyStrokeTrigger                 | Triggered whenever registered key strokes happen on the specified component.
-Component           | ComponentPropertyChangeTrigger            | Triggered whenever any of the specified component property is changed.
+Component           | ComponentPropertyChangedTrigger           | Triggered whenever any of the specified component property is changed.
 JComponent          | JComponentFocusGainedTrigger              | Triggered whenever the component gains the focus.
 JComponent          | JComponentFocusLostTrigger                | Triggered whenever the component loses the focus.
 JButton             | JButtonActionTrigger                      | Triggered whenever the button is actioned.
