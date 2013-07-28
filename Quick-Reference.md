@@ -8,8 +8,7 @@ Here is a list of all concrete triggers available in the validationframework-cor
 
 Component           | Trigger                                   | Description
 --------------------|-------------------------------------------|---------------------------------------------
--                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent().
--                   | ResultCollector                           | Triggered whenever it processes the result of another validator.
+-                   | ActionTrigger                             | Triggered whenever the Action (and therefore ActionListener) is performed.
 -                   | InvokeLaterTrigger                        | Trigger wrapper to re-schedule later on the Event Dispatch Thread.
 Component           | ComponentPropertyChangeTrigger            | Triggered whenever any of the specified component property is changed.
 JComponent          | JComponentFocusGainedTrigger              | Triggered whenever the component gains the focus.
@@ -40,6 +39,9 @@ JTextField          | JTextFieldFocusGainedTrigger              | Same as JCompo
 JTextField          | JTextFieldFocusLostTrigger                | Same as JComponentFocusLostTrigger and provided for convenience.
 JTextPane           | JTextPaneDocumentChangedTrigger           | Same as JTextComponentDocumentChangedTrigger and provided for convenience.
 JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered whenever the toggle button is selected/de-selected.
+-                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent().
+-                   | PropertyChangeTrigger                     | Implementing the PropertyChangeListener ins, triggered whenever the registered properties change.
+-                   | ResultCollector                           | Triggered whenever it processes the result of another validator.
 
 # Data providers
 
@@ -151,9 +153,10 @@ Transformers can be used in some data providers, rules, result handlers and vali
 
 Here is a list of all concrete transformers available in the validationframework-core module:
 
-Transformer          | Input                 | Output  | Description
----------------------|-----------------------|---------|------------------------------------------------------
-AndBooleanAggregator | Collection\<Boolean\> | Boolean | Performs the AND operation with all input booleans of the collection.
-CastTranformer       | \<I\>                 | \<O\>   | Casts the input of type \<I\> to \<O\>.
-OrBooleanAggregator  | Collection\<Boolean\> | Boolean | Performs the OR operation with all input booleans of the collection.
-ToStringTransformer  | \<I\>                 | String  | Uses the toString() method of the input object of type \<I\>.
+Transformer                  | Input                 | Output          | Description
+-----------------------------|-----------------------|-----------------|--------------------------------------
+AndBooleanAggregator         | Collection\<Boolean\> | Boolean         | Performs the AND operation with all input booleans of the collection.
+CastTranformer               | \<I\>                 | \<O\>           | Casts the input of type \<I\> to \<O\>.
+CollectionElementTransformer | Collection\<I\>       | Collection\<O\> | Transforms each element of the input collection using a specified element transformer.
+OrBooleanAggregator          | Collection\<Boolean\> | Boolean         | Performs the OR operation with all input booleans of the collection.
+ToStringTransformer          | \<I\>                 | String          | Uses the toString() method of the input object of type \<I\>.
