@@ -10,6 +10,7 @@ Component           | Trigger                                   | Description
 --------------------|-------------------------------------------|---------------------------------------------
 -                   | ActionTrigger                             | Triggered whenever the Action (and therefore ActionListener) is performed.
 -                   | InvokeLaterTrigger                        | Trigger wrapper to re-schedule later on the Event Dispatch Thread.
+Component           | ComponentKeyStrokeTrigger                 | Triggered whenever registered key strokes happen on the specified component.
 Component           | ComponentPropertyChangeTrigger            | Triggered whenever any of the specified component property is changed.
 JComponent          | JComponentFocusGainedTrigger              | Triggered whenever the component gains the focus.
 JComponent          | JComponentFocusLostTrigger                | Triggered whenever the component loses the focus.
@@ -23,6 +24,7 @@ JEditorPane         | JEditorPaneDocumentChangedTrigger         | Same as JTextC
 JFormattedTextField | JFormattedTextFieldDocumentChangedTrigger | Same as JTextComponentDocumentChangedTrigger and provided for convenience.
 JFormattedTextField | JFormattedTextFieldFocusGainedTrigger     | Same as JComponentFocusGainedTrigger and provided for convenience.
 JFormattedTextField | JFormattedTextFieldFocusLostTrigger       | Same as JComponentFocusLostTrigger and provided for convenience.
+JFormattedTextField | JFormattedTextFieldKeyStrokeTrigger       | Same as ComponentKeyStrokeTrigger and provided for convenience.
 JList               | JListModelChangedTrigger                  | Triggered whenever the content of the list changes.
 JList               | JListSelectionChangedTrigger              | Triggered whenever the selection in the list changes.
 JPasswordField      | JPasswordFieldDocumentChangedTrigger      | Same as JTextComponentDocumentChangedTrigger and provided for convenience.
@@ -33,10 +35,12 @@ JSpinner            | JSpinnerModelChangedTrigger               | Triggered when
 JTable              | JTableComboBoxEditorModelChangedTrigger   | Triggered whenever the value of combobox editor for a specified cell in the table changes.
 JTable              | JTableTextEditorModelChangedTrigger       | Triggered whenever the content of the text editor for a specified cell in the table changes.
 JTextArea           | JTextAreaDocumentChangedTrigger           | Same as JTextComponentDocumentChangedTrigger and provided for convenience.
+JTextArea           | JTextFieldAreaKeyStrokeTrigger            | Same as ComponentKeyStrokeTrigger and provided for convenience.
 JTextComponent      | JTextComponentDocumentChangedTrigger      | Triggered whenever the content of the text component changes.
 JTextField          | JTextFieldDocumentChangedTrigger          | Same as JTextComponentDocumentChangedTrigger and provided for convenience.
 JTextField          | JTextFieldFocusGainedTrigger              | Same as JComponentFocusGainedTrigger and provided for convenience.
 JTextField          | JTextFieldFocusLostTrigger                | Same as JComponentFocusLostTrigger and provided for convenience.
+JTextField          | JTextFieldKeyStrokeTrigger                | Same as ComponentKeyStrokeTrigger and provided for convenience.
 JTextPane           | JTextPaneDocumentChangedTrigger           | Same as JTextComponentDocumentChangedTrigger and provided for convenience.
 JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered whenever the toggle button is selected/de-selected.
 -                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent().
