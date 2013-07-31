@@ -38,7 +38,7 @@ The ValidationFramework provides facilities to implement the complete validation
 * Source code: https://github.com/padrig64/ValidationFramework/
 * Binaries: https://github.com/padrig64/ValidationFramework/tree/master/build
 * Snapshot artifacts in Sonatype OSS Maven Repository: https://oss.sonatype.org/content/groups/public/com/google/code/validationframework/
-* Release artifacts in Maven Central: coming soon...
+* Released artifacts in Maven Central: http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.google.code.validationframework%22
 
 # License
 
