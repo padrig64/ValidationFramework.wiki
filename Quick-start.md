@@ -4,17 +4,23 @@ This page gives information to help you get started quickly.
 
 If you are using Maven and have access to the internet from your development environment, you may simply add the following dependencies to your Maven project:
 ```xml
+<!-- In any case -->
 <dependency>
     <groupId>com.google.code.validationframework</groupId>
     <artifactId>validationframework-core</artifact>
-    <version></version>
+    <version>FILL_IT_IN</version>
 </dependency>
+
+<!-- If you are using Swing and want to validate GUI components -->
 <dependency>
     <groupId>com.google.code.validationframework</groupId>
     <artifactId>validationframework-swing</artifact>
-    <version></version>
+    <version>FILL_IT_IN</version>
 </dependency>
 ```
+
+You may find the latest version of the dependencies in Maven Central:
+http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.google.code.validationframework%22
 
 # Basics
 
