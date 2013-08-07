@@ -3,10 +3,18 @@ This page gives information to help you get started quickly.
 # Project setup
 
 If you are using Maven and have access to the internet from your development environment, you may simply add the following dependencies to your Maven project:
-`<dependency>
-<groupId>com.google.code.validationframework</groupId>
-<artifactId>validationframework-core</artifact>
-</dependency>`
+```xml
+<dependency>
+    <groupId>com.google.code.validationframework</groupId>
+    <artifactId>validationframework-core</artifact>
+    <version></version>
+</dependency>
+<dependency>
+    <groupId>com.google.code.validationframework</groupId>
+    <artifactId>validationframework-swing</artifact>
+    <version></version>
+</dependency>
+```
 
 # Basics
 
