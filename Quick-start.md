@@ -1,8 +1,16 @@
 This page gives information to help you get started quickly.
 
+# Project setup
+
+If you are using Maven and have access to the internet from your development environment, you may simply add the following dependencies to your Maven project:
+`<dependency>
+<groupId>com.google.code.validationframework</groupId>
+<artifactId>validationframework-core</artifact>
+</dependency>`
+
 # Basics
 
-Each validation is implemented using a validator. A validator needs the following elements:
+Each validation (for instance, of an input field) is implemented using a validator. A validator needs the following elements:
  * One or more triggers to start the validation process: triggers can be initiated, for instance, on each key stroke in an input field, when a checkbox is ticked, when some event happens in the system, etc.;
  * One or more data providers to retrieve the data to be validated whenever the triggers are initiated: data providers can, for instance, read the text from an input field, get some data from the database, etc.;
  * One or more rules to validate the provided data and produce validation results: rules can, for instance, make sure the number entered by the user is of the correct format, check whether some text matches a regular expression, verify that some mandatory fields are filled in, check several fields against each other, etc.; validation results can be, for instance, a boolean (true for valid, false for invalid), an enumeration (OK, STRING_TOO_LONG, STRING_TOO_SHORT, and so on), etc.;
@@ -15,10 +23,6 @@ Typically, in case of validation of input fields, one validator is used to valid
 Refer to the quick reference below for a quick overview of triggers, data providers, rules, result handlers, validators and transformers the ValidationFramework provides by default, or browse through the different Java packages.
 
 You may even implement your own in order to fill some needs very specific to your project. The interfaces are very simple.
-
-# Project setup
-
-Simply grab the JAR files from the latest build of the ValidationFramework from the [build/](https://github.com/padrig64/ValidationFramework/tree/master/build) directory and put them into your class path.
 
 # Code examples
 
