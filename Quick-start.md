@@ -50,10 +50,22 @@ GeneralValidatorBuilder
     .on(new JTextFieldDocumentChange(nameTextField) // On any change in the input field,
     .read(new JTextFieldTextProvider(nameTextField) // get its text,
     .check(new StringNotEmptyRule())                // make sure the text is not empty,
-    .handleWith(new IconBooleanFeedback());         // and show the result as an icon in the lower left hand corner
+    .handleWith(new IconBooleanFeedback());         // show the result using an icon in the corner
 ```
 
-The simplest 
+This will trigger the validation whenever the contents of the input field is changed (on key strokes, copy/paste, etc.). When triggered, the text from the input field will be read and check against the rule. The rule will produce a result: true if valid, false if invalid. And finally the result will shown to the user using the result handler (feedback) as an icon in the lower left hand corner of the input field.
+
+Note that the validation is not triggered when the validator is constructed, because may not be possible in all cases to have the full validation process (most of the time, the whole panel is not yet fully constructed, or has no parent, etc.). However, it you want to trigger the validation upon construction, you may trigger it manually. For instance:
+```java
+JTextField nameTextField = new JTextField();
+...
+GeneralValidatorBuilder
+    .on(new JTextFieldDocumentChange(nameTextField) // On any change in the input field,
+    .read(new JTextFieldTextProvider(nameTextField) // get its text,
+    .check(new StringNotEmptyRule())                // make sure the text is not empty,
+    .handleWith(new IconBooleanFeedback())          // show the result using an icon in the corner
+    .trigger();                                     // trigger validation now
+```
 
 ## Validation of multiple independent fields
 
