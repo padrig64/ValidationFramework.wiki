@@ -44,14 +44,16 @@ You may even implement your own in order to fill some needs very specific to you
 
 Suppose you want to validate a single input field and make sure it does not empty:
 ```java
-JTextField nameTextField = ...
+JTextField nameTextField = new JTextField();
+...
 GeneralValidatorBuilder
-    .on(new JTextFieldDocumentChange(nameTextField)
-    .read(new JTextFieldTextProvider(nameTextField)
-    .check(new StringNotEmptyRule())
-    .handleWith(new IconBooleanFeedback());
+    .on(new JTextFieldDocumentChange(nameTextField) // On any change in the input field,
+    .read(new JTextFieldTextProvider(nameTextField) // get its text,
+    .check(new StringNotEmptyRule())                // make sure the text is not empty,
+    .handleWith(new IconBooleanFeedback());         // and show the result as an icon in the lower left hand corner
 ```
-TODO
+
+The simplest 
 
 ## Validation of multiple independent fields
 
