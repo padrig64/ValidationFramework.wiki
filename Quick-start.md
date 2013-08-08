@@ -19,7 +19,7 @@ If you are using Maven and have access to the internet from your development env
 </dependency>
 ```
 
-You may find the latest version of the dependencies in Maven Central:
+Otherwise, you may just grab the latest released artifacts from Maven Central and put them in your classpath:
 http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.google.code.validationframework%22
 
 # Basics
@@ -49,7 +49,7 @@ import static com.google.code.validationframework.base.validator.generalvalidato
 
 JTextField nameTextField = new JTextField();
 ...
-on(new JTextFieldDocumentChange(nameTextField)    // On any change in the input field,
+on(new JTextFieldDocumentChange(nameTextField))   // On any change in the input field,
   .read(new JTextFieldTextProvider(nameTextField) // get its text,
   .check(new StringNotEmptyRule())                // make sure the text is not empty,
   .handleWith(new IconBooleanFeedback());         // show the result using an icon in the corner.
@@ -57,11 +57,22 @@ on(new JTextFieldDocumentChange(nameTextField)    // On any change in the input 
 
 This will trigger the validation whenever the contents of the input field is changed (on key strokes, copy/paste, etc.). When triggered, the text from the input field will be read and check against the rule. The rule will produce a result: true if valid, false if invalid. And finally the result will shown to the user using the result handler (feedback) as an icon in the lower left hand corner of the input field.
 
+Suppose now that you want to make sure that this same field should also be less than 100 characters. You can just add another rule as follows:
+
+```java
+on(new JTextFieldDocumentChange(nameTextField))   // On any change in the input field,
+  .read(new JTextFieldTextProvider(nameTextField) // get its text,
+  .check(new StringNotEmptyRule())                // make sure the text is not empty,
+  .check(new StringLengthLessThan(100))           // make sure the text is less than 100 characters,
+  .transform(new AndBooleanAggregator())          // combine the two boolean result with an AND operator,
+  .handleWith(new IconBooleanFeedback());         // show the overall result using an icon in the corner.
+```
+
 ## Initial trigger
 
 Note that the validation is not triggered when the validator is constructed, simply because it may not be appropriate in all cases to have the validation performed at construction: most of the time, the whole panel is not yet fully constructed, or has no parent, etc.. However, it you want to trigger the validation upon construction, you may trigger it manually. For instance:
 ```java
-on(new JTextFieldDocumentChange(nameTextField)        // On any change in the input field,
+on(new JTextFieldDocumentChange(nameTextField))       // On any change in the input field,
   .read(new JTextFieldTextProvider(nameTextField)     // get its text,
   .check(new StringNotEmptyRule())                    // make sure the text is not empty,
   .handleWith(new IconBooleanFeedback(nameTextField)) // show the result using an icon in the corner.
