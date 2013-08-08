@@ -63,7 +63,7 @@ Suppose now that you want to make sure that this same field should also be less 
 on(new JTextFieldDocumentChange(nameTextField))   // On any change in the input field,
   .read(new JTextFieldTextProvider(nameTextField) // get its text,
   .check(new StringNotEmptyRule())                // make sure the text is not empty,
-  .check(new StringLengthLessThan(100))           // make sure the text is less than 100 characters,
+  .check(new StringLengthLessThanRule(100))       // make sure the text is less than 100 characters,
   .transform(new AndBooleanAggregator())          // combine the two boolean result with an AND operator,
   .handleWith(new IconBooleanFeedback());         // show the overall result using an icon in the corner.
 ```
