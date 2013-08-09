@@ -40,6 +40,8 @@ You may even implement your own in order to fill some needs very specific to you
 
 # Code examples
 
+The following examples show you how to quickly validate Swing components input using the DSL.
+
 ## Validation of a single field
 
 Suppose you want to validate a single input field and make sure it does not empty:
@@ -55,28 +57,34 @@ on(new JTextFieldDocumentChange(nameTextField))        // On any change in the i
   .handleWith(new IconBooleanFeedback(nameTextField)); // show the result using an icon in the corner.
 ```
 
-This will trigger the validation whenever the contents of the input field is changed (on key strokes, copy/paste, etc.). When triggered, the text from the input field will be read and check against the rule. The rule will produce a result: true if valid, false if invalid. And finally the result will shown to the user using the result handler (feedback) as an icon in the lower left hand corner of the input field.
+This will trigger the validation whenever the contents of the input field is changed (on key strokes, copy/paste, etc.). When triggered, the text from the input field will be read and check against the rule. The rule will produce a result: true if valid, false if invalid. And finally the result will shown to the user using the result handler as an icon in the lower left hand corner of the input field (feedback).
 
 Suppose now that you want to make sure that this same field should also be less than 100 characters. You can just add another rule as follows:
 
 ```java
-on(new JTextFieldDocumentChange(nameTextField))        // On any change in the input field,
+on(new JTextFieldDocumentChangeTrigger(nameTextField)) // On any change in the input field,
   .read(new JTextFieldTextProvider(nameTextField)      // get its text,
   .check(new StringNotEmptyRule())                     // make sure the text is not empty,
   .check(new StringLengthLessThanRule(100))            // make sure the text is less than 100 characters,
-  .transform(new AndBooleanAggregator())               // combine the two boolean result with an AND operator,
+  .transform(new AndBooleanAggregator())               // combine the two boolean results with an AND operator,
   .handleWith(new IconBooleanFeedback(nameTextField)); // show the overall result using an icon in the corner.
 ```
+
+If there is only one rule, the handleWith() method expects a result handler that can handle a single Boolean result. But if you add several rules, the handleWith() method expects a result handler that can handle a collection of Boolean results (Collection<Boolean>), unless they are previously combined.
+
+In the above example, we combine the results using the AND operator, because the input field is valid if it is not empty AND the input string is less than 100 characters.
+
+You may add several triggers, several data providers, several rules and several result handlers. You can combine and transform the provided data before they are checked by the rules. You can combine and transform the produced results before they are handled by the result handlers.
 
 ## Initial trigger
 
 Note that the validation is not triggered when the validator is constructed, simply because it may not be appropriate in all cases to have the validation performed at construction: most of the time, the whole panel is not yet fully constructed, or has no parent, etc.. However, it you want to trigger the validation upon construction, you may trigger it manually. For instance:
 ```java
-on(new JTextFieldDocumentChange(nameTextField))       // On any change in the input field,
-  .read(new JTextFieldTextProvider(nameTextField)     // get its text,
-  .check(new StringNotEmptyRule())                    // make sure the text is not empty,
-  .handleWith(new IconBooleanFeedback(nameTextField)) // show the result using an icon in the corner.
-  .trigger();                                         // Trigger validation now.
+on(new JTextFieldDocumentChangeTrigger(nameTextField)) // On any change in the input field,
+  .read(new JTextFieldTextProvider(nameTextField)      // get its text,
+  .check(new StringNotEmptyRule())                     // make sure the text is not empty,
+  .handleWith(new IconBooleanFeedback(nameTextField))  // show the result using an icon in the corner.
+  .trigger();                                          // Trigger validation now.
 ```
 
 ## Validation of multiple independent fields
