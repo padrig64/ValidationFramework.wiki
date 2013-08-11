@@ -12,7 +12,7 @@ Items marked with (v) are already implemented and are part of the framework. Ite
  * (v) Validation on groups of components without inter-dependencies;
  * (v) Validation on groups of components with inter-dependencies;
  * (v) Validation of groups within groups;
- * (-) Validation of heterogeneous fields and sub-groups;
+ * (V) Validation of heterogeneous fields and sub-groups;
  * (v) Syntax validation and semantic validation;
  * (v) Support for tables: per-cell validation;
  * (v) Support for tables: per-column validation.
