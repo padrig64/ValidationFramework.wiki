@@ -102,7 +102,11 @@ manualTrigger.trigger();
 ## Validation of multiple independent fields
 
 You may need to validate a form with multiple independent fields, but still need a conditional logic to enable/disable some Apply button, for example.
-In order to do that, you may just create a validator for each field, and an additional validator that will collect all the results from the other validators and make sure that they are all valid before enabling the Apply button. For instance:
+
+In order to do that, you may just create a validator for each field, and an additional validator that will collect all the results from the other validators and make sure that they are all valid before enabling the Apply button. The global validator will need to be triggered whenever the individual validators produce a result, will need to get these independent results and combine them into an overall result, and enable or disable the Apply button accordingly.
+
+This can be achieved by using the ResultCollector class. A ResultCollector serves as a result handler for an individual validator, and as a trigger and data provider for the global validator.
+
 ```java
 JTextField nameTextField = new JTextField();
 JCheckBox agreeCheckBox = new JCheckBox("I agree");
@@ -116,8 +120,7 @@ on(initialTrigger)                                    // On initial manual trigg
   .read(new JTextFieldTextProvider(nameTextField)     // get its text,
   .check(new StringNotEmptyRule())                    // make sure the text is not empty,
   .handleWith(new IconBooleanFeedback(nameTextField)) // show the result using an icon in the corner,
-  .handleWith(nameResultCollector)                    // and collect the result for the global validation.
-  .trigger();
+  .handleWith(nameResultCollector);                   // and collect the result for the global validation.
 
 // Create validator the "I agree" checkbox
 ResultCollector agreeResultCollector = new ResultCollector();
@@ -125,14 +128,16 @@ on(initialTrigger)                                     // On initial manual trig
   .on(new JCheckBoxModelChangedTrigger(agreeCheckBox)) // and on any change in the checkbox,
   .read(new JCheckBoxValueProvider(agreeCheckBox)      // get its selection state,
   .check(new EqualsRule(true))                         // make sure it is selected,
-  .handleWith(nameResultCollector)                     // and collect the result for the global validation.
-  .trigger();
+  .handleWith(nameResultCollector);                    // and collect the result for the global validation.
 
 // Create global validator responsible for the enabling/disabling of the Apply button
-on(nameResultCollector)        // On any validation result of the name textfield,
-  .on(agreeResultCollector)    // and on any validation result of the "I agree" checkbox,
-  .check(new AndBooleanRule()) // combine both results with an AND operator,
+collect(nameResultCollector)        // On any validation result of the name textfield,
+  .collect(agreeResultCollector)    // and on any validation result of the "I agree" checkbox,
+  .check(new AndBooleanRule())      // get both results and combine them using the AND operator,
   .handleWith(new ComponentEnablingBooleanResultHandler(applyButton); // and enable button if true.
+
+// Perform initial validation and initial enabling/disabling of the Apply button
+initialTrigger.trigger();
 ```
 
 ## Validation of multiple dependent fields
@@ -145,4 +150,4 @@ For more examples, you may check the [validationframework-demo](https://github.c
 
 Also, you may refer to the [Quick Reference](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference) page for a list of available triggers, data providers, rules, result handlers, and transformers.
 
-Finally, you may just explore the source code to see what the validation framework offers in the [validationframework-core](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) and [validationframework-swing](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) packages.
+Finally, you may just explore the source code to see what the validation framework offers in the [validationframework-core](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) and [validationframework-swing](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) modules.
