@@ -78,13 +78,26 @@ You may add several triggers, several data providers, several rules and several 
 
 ## Initial trigger
 
-Note that the validation is not triggered when the validator is constructed, simply because it may not be appropriate in all cases to have the validation performed at construction: most of the time, the whole panel is not yet fully constructed, or has no parent, etc.. However, it you want to trigger the validation upon construction, you may trigger it manually. For instance:
+Note that the validation is not triggered when the validator is constructed, simply because it may not be appropriate in all cases to have the validation performed at construction time: most of the time, the whole panel is not yet fully constructed, or has no parent, etc.. However, it you want to trigger the validation upon construction, you may trigger it manually. For instance:
 ```java
 on(new JTextFieldDocumentChangeTrigger(nameTextField)) // On any change in the input field,
   .read(new JTextFieldTextProvider(nameTextField)      // get its text,
   .check(new StringNotEmptyRule())                     // make sure the text is not empty,
   .handleWith(new IconBooleanFeedback(nameTextField))  // show the result using an icon in the corner.
   .trigger();                                          // Trigger validation now.
+```
+
+Alternatively, you may want to trigger the validation manually when you find it appropriate. In order to do so, just a ManualTrigger to the validator. For instance:
+```java
+ManualTrigger manualTrigger = new ManualTrigger();
+on(manualTrigger)                                         // On manual trigger,
+  .on(new JTextFieldDocumentChangeTrigger(nameTextField)) // or any change in the input field,
+  .read(new JTextFieldTextProvider(nameTextField)         // get its text,
+  .check(new StringNotEmptyRule())                        // make sure the text is not empty,
+  .handleWith(new IconBooleanFeedback(nameTextField))     // show the result using an icon in the corner.
+  .trigger();                                             // Trigger validation now.
+...
+manualTrigger.trigger();
 ```
 
 ## Validation of multiple independent fields
