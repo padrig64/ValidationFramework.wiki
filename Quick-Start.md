@@ -91,7 +91,7 @@ Alternatively, you may want to trigger the validation manually when you find it 
 ```java
 ManualTrigger manualTrigger = new ManualTrigger();
 on(manualTrigger)                                         // On manual trigger,
-  .on(new JTextFieldDocumentChangeTrigger(nameTextField)) // or any change in the input field,
+  .on(new JTextFieldDocumentChangeTrigger(nameTextField)) // and any change in the input field,
   .read(new JTextFieldTextProvider(nameTextField)         // get its text,
   .check(new StringNotEmptyRule())                        // make sure the text is not empty,
   .handleWith(new IconBooleanFeedback(nameTextField));    // show the result using an icon in the corner.
@@ -101,7 +101,39 @@ manualTrigger.trigger();
 
 ## Validation of multiple independent fields
 
-TODO
+You may need to validate a form with multiple independent fields, but still need a conditional logic to enable/disable some Apply button, for example.
+In order to do that, you may just create a validator for each field, and an additional validator that will collect all the results from the other validators and make sure that they are all valid before enabling the Apply button. For instance:
+```java
+JTextField nameTextField = new JTextField();
+JCheckBox agreeCheckBox = new JCheckBox("I agree");
+JButton applyButton = new JButton("Apply");
+ManualTrigger initialTrigger = new ManualTrigger();
+...
+// Create validator for the Name textfield
+ResultCollector nameResultCollector = new ResultCollector();
+on(initialTrigger)                                    // On initial manual trigger (see later),
+  .on(new JTextFieldDocumentChange(nameTextField))    // and on any change in the input field,
+  .read(new JTextFieldTextProvider(nameTextField)     // get its text,
+  .check(new StringNotEmptyRule())                    // make sure the text is not empty,
+  .handleWith(new IconBooleanFeedback(nameTextField)) // show the result using an icon in the corner,
+  .handleWith(nameResultCollector)                    // and collect the result for the global validation.
+  .trigger();
+
+// Create validator the "I agree" checkbox
+ResultCollector agreeResultCollector = new ResultCollector();
+on(initialTrigger)                                     // On initial manual trigger (see later),
+  .on(new JCheckBoxModelChangedTrigger(agreeCheckBox)) // and on any change in the checkbox,
+  .read(new JCheckBoxValueProvider(agreeCheckBox)      // get its selection state,
+  .check(new EqualsRule(true))                         // make sure it is selected,
+  .handleWith(nameResultCollector)                     // and collect the result for the global validation.
+  .trigger();
+
+// Create global validator responsible for the enabling/disabling of the Apply button
+on(nameResultCollector)        // On any validation result of the name textfield,
+  .on(agreeResultCollector)    // and on any validation result of the "I agree" checkbox,
+  .check(new AndBooleanRule()) // combine both results with an AND operator,
+  .handleWith(new ComponentEnablingBooleanResultHandler(applyButton); // and enable button if true.
+```
 
 ## Validation of multiple dependent fields
 
