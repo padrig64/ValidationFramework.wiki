@@ -145,4 +145,4 @@ For more examples, you may check the [validationframework-demo](https://github.c
 
 Also, you may refer to the [Quick Reference](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference) page for a list of available triggers, data providers, rules, result handlers, and transformers.
 
-Finally, you may just explore the source code to see what the validation framework offers in the [core](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) and [swing](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) packages.
+Finally, you may just explore the source code to see what the validation framework offers in the [validationframework-core](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) and [validationframework-swing](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) packages.
