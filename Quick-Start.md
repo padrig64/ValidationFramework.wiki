@@ -142,7 +142,7 @@ initialTrigger.trigger();
 
 ## Validation of multiple dependent fields
 
-TODO
+Coming soon
 
 ## Going further
 
