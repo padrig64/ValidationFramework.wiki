@@ -13,6 +13,7 @@ Items marked with (v) are already implemented and are part of the framework. Ite
  * (v) Validation on groups of components with inter-dependencies;
  * (v) Validation of groups within groups;
  * (v) Validation of heterogeneous fields and sub-groups;
+ * (v) Validation on another thread than the one triggering it;
  * (v) Syntax validation and semantic validation;
  * (v) Support for tables: per-cell validation;
  * (v) Support for tables: per-column validation.
@@ -20,7 +21,8 @@ Items marked with (v) are already implemented and are part of the framework. Ite
 **Feedback**
 
  * (v) Instant feedback;
- * (-) Delayed feedback;
+ * (v) Delayed feedback;
+ * (v) Feedback on another thread than the one of the validation;
  * (-) Value proposal in case of error (either automatic proposal for related components within a group), that is to say automatic correction of related components;
  * (v) Conditional logic for components (for example, enabling/disabling of an Apply button in case of valid/invalid input);
  * (v) Simple set of decorations for user assistance (icons, convenient tooltips, hints, etc.), staying close to the current look-and-feel.
@@ -42,7 +44,7 @@ Items marked with (v) are already implemented and are part of the framework. Ite
  * (v) Allow to plug custom feedbacks;
  * (v) Allow to plug custom decorations;
  * (v) Allow to plug custom validation/feedback algorithms;
- * (V) Consistent implementation of input validation throughout a whole application;
+ * (v) Consistent implementation of input validation throughout a whole application;
  * (-) Set the validation to a certain state (for example, forcing invalidation and/or its feedback);
  * (~) Anything useful you can imagine.
 
