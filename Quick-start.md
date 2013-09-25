@@ -94,8 +94,7 @@ on(manualTrigger)                                         // On manual trigger,
   .on(new JTextFieldDocumentChangeTrigger(nameTextField)) // or any change in the input field,
   .read(new JTextFieldTextProvider(nameTextField)         // get its text,
   .check(new StringNotEmptyRule())                        // make sure the text is not empty,
-  .handleWith(new IconBooleanFeedback(nameTextField))     // show the result using an icon in the corner.
-  .trigger();                                             // Trigger validation now.
+  .handleWith(new IconBooleanFeedback(nameTextField));    // show the result using an icon in the corner.
 ...
 manualTrigger.trigger();
 ```
@@ -108,6 +107,8 @@ TODO
 
 TODO
 
-## More examples
+## Going further
 
 For more examples, you may check the [validationframework-demo](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-demo) module in the source code.
+
+Also, you may refer to the following page for a list of available triggers, data providers, rules, result handlers, and transformers:
