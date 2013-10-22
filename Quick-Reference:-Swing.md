@@ -112,10 +112,10 @@ TabIconBooleanFeedback                    | Boolean |
 
 Validators glue all triggers, data providers, rules and result handlers together.
 
-There are no specific validator for Swing. Refer to the Quick Reference: Core page.
+There are no specific validator for Swing. Refer to the [Quick Reference: Core](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-Core) page.
 
 # Transformers
 
 Transformers can be used in some data providers, rules, result handlers and validators to convert or aggregate the manipulated data.
 
-There are no specific transformer for Swing. Refer to the Quick Reference: Core page.
+There are no specific transformer for Swing. Refer to the [Quick Reference: Core](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-Core) page.
