@@ -4,7 +4,7 @@ This page gives a quick overview and description of all entities of the Validati
 
 Triggers start the validation process when validation is needed.
 
-Here is a list of all concrete triggers available in the validationframework-core module:
+Here is a list of all concrete triggers available in the [validationframework-core] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) module:
 
 Trigger               | Description
 ----------------------|---------------------------------------------------------------------------------------
