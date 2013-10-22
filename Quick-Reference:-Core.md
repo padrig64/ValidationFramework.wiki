@@ -17,7 +17,7 @@ ResultCollector       | Triggered whenever it processes the result of another va
 
 Data provides retrieve the data to be validation the triggers are initiated.
 
-Here is a list of all concrete data providers available in the validationframework-core module:
+Here is a list of all concrete data providers available in the [validationframework-core] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) module:
 
 Data provider             | Output        | Description
 --------------------------|---------------|-------------------------------------------------------------------
@@ -30,7 +30,7 @@ TransformedDataProvider   | \<TDPO\>      | Transforms the output of a wrapped d
 
 Rules validate the data from the data providers and produce results.
 
-Here is a list of all concrete rules available in the validationframework-core modules:
+Here is a list of all concrete rules available in the [validationframework-core] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) module:
 
 Rule                                 | Input                 | Output  | Description
 -------------------------------------|-----------------------|---------|--------------------------------------
@@ -61,7 +61,7 @@ TransformerRule                      | \<RI\>                | \<RO\>  |
 
 Result handlers process the results of the rules.
 
-Here is a list of all concrete result handlers available in the validationframework-core and validationframework-swing modules:
+Here is a list of all concrete result handlers available in the [validationframework-core] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) module:
 
 Result handler           | Input   | Description
 -------------------------|---------|--------------------------------------------------------------------------
@@ -75,7 +75,7 @@ TransformedResultHandler | \<RHI\> | Transforms the result and delegates its han
 
 Validators glue all triggers, data providers, rules and result handlers together.
 
-Here is a list of all concrete validators available in the validationframework-core module:
+Here is a list of all concrete validators available in the [validationframework-core] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) module:
 
 Validator                  | Data provider output | Rule input | Rule output | Result handler input | Description
 ---------------------------|----------------------|------------|-------------|----------------------|---------
@@ -91,7 +91,7 @@ GeneralValidator           | \<DPO\>              | \<RI\>     | \<RO\>      | \
 
 Transformers can be used in some data providers, rules, result handlers and validators to convert or aggregate the manipulated data.
 
-Here is a list of all concrete transformers available in the validationframework-core module:
+Here is a list of all concrete transformers available in the [validationframework-core] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) module:
 
 Transformer                  | Input                 | Output          | Description
 -----------------------------|-----------------------|-----------------|--------------------------------------
