@@ -4,7 +4,7 @@ This page gives a quick overview and description of all entities of the Validati
 
 Triggers start the validation process when validation is needed.
 
-Here is a list of all concrete triggers available in the validationframework-swing module:
+Here is a list of all concrete triggers available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
 Component           | Trigger                                   | Description
 --------------------|-------------------------------------------|---------------------------------------------
@@ -48,7 +48,7 @@ JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered when
 
 Data provides retrieve the data to be validation the triggers are initiated.
 
-Here is a list of all concrete data providers available in the validationframework-swing module:
+Here is a list of all concrete data providers available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
 Component           | Data provider                             | Output                | Description
 --------------------|-------------------------------------------|-----------------------|---------------------
@@ -85,7 +85,7 @@ JToggleButton       | JToggleButtonValueProvider                | Boolean       
 
 Rules validate the data from the data providers and produce results.
 
-Here is a list of all concrete rules available in the validationframework-swing module:
+Here is a list of all concrete rules available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
 Rule                                 | Input                 | Output  | Description
 -------------------------------------|-----------------------|---------|--------------------------------------
@@ -96,7 +96,7 @@ JSpinnerFormatterRule                | String                | Boolean |
 
 Result handlers process the results of the rules.
 
-Here is a list of all concrete result handlers available in the validationframework-swing module:
+Here is a list of all concrete result handlers available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
 Result handler                            | Input   | Description
 ------------------------------------------|---------|---------------------------------------------------------
