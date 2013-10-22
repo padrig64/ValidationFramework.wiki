@@ -4,7 +4,7 @@ This page gives a quick overview and description of all entities of the Validati
 
 Triggers start the validation process when validation is needed.
 
-Here is a list of all concrete triggers available in the validationframework-core and validationframework-swing modules:
+Here is a list of all concrete triggers available in the validationframework-swing module:
 
 Component           | Trigger                                   | Description
 --------------------|-------------------------------------------|---------------------------------------------
@@ -43,19 +43,15 @@ JTextField          | JTextFieldFocusLostTrigger                | Same as JCompo
 JTextField          | JTextFieldKeyStrokeTrigger                | Same as ComponentKeyStrokeTrigger and provided for convenience.
 JTextPane           | JTextPaneDocumentChangedTrigger           | Same as JTextComponentDocumentChangedTrigger and provided for convenience.
 JToggleButton       | JToggleButtonModelChangedTrigger          | Triggered whenever the toggle button is selected/de-selected.
--                   | ManualTrigger                             | Triggered upon call to fireTriggerEvent().
--                   | PropertyChangeTrigger                     | Implementing the PropertyChangeListener ins, triggered whenever the registered properties change.
--                   | ResultCollector                           | Triggered whenever it processes the result of another validator.
 
 # Data providers
 
 Data provides retrieve the data to be validation the triggers are initiated.
 
-Here is a list of all concrete data providers available in the validationframework-core and validationframework-swing modules:
+Here is a list of all concrete data providers available in the validationframework-swing module:
 
 Component           | Data provider                             | Output                | Description
 --------------------|-------------------------------------------|-----------------------|---------------------
--                   | ResultCollector                           | \<RHI\>               | Provides the result of another validator.
 ButtonGroup         | ButtonGroupSelectedIndexProvider          | Integer               | Provides the index of the selected checkbox, radio button or toggle button in the button group.
 ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | ButtonModel           | Provides the return value of ButtonGroup#getSelection().
 JCheckBox           | JCheckBoxValueProvider                    | Boolean               | Same as JToggleButtonValueProvider and provided for convenience.
@@ -89,78 +85,37 @@ JToggleButton       | JToggleButtonValueProvider                | Boolean       
 
 Rules validate the data from the data providers and produce results.
 
-Here is a list of all concrete rules available in the validationframework-core and validationframework-swing modules:
+Here is a list of all concrete rules available in the validationframework-swing module:
 
 Rule                                 | Input                 | Output  | Description
 -------------------------------------|-----------------------|---------|--------------------------------------
-AggregationRule                      | Collection\<RI\>      | \<RO\>  |
-AndBooleanRule                       | Collection\<Boolean\> | Boolean | 
-AndCompositeBooleanRule              | \<RI\>                | Boolean |
 JFormattedTextFieldFormatterRule     | String                | Boolean |
 JSpinnerFormatterRule                | String                | Boolean |
-NegateBooleanRule                    | \<RI\>                | Boolean | Negates the boolean result of another rule.
-NotNullBooleanRule                   | Object                | Boolean |
-NullBooleanRule                      | Object                | Boolean |
-NumberEqualToRule                    | Number                | Boolean |
-NumberGreaterThanOrEqualToRule       | Number                | Boolean |
-NumberGreaterThanRule                | Number                | Boolean |
-NumberLessThanOrEqualToRule          | Number                | Boolean |
-NumberLessThanRule                   | Number                | Boolean |
-OrBooleanRule                        | Collection\<Boolean\> | Boolean |
-OrCompositeBooleanRule               | \<RI\>                | Boolean |
-StringLengthEqualToRule              | String                | Boolean |
-StringLengthGreaterThanOrEqualToRule | String                | Boolean |
-StringLengthGreaterThanRule          | String                | Boolean |
-StringLengthLessThanOrEqualToRule    | String                | Boolean |
-StringLengthLessThanRule             | String                | Boolean |
-StringRegexRule                      | String                | Boolean |
-TransformerRule                      | \<RI\>                | \<RO\>  |
 
 # Result handlers
 
 Result handlers process the results of the rules.
 
-Here is a list of all concrete result handlers available in the validationframework-core and validationframework-swing modules:
+Here is a list of all concrete result handlers available in the validationframework-swing module:
 
 Result handler                            | Input   | Description
-------------------------------------------|---------|------------
+------------------------------------------|---------|---------------------------------------------------------
 CellIconBooleanFeedback                   | Boolean |
 ComponentDisablingBooleanResultHandler    | Boolean |
 ComponentEnablingBooleanResultHandler     | Boolean |
 ComponentInvisibilityBooleanResultHandler | Boolean |
 ComponentVisibilityBooleanResultHandler   | Boolean |
-CompositeResultHandler                    | \<RHI\> |
 IconBooleanFeedback                       | Boolean |
-PrintStreamResultHandler                  | \<RHI\> |
-ResultCollector                           | \<RHI\> |
 TabIconBooleanFeedback                    | Boolean |
 
 # Validators
 
 Validators glue all triggers, data providers, rules and result handlers together.
 
-Here is a list of all concrete validators available in the validationframework-core module:
-
-Validator                  | Data provider output | Rule input | Rule output | Result handler input | Description
----------------------------|----------------------|------------|-------------|----------------------|-----------
-AndSimpleValidator         | \<DPO\>              | \<DPO\>    | Boolean     | Boolean              | Upon any trigger, each data provider will be used, each piece of data retrieved will be checked against all rules, all boolean results will be combined using the AND operator, and the combined result will be processed by all result handlers.
-DefaultMappableValidator   | \<DPO\>              | \<DPO\>    | \<RO\>      | \<RO\>               | Upon any trigger, each data provider mapped to the initiated trigger will be used, each piece of data retrieved will be checked against each rule mapped to the data providers, each result will be processed by all result handlers mapped to the rules.
-DefaultSimpleValidator     | \<DPO\>              | \<DPO\>    | \<RO\>      | \<RO\>               | Upon any trigger, each data providers will be used, each piece of data retrieved will be checked against each rule, each result will be processed by each result handler.
-OrSimpleValidator          | \<DPO\>              | \<DPO\>    | Boolean     | Boolean              | Upon any trigger, all data providers will be used, all retrieved data will be checked against all rules, all boolean results will be combined using the AND operator, and the combined result will be processed by all result handlers.
-ResultAggregationValidator | \<DPO\>              | \<DPO\>    | \<RO\>      | \<RHI\>              | Upon any trigger, all data providers will be used, all retrieved data will be checked against all rules, all results will be combined using a specified aggregator (transformer), and the aggregated result will be processed by all result handlers.
-ResultCollectorValidator   | \<DPO\>              | \<DPO\>    | \<RO\>      | \<RO\>               | Upon any trigger and any result produced by the rules collected from other validators, all data providers will used (including the result collectors giving the results from the other validators), all provided data will be gather into a collection and passed to all the rules, all results will be processed by all result handlers.
-GeneralValidator           | \<DPO\>              | \<RI\>     | \<RO\>      | \<RHI\>              | All-purpose validator doing all the above and allowing to transform the data providers output, rules input, rules output and results handler input.
+There are no specific validator for Swing. Refer to the Quick Reference: Core page.
 
 # Transformers
 
 Transformers can be used in some data providers, rules, result handlers and validators to convert or aggregate the manipulated data.
 
-Here is a list of all concrete transformers available in the validationframework-core module:
-
-Transformer                  | Input                 | Output          | Description
------------------------------|-----------------------|-----------------|--------------------------------------
-AndBooleanAggregator         | Collection\<Boolean\> | Boolean         | Performs the AND operation with all input booleans of the collection.
-CastTranformer               | \<I\>                 | \<O\>           | Casts the input of type \<I\> to \<O\>.
-CollectionElementTransformer | Collection\<I\>       | Collection\<O\> | Transforms each element of the input collection using a specified element transformer.
-OrBooleanAggregator          | Collection\<Boolean\> | Boolean         | Performs the OR operation with all input booleans of the collection.
-ToStringTransformer          | \<I\>                 | String          | Uses the toString() method of the input object of type \<I\>.
+There are no specific transformer for Swing. Refer to the Quick Reference: Core page.
