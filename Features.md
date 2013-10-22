@@ -32,7 +32,7 @@ Items marked with (v) are already implemented and are part of the framework. Ite
  * (v) Most generic concepts as possible (validation trigger -> data reader -> validation algorithm -> validation rules -> validation results -> feedback to user -> component decorations);
  * (v) Easily pluggable to custom/special components;
  * (v) Bundled support for Swing components;
- * (-) Bundled support for JavaFX 2;
+ * (~) Bundled support for JavaFX 2;
  * (-) Bundled support for other libraries;
  * (v) Allow validation not only for GUI components through pluggable architecture (however, GUI validation is the focus of the framework);
  * (v) Flexibility of use (one validator for the whole application, or one validator per input component, or whatever);
