@@ -27,7 +27,8 @@ The ValidationFramework provides facilities to implement the complete validation
 # Documentation
 
 * [Quick Start](https://github.com/padrig64/ValidationFramework/wiki/Quick-Start)
-* [Quick Reference](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference)
+* [Quick Reference: Core](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference)
+* [Quick Reference: Swing](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference)
 * [Features](https://github.com/padrig64/ValidationFramework/wiki/Features)
 * [Architecture](https://github.com/padrig64/ValidationFramework/wiki/Architecture)
 * [HOWTOs](https://github.com/padrig64/ValidationFramework/wiki/Howtos)
