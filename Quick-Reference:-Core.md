@@ -19,10 +19,12 @@ Data provides retrieve the data to be validation the triggers are initiated.
 
 Here is a list of all concrete data providers available in the validationframework-core module:
 
-Data provider                             | Output                | Description
-------------------------------------------|-----------------------|---------------------
-ResultCollector                           | \<RHI\>               | Provides the result of a previously triggered validation
-TransformedDataProvider
+Data provider             | Output        | Description
+--------------------------|---------------|-------------------------------------------------------------------
+ListCompositeDataProvider | List\<DPO\>   | Provides a list of output from wrapped data providers.
+MapCompositeDataProvider  | Map\<K, DPO\> | Provides a map of output from wrapped data providers associated with keys.
+ResultCollector           | \<RHI\>       | Provides the result of a previously triggered validation.
+TransformedDataProvider   | \<TDPO\>      | Transforms the output of a wrapped data provider.
 
 # Rules
 
