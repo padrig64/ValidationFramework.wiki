@@ -47,7 +47,7 @@ You may even implement your own in order to fill some needs very specific to you
 
 # Code examples
 
-The following examples show you how to quickly validate Swing components input using the DSL.
+The following examples show you how to quickly validate Swing components input using the DSL. Validation of JavaFX components follow the exact same principles.
 
 ## Validation of a single field
 
