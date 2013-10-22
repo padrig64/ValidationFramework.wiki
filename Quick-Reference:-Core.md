@@ -30,16 +30,15 @@ TransformedDataProvider   | \<TDPO\>      | Transforms the output of a wrapped d
 
 Rules validate the data from the data providers and produce results.
 
-Here is a list of all concrete rules available in the validationframework-core and validationframework-swing modules:
+Here is a list of all concrete rules available in the validationframework-core modules:
 
 Rule                                 | Input                 | Output  | Description
 -------------------------------------|-----------------------|---------|--------------------------------------
-AggregationRule                      | Collection\<RI\>      | \<RO\>  |
+AggregatorRule                       | Collection\<RI\>      | \<RO\>  |
 AndBooleanRule                       | Collection\<Boolean\> | Boolean | 
 AndCompositeBooleanRule              | \<RI\>                | Boolean |
-JFormattedTextFieldFormatterRule     | String                | Boolean |
-JSpinnerFormatterRule                | String                | Boolean |
-NegateBooleanRule                    | \<RI\>                | Boolean | Negates the boolean result of another rule.
+EqualsRule                           | \<RI\>                | Boolean | Checks whether the input object is equal to a specified object.
+NegateBooleanRule                    | \<RI\>                | Boolean | Negates the boolean result of a wrapped rule.
 NotNullBooleanRule                   | Object                | Boolean |
 NullBooleanRule                      | Object                | Boolean |
 NumberEqualToRule                    | Number                | Boolean |
@@ -54,6 +53,7 @@ StringLengthGreaterThanOrEqualToRule | String                | Boolean |
 StringLengthGreaterThanRule          | String                | Boolean |
 StringLengthLessThanOrEqualToRule    | String                | Boolean |
 StringLengthLessThanRule             | String                | Boolean |
+StringNotEmptyRule                   | String                | Boolean | Makes sure the input string is not empty.
 StringRegexRule                      | String                | Boolean |
 TransformerRule                      | \<RI\>                | \<RO\>  |
 
@@ -63,18 +63,13 @@ Result handlers process the results of the rules.
 
 Here is a list of all concrete result handlers available in the validationframework-core and validationframework-swing modules:
 
-Result handler                            | Input   | Description
-------------------------------------------|---------|------------
-CellIconBooleanFeedback                   | Boolean |
-ComponentDisablingBooleanResultHandler    | Boolean |
-ComponentEnablingBooleanResultHandler     | Boolean |
-ComponentInvisibilityBooleanResultHandler | Boolean |
-ComponentVisibilityBooleanResultHandler   | Boolean |
-CompositeResultHandler                    | \<RHI\> |
-IconBooleanFeedback                       | Boolean |
-PrintStreamResultHandler                  | \<RHI\> |
-ResultCollector                           | \<RHI\> |
-TabIconBooleanFeedback                    | Boolean |
+Result handler           | Input   | Description
+-------------------------|---------|--------------------------------------------------------------------------
+CompositeResultHandler   | \<RHI\> |
+PrintStreamResultHandler | \<RHI\> |
+ResultCollector          | \<RHI\> |
+SimpleResultCollector    | \<RHI\> |
+TransformedResultHandler | \<RHI\> | Transforms the result and delegates its handling to a wrapped result handler.
 
 # Validators
 
@@ -83,7 +78,7 @@ Validators glue all triggers, data providers, rules and result handlers together
 Here is a list of all concrete validators available in the validationframework-core module:
 
 Validator                  | Data provider output | Rule input | Rule output | Result handler input | Description
----------------------------|----------------------|------------|-------------|----------------------|-----------
+---------------------------|----------------------|------------|-------------|----------------------|---------
 AndSimpleValidator         | \<DPO\>              | \<DPO\>    | Boolean     | Boolean              | Upon any trigger, each data provider will be used, each piece of data retrieved will be checked against all rules, all boolean results will be combined using the AND operator, and the combined result will be processed by all result handlers.
 DefaultMappableValidator   | \<DPO\>              | \<DPO\>    | \<RO\>      | \<RO\>               | Upon any trigger, each data provider mapped to the initiated trigger will be used, each piece of data retrieved will be checked against each rule mapped to the data providers, each result will be processed by all result handlers mapped to the rules.
 DefaultSimpleValidator     | \<DPO\>              | \<DPO\>    | \<RO\>      | \<RO\>               | Upon any trigger, each data providers will be used, each piece of data retrieved will be checked against each rule, each result will be processed by each result handler.
@@ -103,5 +98,6 @@ Transformer                  | Input                 | Output          | Descrip
 AndBooleanAggregator         | Collection\<Boolean\> | Boolean         | Performs the AND operation with all input booleans of the collection.
 CastTranformer               | \<I\>                 | \<O\>           | Casts the input of type \<I\> to \<O\>.
 CollectionElementTransformer | Collection\<I\>       | Collection\<O\> | Transforms each element of the input collection using a specified element transformer.
+NegateBooleanTransformer     | Boolean               | Boolean         | Negates the input boolean.
 OrBooleanAggregator          | Collection\<Boolean\> | Boolean         | Performs the OR operation with all input booleans of the collection.
 ToStringTransformer          | \<I\>                 | String          | Uses the toString() method of the input object of type \<I\>.
