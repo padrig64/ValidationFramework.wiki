@@ -140,13 +140,9 @@ collect(nameResultCollector)        // On any validation result of the name text
 initialTrigger.trigger();
 ```
 
-## Validation of multiple dependent fields
-
-Coming soon
-
 ## Going further
 
-For more examples, you may check the [validationframework-demo](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-demo) module in the source code.
+For more examples of input validation in Swing and JavaFX, you may check the [validationframework-demo](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-demo) module in the source code.
 
 Also, you may refer to the [Quick Reference](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference) page for a list of available triggers, data providers, rules, result handlers, and transformers.
 
