@@ -59,7 +59,7 @@ import static com.google.code.validationframework.base.validator.generalvalidato
 JTextField nameTextField = new JTextField();
 ...
 on(new JTextFieldDocumentChange(nameTextField))        // On any change in the input field,
-  .read(new JTextFieldTextProvider(nameTextField)      // get its text,
+  .read(new JTextFieldTextProvider(nameTextField))     // get its text,
   .check(new StringNotEmptyRule())                     // make sure the text is not empty,
   .handleWith(new IconBooleanFeedback(nameTextField)); // show the result using an icon in the corner.
 ```
@@ -70,7 +70,7 @@ Suppose now that you want to make sure that this same field should also be less 
 
 ```java
 on(new JTextFieldDocumentChangeTrigger(nameTextField)) // On any change in the input field,
-  .read(new JTextFieldTextProvider(nameTextField)      // get its text,
+  .read(new JTextFieldTextProvider(nameTextField))     // get its text,
   .check(new StringNotEmptyRule())                     // make sure the text is not empty,
   .check(new StringLengthLessThanRule(100))            // make sure the text is less than 100 characters,
   .transform(new AndBooleanAggregator())               // combine the two boolean results with an AND operator,
@@ -88,7 +88,7 @@ You may add several triggers, several data providers, several rules and several 
 Note that the validation is not triggered when the validator is constructed, simply because it may not be appropriate in all cases to have the validation performed at construction time: most of the time, the whole panel is not yet fully constructed, or has no parent, etc.. However, it you want to trigger the validation upon construction, you may trigger it manually. For instance:
 ```java
 on(new JTextFieldDocumentChangeTrigger(nameTextField)) // On any change in the input field,
-  .read(new JTextFieldTextProvider(nameTextField)      // get its text,
+  .read(new JTextFieldTextProvider(nameTextField))     // get its text,
   .check(new StringNotEmptyRule())                     // make sure the text is not empty,
   .handleWith(new IconBooleanFeedback(nameTextField))  // show the result using an icon in the corner.
   .trigger();                                          // Trigger validation now.
@@ -99,7 +99,7 @@ Alternatively, you may want to trigger the validation manually when you find it 
 ManualTrigger manualTrigger = new ManualTrigger();
 on(manualTrigger)                                         // On manual trigger,
   .on(new JTextFieldDocumentChangeTrigger(nameTextField)) // and any change in the input field,
-  .read(new JTextFieldTextProvider(nameTextField)         // get its text,
+  .read(new JTextFieldTextProvider(nameTextField))        // get its text,
   .check(new StringNotEmptyRule())                        // make sure the text is not empty,
   .handleWith(new IconBooleanFeedback(nameTextField));    // show the result using an icon in the corner.
 ...
@@ -124,7 +124,7 @@ ManualTrigger initialTrigger = new ManualTrigger();
 ResultCollector nameResultCollector = new ResultCollector();
 on(initialTrigger)                                    // On initial manual trigger (see later),
   .on(new JTextFieldDocumentChange(nameTextField))    // and on any change in the input field,
-  .read(new JTextFieldTextProvider(nameTextField)     // get its text,
+  .read(new JTextFieldTextProvider(nameTextField))    // get its text,
   .check(new StringNotEmptyRule())                    // make sure the text is not empty,
   .handleWith(new IconBooleanFeedback(nameTextField)) // show the result using an icon in the corner,
   .handleWith(nameResultCollector);                   // and collect the result for the global validation.
@@ -133,7 +133,7 @@ on(initialTrigger)                                    // On initial manual trigg
 ResultCollector agreeResultCollector = new ResultCollector();
 on(initialTrigger)                                     // On initial manual trigger (see later),
   .on(new JCheckBoxModelChangedTrigger(agreeCheckBox)) // and on any change in the checkbox,
-  .read(new JCheckBoxValueProvider(agreeCheckBox)      // get its selection state,
+  .read(new JCheckBoxValueProvider(agreeCheckBox))     // get its selection state,
   .check(new EqualsRule(true))                         // make sure it is selected,
   .handleWith(nameResultCollector);                    // and collect the result for the global validation.
 
