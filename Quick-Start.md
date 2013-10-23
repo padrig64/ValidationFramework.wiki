@@ -141,7 +141,7 @@ on(initialTrigger)                                     // On initial manual trig
 collect(nameResultCollector)        // On any validation result of the name textfield,
   .collect(agreeResultCollector)    // and on any validation result of the "I agree" checkbox,
   .check(new AndBooleanRule())      // get both results and combine them using the AND operator,
-  .handleWith(new ComponentEnablingBooleanResultHandler(applyButton); // and enable button if true.
+  .handleWith(new ComponentEnablingBooleanResultHandler(applyButton)); // and enable button if true.
 
 // Perform initial validation and initial enabling/disabling of the Apply button
 initialTrigger.trigger();
