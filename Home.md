@@ -1,4 +1,4 @@
-The ValidationFramework is a simple and flexible Java framework mainly (but not strictly) designed to validate user input in GUI components and provide appropriate feedback to the user.
+The ValidationFramework is a simple and flexible framework mainly (but not strictly) designed to validate user input and provide appropriate feedback. Although currently supporting Swing and JavaFX by default, it can be easily adapted and extended for other purposes.
 
 This page gives some general information about the project.
 
