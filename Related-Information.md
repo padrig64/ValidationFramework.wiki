@@ -1,0 +1,30 @@
+# Motivation
+
+Extensive work with Swing
+Large projects
+Swing: lots of code for simple validation
+Swing: lots of redundant code, re-use needed
+Swing: no real structure for form validation or more complex validation
+Binding with domain models and back-end
+Other frameworks: easy to use but not flexible enough
+Other frameworks: very flexible but still a lot of code to be written
+Other frameworks: not covering validation from triggers till actual feedback presentation (not only validation error messages) 
+Other framework: license too restrictive
+Support for custom controls
+Validation not at domain model level, because possibly single M for multiple VC and vice-versa
+Support for other frameworks than Swing
+Multiple validation philosophies
+Validation of components not in a form of a form
+
+ValidationFramework => One of the most permissive license
+4 keys concepts that are highly re-usable, customizable, and new implementations easy to implement
+ |_ Trigger: when to validate
+ |_ DataProvider: what to validate (gathering the data to be validated, not always in the component under user interaction and showing feedback)
+ |_ Rule: how to validate (producing validation results, not only boolean)
+ |_ ResultHandler: what to do with the validation result (feedback, conditional logic, data binding, etc.)
+Validator glues everything together
+
+Same mechanism everywhere, convenience layer on top of it => easy to understand and maintain
+No particular need of special component to validate or to show validation result, although still possible if wanted
+Swing layer: allow commit to component's model, but not domain model => easiest to implement proper interaction
+Not based on reflection/introspection: rely on compilation has much as possible => many programming errors detected at compile time, not at runtime
