@@ -1,4 +1,30 @@
+This page explains the origin of the ValidationFramework, the problems it is means to solve and the philosophy behind it.
+
 # Motivation
+
+## Original problem
+
+TODO
+
+## Potential third-party solutions
+
+TODO
+
+## Custom solution
+
+TODO
+
+### Analysis
+
+TODO
+
+### Requirements
+
+TODO
+
+### Design
+
+# Input and third-party solutions
 
 Extensive work with Swing
 
