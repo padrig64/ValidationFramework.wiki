@@ -74,6 +74,8 @@ Not based on reflection/introspection: rely on compilation has much as possible 
 
 Not primarily based on annotations: hard to achieve something relying on compilation and IDE auto-completion
 
+Programmer in control on what thread validation should occur
+
 ### Requirements summary
 
 TODO
