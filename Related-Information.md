@@ -78,6 +78,4 @@ Not primarily based on annotations: hard to achieve something relying on compila
 
 TODO
 
-### Design
-
 # Input and third-party solutions
