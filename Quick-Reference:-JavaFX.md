@@ -13,7 +13,7 @@ EventHandlerTrigger           | Trigger that can be added as an EventHandler (e.
 InvalidationListenerTrigger   | Trigger that can be added as an InvalidationListener (e.g. to a bindable property or any other Observable objects).
 ObservableInvalidationTrigger | Triggered when the wrapped Observable is invalidated (e.g. a bindable property).
 ObservableValueChangeTrigger  | Triggered when the wrapped ObservableValue is changed (e.g. a bindable property).
-RunLaterTrigger               | Trigger wrapper to re-schedule later on the Application Thread.
+RunLaterTrigger               | Trigger wrapper to re-schedule later on the JavaFX Application Thread.
 
 # Data providers
 
@@ -21,9 +21,9 @@ Data provides retrieve the data to be validation the triggers are initiated.
 
 Here is a list of all concrete data providers available in the [validationframework-javafx] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-javafx/src/main/java/com/google/code/validationframework/javafx) module:
 
-Data provider          | Output   | Description
------------------------|----------|---------------------------------------------------------------------------
-ObservableValueTrigger | \<DPO\>  |
+Data provider           | Output   | Description
+------------------------|----------|--------------------------------------------------------------------------
+ObservableValueProvider | \<DPO\>  | Provides the value of the ObservableValue object (e.g. of a bindable property).
 
 # Rules
 
@@ -39,8 +39,8 @@ Here is a list of all concrete result handlers available in the [validationframe
 
 Result handler                   | Input   | Description
 ---------------------------------|---------|------------------------------------------------------------------
-RunLaterResultHandler            | \<RHI\> |
-WritableValueSetterResultHandler | \<RHI\> |
+RunLaterResultHandler            | \<RHI\> | Result handler wrapper to re-schedule later on the JavaFX Application Thread.
+WritableValueSetterResultHandler | \<RHI\> | Sets the result in a WritableValue object (e.g. in a bindable property).
 
 # Validators
 
