@@ -11,14 +11,14 @@ If you are using Maven and have access to the internet from your development env
     <version>FILL_IT_IN</version>
 </dependency>
 
-<!-- If you are using Swing -->
+<!-- If you are using Swing (for Java 6 and up) -->
 <dependency>
     <groupId>com.google.code.validationframework</groupId>
     <artifactId>validationframework-swing</artifact>
     <version>FILL_IT_IN</version>
 </dependency>
 
-<!-- If you are using JavaFX -->
+<!-- If you are using JavaFX (for Java 7 and up) -->
 <dependency>
     <groupId>com.google.code.validationframework</groupId>
     <artifactId>validationframework-javafx</artifact>
