@@ -11,8 +11,8 @@ Trigger                       | Description
 ChangeListenerTrigger         | Trigger that can be added as a ChangeListener (e.g. to a bindable property or any other ObservableValue objects).
 EventHandlerTrigger           | Trigger that can be added as an EventHandler (e.g. to a Node).
 InvalidationListenerTrigger   | Trigger that can be added as an InvalidationListener (e.g. to a bindable property or any other Observable objects).
-ObservableInvalidationTrigger | Trigger wrapping
-ObservableValueChangeTrigger  |
+ObservableInvalidationTrigger | Triggered when the wrapped Observable is invalidated (e.g. a bindable property).
+ObservableValueChangeTrigger  | Triggered when the wrapped ObservableValue is changed (e.g. a bindable property).
 RunLaterTrigger               | Trigger wrapper to re-schedule later on the Application Thread.
 
 # Data providers
