@@ -107,6 +107,7 @@ ComponentInvisibilityBooleanResultHandler | Boolean |
 ComponentVisibilityBooleanResultHandler   | Boolean |
 IconBooleanFeedback                       | Boolean |
 TabIconBooleanFeedback                    | Boolean |
+InvokeLaterResultHandler                  | <RHI>   | Result handler wrapper to re-schedule later on the Event Dispatch Thread.
 
 # Validators
 
