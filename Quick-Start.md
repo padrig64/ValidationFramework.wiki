@@ -149,7 +149,7 @@ initialTrigger.trigger();
 
 ## Going further
 
-For more examples of input validation in Swing and JavaFX, you may check the [validationframework-demo](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-demo) module in the source code.
+For more examples of input validation in Swing and JavaFX, you may check the [validationframework-demo](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-demo/src/main/java/com/google/code/validationframework/demo) module in the source code.
 
 Also, you may refer to the Quick Reference pages for the [Core](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-Core), [Swing](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-Swing) and [JavaFX](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-JavaFX) modules for a list of available triggers, data providers, rules, result handlers, and transformers.
 
