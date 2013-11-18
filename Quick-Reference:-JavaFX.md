@@ -21,9 +21,9 @@ Data provides retrieve the data to be validation the triggers are initiated.
 
 Here is a list of all concrete data providers available in the [validationframework-javafx] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-javafx/src/main/java/com/google/code/validationframework/javafx) module:
 
-Data provider          | Output | Description
------------------------|--------|-----------------------------------------------------------------------------
-ObservableValueTrigger | <DPO>  |
+Data provider          | Output   | Description
+-----------------------|----------|---------------------------------------------------------------------------
+ObservableValueTrigger | \<DPO\>  |
 
 # Rules
 
@@ -37,10 +37,10 @@ Result handlers process the results of the rules.
 
 Here is a list of all concrete result handlers available in the [validationframework-javafx] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-javafx/src/main/java/com/google/code/validationframework/javafx) module:
 
-Result handler                   | Input | Description
----------------------------------|-------|--------------------------------------------------------------------
-RunLaterResultHandler            | <RHI> |
-WritableValueSetterResultHandler | <RHI> |
+Result handler                   | Input   | Description
+---------------------------------|---------|------------------------------------------------------------------
+RunLaterResultHandler            | \<RHI\> |
+WritableValueSetterResultHandler | \<RHI\> |
 
 # Validators
 
