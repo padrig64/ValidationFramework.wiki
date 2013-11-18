@@ -8,10 +8,10 @@ Here is a list of all concrete triggers available in the [validationframework-ja
 
 Trigger                       | Description
 ------------------------------|-------------------------------------------------------------------------------
-ChangeListenerTrigger         |
-EventHandlerTrigger           |
-InvalidationListenerTrigger   |
-ObservableInvalidationTrigger |
+ChangeListenerTrigger         | Trigger that can be added as a ChangeListener (e.g. to a bindable property or any other ObservableValue objects).
+EventHandlerTrigger           | Trigger that can be added as an EventHandler (e.g. to a Node).
+InvalidationListenerTrigger   | Trigger that can be added as an InvalidationListener (e.g. to a bindable property or any other Observable objects).
+ObservableInvalidationTrigger | Trigger wrapping
 ObservableValueChangeTrigger  |
 RunLaterTrigger               | Trigger wrapper to re-schedule later on the Application Thread.
 
