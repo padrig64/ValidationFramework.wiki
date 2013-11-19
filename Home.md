@@ -32,7 +32,6 @@ The ValidationFramework provides facilities to implement the complete validation
 * [Quick Reference: JavaFX](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-JavaFX)
 * [Features](https://github.com/padrig64/ValidationFramework/wiki/Features)
 * [Architecture](https://github.com/padrig64/ValidationFramework/wiki/Architecture)
-* [HOWTOs](https://github.com/padrig64/ValidationFramework/wiki/Howtos)
 * Online Javadoc: coming soon... (see Javadoc comments in [source code](https://github.com/padrig64/ValidationFramework/))
 
 # Project access
