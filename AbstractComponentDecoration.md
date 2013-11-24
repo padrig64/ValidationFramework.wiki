@@ -7,4 +7,4 @@ However, the AbstractComponentDecoration is provided under a more permissive lic
 Note that there are still some differences between the two.
 
 The AbstractComponentDecoration class:
-* Allows you to define the relative location of the decoration with respect to the decorated component, using an ![https://github.com/padrig64/ValidationFramework/blob/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/decoration/anchor/AnchorLink.java](AnchorLink).
+* Allows you to define the relative location of the decoration with respect to the decorated component, using an [https://github.com/padrig64/ValidationFramework/blob/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/decoration/anchor/AnchorLink.java](AnchorLink).
