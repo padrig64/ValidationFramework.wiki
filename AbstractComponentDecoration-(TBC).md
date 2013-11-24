@@ -14,11 +14,20 @@ Note that there are some differences between the two. The most notable ones are 
 
 # Concrete implementation
 
-TBC
+Concrete implementations of the AbstractComponentDecoration class must implement the following methods:
+* getWidth(): returns the decoration width in pixels;
+* getHeight(): returns the decoration height in pixels;
+* paint(Graphics): paints the decoration on the specified Graphics context. Note that coordinates (0,0) correspond to the top left corner of the decoration, not the decorated component.
 
 # Anchored location
 
-TBC
+The location of the decoration is made more dynamic by nature, using an [AnchorLink](https://github.com/padrig64/ValidationFramework/blob/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/decoration/anchor/AnchorLink.java) passed in the constructor or setAnchorLink(AnchorLink) method.
+
+This AnchorLink allows you to slave the location of the decoration to the location and size of the decorated component.
+
+An anchor link is made out of two [Anchor](https://github.com/padrig64/ValidationFramework/blob/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/decoration/anchor/Anchor.java)s. The first Anchor represents a relative point on a master (i.e. the decorated component), and the second Anchor represents a relative point on a slave (i.e. the decoration).
+
+For example, the concrete implementation [IconComponentDecoration](https://github.com/padrig64/ValidationFramework/blob/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/decoration/IconComponentDecoration.java) that uses an icon as decoration, can be slaved to a textfield by using the AnchorLink: `new AnchorLink(Anchor.BOTTOM_RIGHT, Anchor.CENTER)`. This will slave the location of the center of the icon decoration to the bottom right corner of the decorated textfield.
 
 # Dynamic size
 
