@@ -1,4 +1,4 @@
-This page introduces the [AbstractComponentDecoration](https://github.com/padrig64/ValidationFramework/blob/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/decoration/AbstractComponentDecoration.java) class that can be used to decorate JComponent objects (understand paint over) without impacting the layout.
+This page introduces the [AbstractComponentDecoration](https://github.com/padrig64/ValidationFramework/blob/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/decoration/AbstractComponentDecoration.java) class that can be used to decorate JComponent objects (understand paint over) without impacting the layout of the parent containers and window.
 
 # General information
 
