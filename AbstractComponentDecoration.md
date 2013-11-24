@@ -16,15 +16,15 @@ Note that there are still some differences between the two. The AbstractComponen
 
 TBC
 
-# Location and anchoring
+# Anchored location
 
 TBC
 
-# Sizing
+# Size
 
 TBC
 
-# Input events
+# Input events handling
 
 TBC
 
