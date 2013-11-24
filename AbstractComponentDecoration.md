@@ -21,7 +21,7 @@ TBC
 
 TBC
 
-# Size
+# Dynamic size
 
 TBC
 
