@@ -11,7 +11,7 @@ Note that there are some differences between the two. The most notable ones are 
 * The AbstractComponentDecoration class allows you to respond to input events (for instance, mouse rollover, etc.);
 * The AbstractComponentDecoration class allows you to define a specific component to be used for clipping the decoration;
 * The AbstractComponentDecoration class has a different API for you to provide a concrete implementation.
-* The AbstractComponentDecoration class may not support all strange/exotic layout constructions that the AbstractComponentDecorator does.
+* The AbstractComponentDecoration class may not support all exotic layout constructions that the AbstractComponentDecorator supports.
 
 # Concrete implementation
 
