@@ -40,6 +40,8 @@ From A to Z
 
 Binding with domain models and back-end
 
+Separated from binding, validation may be needed before binding
+
 Support for custom controls
 
 Validation not necessarily at domain model level, because possibly single M for multiple VC and vice-versa
