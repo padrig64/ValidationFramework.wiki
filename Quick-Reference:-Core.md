@@ -9,6 +9,7 @@ Here is a list of all concrete triggers available in the [validationframework-co
 Trigger               | Description
 ----------------------|---------------------------------------------------------------------------------------
 AbstractTrigger       | Convenient base class that can be used for any trigger.
+CompositeTrigger      | Triggered whenever any of its embedded triggers are triggered.
 ManualTrigger         | Triggered upon call to fireTriggerEvent().
 PropertyChangeTrigger | Implementing the PropertyChangeListener ins, triggered whenever the registered properties change.
 ResultCollector       | Triggered whenever it processes the result of another validator.
@@ -98,6 +99,8 @@ Transformer                  | Input                 | Output          | Descrip
 AndBooleanAggregator         | Collection\<Boolean\> | Boolean         | Performs the AND operation with all input booleans of the collection.
 CastTranformer               | \<I\>                 | \<O\>           | Casts the input of type \<I\> to \<O\>.
 CollectionElementTransformer | Collection\<I\>       | Collection\<O\> | Transforms each element of the input collection using a specified element transformer.
+FormatTransformer            | \<I\>                 | String          | Uses a Format object to format the input object and return the formatted string.
 NegateBooleanTransformer     | Boolean               | Boolean         | Negates the input boolean.
 OrBooleanAggregator          | Collection\<Boolean\> | Boolean         | Performs the OR operation with all input booleans of the collection.
+ParseTransformer             | String                | \<O\>           | Uses a Format object to parse the input string and return the parsed object.
 ToStringTransformer          | \<I\>                 | String          | Uses the toString() method of the input object of type \<I\>.
