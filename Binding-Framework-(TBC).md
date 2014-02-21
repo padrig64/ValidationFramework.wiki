@@ -6,6 +6,9 @@ The proposed binding mechanism is similar to what JavaFX proposes: properties ca
 
 # Concepts
 
+Bind one way
+Bind two ways
+Transformation (and aggregation)
 TBC...
 
 # API
@@ -37,3 +40,15 @@ Slaving a writable property to several readable properties after combining them 
 ```java
 Binder.from(readableProperty1, readableProperty3).transform(aggregator).to(writableProperty);
 ```
+
+# Base support
+
+TBC...
+
+# Swing support
+
+TBC...
+
+# JavaFX support
+
+Property wrappers will be provided in the future to provide compatibility with JavaFX properties.
