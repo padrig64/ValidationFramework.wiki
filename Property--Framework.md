@@ -6,21 +6,21 @@ The proposed binding mechanism is somewhat similar to what JavaFX proposes: prop
 
 # Concepts
 
-The property binding can be seen as a flow: whenever the value of a property changes, the value is read from the property, then transformed zero, one or several times, and final written to another property.
+Unlike JavaFX, the property binding can here be seen as a flow: whenever the value of a property changes, the value is read from the property, possibly transformed one or several times, and finally written to another property.
 
-Note that it is possible to bind properties both ways.
+Note that it is possible to bind properties in both directions.
 
-Also, it is possible to slave a property to several a collection of properties, to slave several properties to a single property, and to slave several properties to several other properties.
+Also, it is possible to slave a single property to a collection of properties, to slave several properties to a single property, and to slave several properties to several other properties.
 
-Finally, it is possible to add your own change listener on properties to perform an action if you do not want to set a slave property.
+Finally, it is possible to add your own change listener on a property to perform an action if you want to do more than just setting the value of a slave property.
 
 # API
 
-Properties implement the `ReadablePropetry` interface, the `WritableProperty` interface, or both.
+Properties implement the `ReadableProperty` interface, the `WritableProperty` interface, or both.
 
 The `ReadableProperty` interface allows to add `ChangeListener`s and to get the property value. The `WritableProperty` interface allows to set the property value.
 
-The `Binder` utility class allows you to simply slave one or several properties to one or several properties, possibly transforming the values. The transformation is done by specifying a `Transformer` or a series of `Transformer`s.
+The `Binder` utility class allows you to simply slave one or several properties to one or several properties, possibly transforming their values. The transformation is done by specifying a `Transformer` or a series of `Transformer`s. Refer to the Quick Reference pages of this Wiki for more information on `Transformer`s.
 
 Here are some examples of usage.
 
