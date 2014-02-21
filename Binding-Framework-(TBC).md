@@ -19,13 +19,21 @@ The `Binder` utility class allows you to simply slave one or several properties 
 Here are some examples of usage.
 
 Slaving a writable property to a readable property can be done as follows:
-`Binder.from(readableProperty).to(writableProperty);`
+```java
+Binder.from(readableProperty).to(writableProperty);
+```
 
 Slaving a writable property to a readable property after transforming it can be done as follows:
-`Binder.from(readableProperty).transform(transformer1).transform(transformer2).to(writableProperty);`
+```java
+Binder.from(readableProperty).transform(transformer1).transform(transformer2).to(writableProperty);
+```
 
 Slaving several writable properties to a readable property can be done as follows:
-`Binder.from(readableProperty).to(writableProperty1, writableProperty2);`
+```java
+Binder.from(readableProperty).to(writableProperty1, writableProperty2);
+```
 
 Slaving a writable property to several readable properties after combining them can be done as follows:
-`Binder.from(readableProperty1, readableProperty3).transform(aggregator).to(writableProperty);`
+```java
+Binder.from(readableProperty1, readableProperty3).transform(aggregator).to(writableProperty);
+```
