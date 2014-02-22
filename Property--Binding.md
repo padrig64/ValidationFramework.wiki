@@ -52,7 +52,7 @@ Furthermore, the base package also convenient composite readable and/or writable
 
 # Swing support
 
-The Swing support package provides some common properties for Swing components. They directly match the bean properties of the components, for instance, `EnabledProperty`, `VisibleProperty`, `ForegroundProperty`, `TextProperty`, etc.
+The Swing support package provides some common properties for Swing components. They can directly match the bean properties of the AWT/Swing components, for instance, `EnabledProperty`, `VisibleProperty`, `ForegroundProperty`, `TextProperty`, etc., or even be other properties, such as `RolloverProperty` or `ModifiedProperty`.
 
 This makes it easy to implement conditional logic in applications.
 
