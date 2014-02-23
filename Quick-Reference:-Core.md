@@ -88,9 +88,34 @@ ResultAggregationValidator | \<DPO\>              | \<DPO\>    | \<RO\>      | \
 ResultCollectorValidator   | \<DPO\>              | \<DPO\>    | \<RO\>      | \<RO\>               | Upon any trigger and any result produced by the rules collected from other validators, all data providers will used (including the result collectors giving the results from the other validators), all provided data will be gather into a collection and passed to all the rules, all results will be processed by all result handlers.
 GeneralValidator           | \<DPO\>              | \<RI\>     | \<RO\>      | \<RHI\>              | All-purpose validator doing all the above and allowing to transform the data providers output, rules input, rules output and results handler input.
 
+# Properties
+
+Properties can be used for many purposes, including the implementation of conditional logic.
+
+Here is a list of all concrete properties available in the [validationframework-core] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) module:
+
+Property                         | Read            | Write     | Description
+---------------------------------|-----------------|-----------|----------------------------------------------
+AbstractReadableProperty         | \<R\>           | -         | Convenient abstract implementation of readable property.
+AbstractReadableWritableProperty | \<R\>           | \<W\>     | Convenient abstract implementation of a property that is both readable and writable.
+BooleanProperty                  | Boolean         | Boolean   | SimpleProperty having a Boolean value.
+ByteProperty                     | Byte            | Byte      | SimpleProperty having a Byte value.
+CharacterProperty                | Character       | Character | SimpleProperty having a Character value.
+CompositeReadableProperty        | Collection\<R\> | -         | Property encapsulating other readable properties having values of a same type.
+CompositeWritableProperty        | -               | \<W\>     | Property encapsulating other writable properties having values of a same type.
+DoubleProperty                   | Double          | Double    | SimpleProperty having a Double value.
+FloatProperty                    | Float           | Float     | SimpleProperty having a Float value.
+IntegerProperty                  | Integer         | Integer   | SimpleProperty having an Integer value.
+LongProperty                     | Long            | Long      | SimpleProperty having a Long value.
+NumberProperty                   | Number          | Number    | SimpleProperty having a Number value.
+ObjectProperty                   | Object          | Object    | SimpleProperty having an Object value.
+ShortProperty                    | Short           | Short     | SimpleProperty having a Short value.
+SimpleProperty                   | \<T\>           | \<T\>     | Simple implementation of a property that is both readable and writable.
+StringProperty                   | String          | String    | SimpleProperty having a String value.
+
 # Transformers
 
-Transformers can be used in some data providers, rules, result handlers and validators to convert or aggregate the manipulated data.
+Transformers can be used in some data providers, rules, result handlers and validators to convert or aggregate the manipulated data. They can also be used to transform properties.
 
 Here is a list of all concrete transformers available in the [validationframework-core] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base) module:
 
