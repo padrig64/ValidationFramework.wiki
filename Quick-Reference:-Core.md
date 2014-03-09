@@ -123,6 +123,7 @@ Transformer                  | Input                 | Output          | Descrip
 -----------------------------|-----------------------|-----------------|--------------------------------------
 AndBooleanAggregator         | Collection\<Boolean\> | Boolean         | Performs the AND operation with all input booleans of the collection.
 CastTranformer               | \<I\>                 | \<O\>           | Casts the input of type \<I\> to \<O\>.
+ChainedTransformer           | \<I\>                 | \<O\>           | Uses one or several transformers one after the other.
 CollectionElementTransformer | Collection\<I\>       | Collection\<O\> | Transforms each element of the input collection using a specified element transformer.
 FormatTransformer            | \<I\>                 | String          | Uses a Format object to format the input object and return the formatted string.
 NegateBooleanTransformer     | Boolean               | Boolean         | Negates the input boolean.
