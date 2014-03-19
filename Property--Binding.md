@@ -18,7 +18,7 @@ Finally, it is possible to add your own change listener on a property to perform
 
 Properties implement the `ReadableProperty` interface, the `WritableProperty` interface, or both.
 
-The `ReadableProperty` interface allows to add `ChangeListener`s and to get the property value. The `WritableProperty` interface allows to set the property value.
+The `ReadableProperty` interface allows to add `ValueChangeListener`s and to get the property value. The `WritableProperty` interface allows to set the property value.
 
 The `Binder` utility class allows you to simply slave one or several properties to one or several properties, possibly transforming their values. The transformation is done by specifying a `Transformer` or a series of `Transformer`s. Refer to the Quick Reference pages of this Wiki for more information on `Transformer`s.
 
@@ -26,22 +26,22 @@ Here are some examples of usage.
 
 Slaving a writable property to a readable property can be done as follows:
 ```java
-Binder.from(readableProperty).to(writableProperty);
+Binder.read(readableProperty).write(writableProperty);
 ```
 
 Slaving a writable property to a readable property after transforming it can be done as follows:
 ```java
-Binder.from(readableProperty).transform(transformer1).transform(transformer2).to(writableProperty);
+Binder.read(readableProperty).transform(transformer1).transform(transformer2).write(writableProperty);
 ```
 
 Slaving several writable properties to a readable property can be done as follows:
 ```java
-Binder.from(readableProperty).to(writableProperty1, writableProperty2);
+Binder.read(readableProperty).write(writableProperty1, writableProperty2);
 ```
 
 Slaving a writable property to several readable properties after combining them can be done as follows:
 ```java
-Binder.from(readableProperty1, readableProperty3).transform(aggregator).to(writableProperty);
+Binder.read(readableProperty1, readableProperty3).transform(aggregator).write(writableProperty);
 ```
 
 # Base support
