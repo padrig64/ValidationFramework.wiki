@@ -80,7 +80,7 @@ Binder.read(new JToggleButtonSelectedProperty(checkBox))
   .write(new ComponentEnabledProperty(textField));
 ```
 
-Refer to the source code for more information on what is available in the [Swing](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/property) package.
+Refer to the source code for more information on what is available in the [Swing package](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/property).
 
 # JavaFX support
 
