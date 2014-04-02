@@ -52,9 +52,23 @@ Furthermore, the base package also convenient composite readable and/or writable
 
 # Swing support
 
-The Swing support package provides some common properties for Swing components. They can directly match the bean properties of the AWT/Swing components, for instance, `EnabledProperty`, `VisibleProperty`, `ForegroundProperty`, `TextProperty`, etc., or even be other properties, such as `RolloverProperty` or `ModifiedProperty`.
+The Swing support package provides some common properties for Swing components. They can directly match the bean properties of the AWT/Swing components, for instance, `ComponentEnabledProperty`, `ComponentVisibleProperty`, `ForegroundProperty`, `DocumentTextProperty`, etc., or even be other properties, such as `ComponentRolloverProperty`, `ComponentFocusedProperty`.
 
 This makes it easy to implement conditional logic in applications.
+
+For example, in order to make a textfield enabled when a checkbox is selected, and the textfield disabled when the checkbox is not selected, the following line of code is sufficient:
+
+```java
+Binder.read(new JToggleButtonSelectedProperty(checkBox)).write(new ComponentEnabledProperty(textField));
+```
+
+In order to make the textfield disabled when the checkbox is selected, and the textfield enabled when the checkbox is not selected, the following line of code is sufficient:
+
+```java
+Binder.read(new JToggleButtonSelectedProperty(checkBox))
+  .transform(new NegateBooleanTransformer())
+  .write(new ComponentEnabledProperty(textField));
+```
 
 # JavaFX support
 
