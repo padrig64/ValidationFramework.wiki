@@ -48,7 +48,11 @@ Binder.read(readableProperty1, readableProperty3).transform(aggregator).write(wr
 
 # Base support
 
-The provided binding framework proposes simple readable/writable properties for basic data types, such as the `BooleanProperty`, `StringProperty`, `IntegerProperty`, etc. It is also possible to instantiate a simple property for your own data type using the `SimpleProperty<T>`.
+The provided binding framework proposes simple readable/writable properties for basic data types, such as the `SimpleBooleanProperty`, `SimpleStringProperty`, `SimpleIntegerProperty`, etc.
+
+These simple properties simple hold a value of the given type and that can be read and written.
+
+Note that it is also possible to instantiate a simple property for your own data type using the `SimpleProperty<T>`.
 
 Furthermore, the base package also convenient composite readable and/or writable properties.
 
