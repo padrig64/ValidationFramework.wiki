@@ -72,8 +72,10 @@ Binder.read(new JToggleButtonSelectedProperty(checkBox))
 
 # JavaFX support
 
-Property wrappers will be provided in the future to provide compatibility with JavaFX properties.
+JavaFX already has its own property binding mechanism that goes much further than what the ValidationFramework offers. So ValidationFramework does not currently provide any additional mechanism for JavaFX. 
+
+However, convenient property wrappers may be provided in the ValidationFramework in the future to provide compatibility with JavaFX properties.
 
 # Use in validators
 
-Property support will soon be added to the validator builders, such as the `GeneralValidatorBuilder`, what will allow you to use properties as trigger (any readable property), data provider (any readable property), rule (any readable/writable property), result handler (and writable property), or even transformers (any readable/writable property).
+Property support will soon be added to the validator builders, such as the `GeneralValidatorBuilder`, what will allow you to use properties as trigger (any readable property), data provider (any readable property), rule (any readable/writable property), result handler (any writable property), or even transformers (any readable/writable property).
