@@ -98,20 +98,22 @@ Property                         | Read            | Write     | Description
 ---------------------------------|-----------------|-----------|----------------------------------------------
 AbstractReadableProperty         | \<R\>           | -         | Convenient abstract implementation of readable property.
 AbstractReadableWritableProperty | \<R\>           | \<W\>     | Convenient abstract implementation of a property that is both readable and writable.
-BooleanProperty                  | Boolean         | Boolean   | SimpleProperty having a Boolean value.
-ByteProperty                     | Byte            | Byte      | SimpleProperty having a Byte value.
-CharacterProperty                | Character       | Character | SimpleProperty having a Character value.
 CompositeReadableProperty        | Collection\<R\> | -         | Property encapsulating other readable properties having values of a same type.
 CompositeWritableProperty        | -               | \<W\>     | Property encapsulating other writable properties having values of a same type.
-DoubleProperty                   | Double          | Double    | SimpleProperty having a Double value.
-FloatProperty                    | Float           | Float     | SimpleProperty having a Float value.
-IntegerProperty                  | Integer         | Integer   | SimpleProperty having an Integer value.
-LongProperty                     | Long            | Long      | SimpleProperty having a Long value.
-NumberProperty                   | Number          | Number    | SimpleProperty having a Number value.
-ObjectProperty                   | Object          | Object    | SimpleProperty having an Object value.
-ShortProperty                    | Short           | Short     | SimpleProperty having a Short value.
+NegateBooleanPropertyWrapper     | Boolean         | -         | Wrapper to negate a boolean property.
+ReadOnlyPropertyWrapper          | \<R\>           | -         | Wrapper to make a property read-only.
+SimpleBooleanProperty            | Boolean         | Boolean   | SimpleProperty having a Boolean value.
+SimpleByteProperty               | Byte            | Byte      | SimpleProperty having a Byte value.
+SimpleCharacterProperty          | Character       | Character | SimpleProperty having a Character value.
+SimpleDoubleProperty             | Double          | Double    | SimpleProperty having a Double value.
+SimpleFloatProperty              | Float           | Float     | SimpleProperty having a Float value.
+SimpleIntegerProperty            | Integer         | Integer   | SimpleProperty having an Integer value.
+SimpleLongProperty               | Long            | Long      | SimpleProperty having a Long value.
+SimpleNumberProperty             | Number          | Number    | SimpleProperty having a Number value.
+SimpleObjectProperty             | Object          | Object    | SimpleProperty having an Object value.
 SimpleProperty                   | \<T\>           | \<T\>     | Simple implementation of a property that is both readable and writable.
-StringProperty                   | String          | String    | SimpleProperty having a String value.
+SimpleShortProperty              | Short           | Short     | SimpleProperty having a Short value.
+SimpleStringProperty             | String          | String    | SimpleProperty having a String value.
 
 # Transformers
 
