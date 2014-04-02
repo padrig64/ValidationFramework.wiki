@@ -46,7 +46,7 @@ Slaving a writable property to several readable properties after combining them 
 Binder.read(readableProperty1, readableProperty3).transform(aggregator).write(writableProperty);
 ```
 
-Refer to the source code for more information on what is available in the [Core API](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/api/property) package.
+Refer to the source code for more information on what is available in the [API package](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/api/property).
 
 # Base support
 
@@ -58,7 +58,7 @@ Note that it is also possible to instantiate a simple property for your own data
 
 Furthermore, the base package also convenient composite readable and/or writable properties.
 
-Refer to the source code for more information on what is available in the [Core Base](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base/property) package.
+Refer to the source code for more information on what is available in the [Base package](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base/property).
 
 # Swing support
 
@@ -80,7 +80,7 @@ Binder.read(new JToggleButtonSelectedProperty(checkBox))
   .write(new ComponentEnabledProperty(textField));
 ```
 
-Refer to the source code for more information on what is available in the [Swing](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/swing/property) package.
+Refer to the source code for more information on what is available in the [Swing](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/property) package.
 
 # JavaFX support
 
