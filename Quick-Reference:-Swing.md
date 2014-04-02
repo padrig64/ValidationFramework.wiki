@@ -115,6 +115,26 @@ Validators glue all triggers, data providers, rules and result handlers together
 
 There are no specific validator for Swing yet. Refer to the [Quick Reference: Core](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-Core) page.
 
+# Properties
+
+Properties can be used for many purposes, including the implementation of conditional logic.
+
+Here is a list of all concrete properties available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
+
+Property                       | Read    | Write   | Description
+-------------------------------|---------|---------|----------------------------------------------------------
+ComponentEnabledProperty       | Boolean | Boolean | Represents the "enabled" bean property of a Component.
+ComponentFocusedProperty       | Boolean | -       | Represents the focused state of a Component.
+ComponentRolloverProperty      | Boolean | -       | Represents the (mouse) rollover state of a Component.
+ComponentVisibleProperty       | Boolean | Boolean | Represents the "visible" bean property of a Component.
+JTextComponentEditableProperty | Boolean | Boolean | Represents the "editable" bean property of a text component (or a textfield, text area, etc.).
+JTextComponentTextProperty     | String  | String  | Represents the contents of the document of a text component (or a textfield, text area, etc.).
+JToggleButtonSelectedProperty  | Boolean | Boolean | Represents the "selected" bean property of a toggle button (or a checkbox, radio button, etc.).
+SimpleColorProperty            | Color   | Color   | SimpleProperty having a Color value.
+SimpleFontProperty             | Font    | Font    | SimpleProperty having a Font value.
+SimpleFormatProperty           | Format  | Format  | SimpleProperty having a Format value.
+SimpleIconProperty             | Icon    | Icon    | SimpleProperty having a Icon value.
+
 # Transformers
 
 Transformers can be used in some data providers, rules, result handlers and validators to convert or aggregate the manipulated data.
