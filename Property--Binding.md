@@ -2,7 +2,9 @@ This page briefly presents the property binding capability of the ValidationFram
 
 # Description
 
-The proposed binding mechanism is somewhat similar to what JavaFX proposes: properties can be transformed, combined and slaved to other properties. The idea is not to replace or re-implement the whole mechanism of JavaFX, but rather to provide similar concepts in a very lightweight manner for non-JavaFX applications. Even though there are big differences with JavaFX property binding, this is particularly interesting for Swing applications.
+The proposed binding mechanism is somewhat similar to what JavaFX proposes: properties can be transformed, combined and slaved to other properties.
+
+The idea is not to replace or re-implement the whole mechanism of JavaFX, but rather to provide similar concepts in a very lightweight manner for non-JavaFX applications. Even though there are big differences with JavaFX property binding, this is particularly interesting for Swing applications to greatly reduce boilerplate code when adding listeners and reacting on events.
 
 # Concepts
 
