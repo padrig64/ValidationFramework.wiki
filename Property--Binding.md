@@ -8,7 +8,7 @@ The idea is not to replace or re-implement the whole mechanism of JavaFX, but ra
 
 # Concepts
 
-Unlike JavaFX, the property binding API can here be seen as a flow: whenever the value of a property changes, the value is read from the property, possibly transformed one or several times, and finally written to another property.
+The property binding API of the ValidationFramework can be seen as a flow: whenever the value of a property changes, the value is read from the property, possibly transformed one or several times, and finally written to another property.
 
 Note that it is possible to bind properties in both directions.
 
