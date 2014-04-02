@@ -46,6 +46,8 @@ Slaving a writable property to several readable properties after combining them 
 Binder.read(readableProperty1, readableProperty3).transform(aggregator).write(writableProperty);
 ```
 
+Refer to the source code for more information on what is available in the [Core API](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/api/property) package.
+
 # Base support
 
 The provided binding framework proposes simple readable/writable properties for basic data types, such as the `SimpleBooleanProperty`, `SimpleStringProperty`, `SimpleIntegerProperty`, etc.
@@ -55,6 +57,8 @@ These simple properties simple hold a value of the given type and that can be re
 Note that it is also possible to instantiate a simple property for your own data type using the `SimpleProperty<T>`.
 
 Furthermore, the base package also convenient composite readable and/or writable properties.
+
+Refer to the source code for more information on what is available in the [Core Base](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base/property) package.
 
 # Swing support
 
@@ -75,6 +79,8 @@ Binder.read(new JToggleButtonSelectedProperty(checkBox))
   .transform(new NegateBooleanTransformer())
   .write(new ComponentEnabledProperty(textField));
 ```
+
+Refer to the source code for more information on what is available in the [Swing](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/swing/property) package.
 
 # JavaFX support
 
