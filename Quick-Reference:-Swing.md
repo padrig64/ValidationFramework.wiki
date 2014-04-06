@@ -87,10 +87,10 @@ Rules validate the data from the data providers and produce results.
 
 Here is a list of all concrete rules available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
-Rule                                 | Input                 | Output  | Description
--------------------------------------|-----------------------|---------|--------------------------------------
-JFormattedTextFieldFormatterRule     | String                | Boolean |
-JSpinnerFormatterRule                | String                | Boolean |
+Rule                             | Input  | Output  | Description
+---------------------------------|--------|---------|--------------------------------------
+JFormattedTextFieldFormatterRule | String | Boolean | Checks that the String can be successfully parsed using the Formatter object of a JFormattedTextField.
+JSpinnerFormatterRule            | String | Boolean | Checks that the String can be successfully parsed using the Formatter object of the JFormattedTextField editor of a JSpinner.
 
 # Result handlers
 
@@ -127,12 +127,13 @@ ComponentEnabledProperty       | Boolean | Boolean | Represents the "enabled" be
 ComponentFocusedProperty       | Boolean | -       | Represents the focused state of a Component.
 ComponentRolloverProperty      | Boolean | -       | Represents the (mouse) rollover state of a Component.
 ComponentVisibleProperty       | Boolean | Boolean | Represents the "visible" bean property of a Component.
+JComboBoxSelectedIndexProperty | Integer | Integer | Represents the selected index of a JComboBox.
+JComboBoxSelectedValueProperty | Integer | Integer | Represents the selected value/item of a JComboBox.
 JTextComponentEditableProperty | Boolean | Boolean | Represents the "editable" bean property of a text component (or a textfield, text area, etc.).
 JTextComponentTextProperty     | String  | String  | Represents the contents of the document of a text component (or a textfield, text area, etc.).
 JToggleButtonSelectedProperty  | Boolean | Boolean | Represents the "selected" bean property of a toggle button (or a checkbox, radio button, etc.).
 SimpleColorProperty            | Color   | Color   | SimpleProperty having a Color value.
 SimpleFontProperty             | Font    | Font    | SimpleProperty having a Font value.
-SimpleFormatProperty           | Format  | Format  | SimpleProperty having a Format value.
 SimpleIconProperty             | Icon    | Icon    | SimpleProperty having a Icon value.
 
 # Transformers
