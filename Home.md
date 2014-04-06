@@ -1,4 +1,4 @@
-The ValidationFramework is a simple and flexible framework mainly (but not strictly) designed to validate user input and provide appropriate feedback. Currently supporting Swing and JavaFX by default, it can be easily extended for other purposes and frameworks.
+The ValidationFramework is a simple and flexible framework mainly (but not strictly) designed to validate user input and provide appropriate feedback. Currently supporting Swing and (partially) JavaFX by default, it can be easily extended for other purposes and frameworks.
 
 This page gives some general information about the project.
 
@@ -23,6 +23,8 @@ The ValidationFramework provides facilities to implement the complete validation
  1. **Rules**: they validate the data provided by the data providers (for instance, checking the length of a string, checking that some data is of a specific type, checking that a value is within a specific range, checking that an XML string matches an XSD schema, etc.) and produce validation results (for instance, string too long, value valid, value invalid, value out of range, parse error at a specific line, etc.);
  1. **Result Handlers**: they perform some action based on the validation results produced by the rules (for instance, giving feedback to the user by showing an error dialog, enabling/disabling some components, logging errors, connecting to a server, etc.).
  1. **Validators**: they glue everything together.
+
+Additionally, the ValidationFramework provides a property binding mechanism to help in implementing conditional logic (for instance, enabling/disabling components whenever some properties change, changing the value of components based on some other properties, etc.).
 
 # Documentation
 
