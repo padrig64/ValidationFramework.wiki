@@ -130,6 +130,12 @@ ChainedTransformer           | \<I\>                 | \<O\>           | Uses on
 CollectionElementTransformer | Collection\<I\>       | Collection\<O\> | Transforms each element of the input collection using a specified element transformer.
 FormatTransformer            | \<I\>                 | String          | Uses a Format object to format the input object and return the formatted string.
 NegateBooleanTransformer     | Boolean               | Boolean         | Negates the input boolean.
+NumberToByteTransformer      | Number                | Byte            | Converts a Number into a Byte.
+NumberToDoubleTransformer    | Number                | Double          | Converts a Number into a Double.
+NumberToFloatTransformer     | Number                | Float           | Converts a Number into a Float.
+NumberToIntegerTransformer   | Number                | Integer         | Converts a Number into an Integer.
+NumberToLongTransformer      | Number                | Long            | Converts a Number into a Long.
+NumberToShortTransformer     | Number                | Short           | Converts a Number into a Short.
 OrBooleanAggregator          | Collection\<Boolean\> | Boolean         | Performs the OR operation with all input booleans of the collection.
 ParseTransformer             | String                | \<O\>           | Uses a Format object to parse the input string and return the parsed object.
 ToStringTransformer          | \<I\>                 | String          | Uses the toString() method of the input object of type \<I\>.
