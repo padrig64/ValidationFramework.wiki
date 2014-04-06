@@ -107,6 +107,7 @@ SimpleByteProperty               | Byte            | Byte      | SimpleProperty 
 SimpleCharacterProperty          | Character       | Character | SimpleProperty having a Character value.
 SimpleDoubleProperty             | Double          | Double    | SimpleProperty having a Double value.
 SimpleFloatProperty              | Float           | Float     | SimpleProperty having a Float value.
+SimpleFormatProperty             | Format          | Format    | SimpleProperty having a Format value.
 SimpleIntegerProperty            | Integer         | Integer   | SimpleProperty having an Integer value.
 SimpleLongProperty               | Long            | Long      | SimpleProperty having a Long value.
 SimpleNumberProperty             | Number          | Number    | SimpleProperty having a Number value.
