@@ -14,7 +14,9 @@ Note that it is possible to bind properties in both directions.
 
 Also, it is possible to slave a single property to a collection of properties, to slave several properties to a single property, and to slave several properties to several other properties.
 
-Finally, it is possible to add your own change listener on a property to perform an action if you want to do more than just setting the value of a slave property.
+Additionally, it is possible to add your own change listener on a property to perform an action if you want to do more than just setting the value of a slave property.
+
+Finally, it is possible to inhibit the firing of change events. This can be particularly handy to avoid firing useless change events. For example: when setting the value of a property several times, where only the last change is actually relevant; or when adding several properties to a composite property (for instance, at initialization time) and only one change event that englobes all additions should be fired.
 
 # API
 
