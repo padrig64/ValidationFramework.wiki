@@ -100,13 +100,13 @@ Here is a list of all concrete result handlers available in the [validationframe
 
 Result handler                            | Input   | Description
 ------------------------------------------|---------|---------------------------------------------------------
-CellIconBooleanFeedback                   | Boolean |
-ComponentDisablingBooleanResultHandler    | Boolean |
-ComponentEnablingBooleanResultHandler     | Boolean |
-ComponentInvisibilityBooleanResultHandler | Boolean |
-ComponentVisibilityBooleanResultHandler   | Boolean |
-IconBooleanFeedback                       | Boolean |
-TabIconBooleanFeedback                    | Boolean |
+CellIconBooleanFeedback                   | Boolean | Shows an icon decoration/overlay with tooltip on a table cell.
+ComponentDisablingBooleanResultHandler    | Boolean | Disables (respectively enables) some components when the result is valid (respectively invalid).
+ComponentEnablingBooleanResultHandler     | Boolean | Enables (respectively disables) some components when the result is valid (respectively invalid).
+ComponentInvisibilityBooleanResultHandler | Boolean | Hides (respectively shows) some components when the result is valid (respectively invalid).
+ComponentVisibilityBooleanResultHandler   | Boolean | Shows (respectively hides) some components when the result is valid (respectively invalid).
+IconBooleanFeedback                       | Boolean | Shows an icon decoration/overlay with tooltip on a component.
+TabIconBooleanFeedback                    | Boolean | Shows an icon decoration with tooltip on a tab.
 InvokeLaterResultHandler                  | \<RHI\> | Result handler wrapper to re-schedule later on the Event Dispatch Thread.
 
 # Validators
