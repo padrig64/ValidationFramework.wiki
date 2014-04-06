@@ -96,8 +96,8 @@ Here is a list of all concrete properties available in the [validationframework-
 
 Property                         | Read            | Write     | Description
 ---------------------------------|-----------------|-----------|----------------------------------------------
-AbstractReadableProperty         | \<R\>           | -         | Convenient abstract implementation of readable property.
-AbstractReadableWritableProperty | \<R\>           | \<W\>     | Convenient abstract implementation of a property that is both readable and writable.
+AbstractReadableProperty         | \<R\>           | -         | Convenient abstract implementation of an inhibitable readable property.
+AbstractReadableWritableProperty | \<R\>           | \<W\>     | Convenient abstract implementation of an inhibitable property that is both readable and writable.
 CompositeReadableProperty        | Collection\<R\> | -         | Property encapsulating other readable properties having values of a same type.
 CompositeWritableProperty        | -               | \<W\>     | Property encapsulating other writable properties having values of a same type.
 NegateBooleanPropertyWrapper     | Boolean         | -         | Wrapper to negate a boolean property.
