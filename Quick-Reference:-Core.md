@@ -128,6 +128,7 @@ AndBooleanAggregator         | Collection\<Boolean\> | Boolean         | Perform
 CastTranformer               | \<I\>                 | \<O\>           | Casts the input of type \<I\> to \<O\>.
 ChainedTransformer           | \<I\>                 | \<O\>           | Uses one or several transformers one after the other.
 CollectionElementTransformer | Collection\<I\>       | Collection\<O\> | Transforms each element of the input collection using a specified element transformer.
+ConstantTransformer          | \<I\>                 | \<O\>           | Always returns the same specified value regardless of the input.
 FormatTransformer            | \<I\>                 | String          | Uses a Format object to format the input object and return the formatted string.
 NegateBooleanTransformer     | Boolean               | Boolean         | Negates the input boolean.
 NumberToByteTransformer      | Number                | Byte            | Converts a Number into a Byte.
