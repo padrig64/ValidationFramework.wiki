@@ -125,8 +125,10 @@ Property                       | Read      | Write     | Description
 -------------------------------|-----------|-----------|--------------------------------------------------------
 AbstractComponentProperty      | <T>       | <T>       | Abstraction of a property representing a bean property of a component that can be monitored using a PropertyChangeListener.
 ButtonPressedProperty          | Boolean   | -         | Represents the "pressed" state of an AbstractButton.
+ComponentBackgroundProperty    | Color     | Color     | Represents the "background" bean property of a Component.
 ComponentEnabledProperty       | Boolean   | Boolean   | Represents the "enabled" bean property of a Component.
 ComponentFocusedProperty       | Boolean   | -         | Represents the focused state of a Component.
+ComponentForegroundProperty    | Color     | Color     | Represents the "foreground" bean property of a Component.
 ComponentLocationProperty      | Point     | -         | Represents the location of a Component relatively to its parent.
 ComponentMaximumSizeProperty   | Dimension | Dimension | Represents the maximum size of a Component.
 ComponentMinimumSizeProperty   | Dimension | Dimension | Represents the minimum size of a Component.
@@ -139,13 +141,15 @@ JButtonPressedProperty         | Boolean   | -         | Same as ButtonPressedPr
 JButtonTextProperty            | String    | String    | Represents the "text" bean property of a JButton.
 JComboBoxSelectedIndexProperty | Integer   | Integer   | Represents the selected index of a JComboBox.
 JComboBoxSelectedValueProperty | Integer   | Integer   | Represents the selected value/item of a JComboBox.
+JFormattedTextFieldProperty    | Object    | Object    | Represents the "value" bean property of a JFormattedTextField.
 JLabelIconProperty             | Icon      | Icon      | Represents the "icon" bean property of a JLabel.
 JLabelTextProperty             | String    | String    | Represents the "text" bean property of a JLabel.
 JMenuItemPressedProperty       | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
 JTextComponentEditableProperty | Boolean   | Boolean   | Represents the "editable" bean property of a text component (or a textfield, text area, etc.).
 JTextComponentTextProperty     | String    | String    | Represents the contents of the document of a text component (or a textfield, text area, etc.).
 JToggleButtonPressedProperty   | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
-JToggleButtonSelectedProperty  | Boolean   | Boolean   | Represents the "selected" bean property of a toggle button (or a checkbox, radio button, etc.).
+JToggleButtonSelectedProperty  | Boolean   | Boolean   | Represents the "selected" bean property of a toggle button (or a JCheckBox, JRadioButton, JToggleButton).
+JComponentToolTipTextProperty  | String    | String    | Represents the "toolTipText" bean property of a JComponent.
 SimpleColorProperty            | Color     | Color     | SimpleProperty having a Color value.
 SimpleFontProperty             | Font      | Font      | SimpleProperty having a Font value.
 SimpleIconProperty             | Icon      | Icon      | SimpleProperty having a Icon value.
