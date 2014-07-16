@@ -24,7 +24,10 @@ The ValidationFramework provides facilities to implement the complete validation
  1. **Result Handlers**: they perform some action based on the validation results produced by the rules (for instance, giving feedback to the user by showing an error dialog, enabling/disabling some components, logging errors, connecting to a server, etc.).
  1. **Validators**: they glue everything together.
 
-Additionally, the ValidationFramework provides a property binding mechanism to help in implementing conditional logic (for instance, enabling/disabling components whenever some properties change, changing the value of components based on some other properties, etc.).
+Additionally, the ValidationFramework provides the following concepts:
+
+ 1. **Properties**: they are readable and/or writable entities that can be used in a binding mechanism to help in implementing dynamic conditional logic (for instance, enabling/disabling components whenever some properties change, changing the value of components based on some other properties, etc.).
+ 1. **Transformers**: they transform data on-demand (for instance, casting, calling toString(), unit conversion, etc.).
 
 # Documentation
 
