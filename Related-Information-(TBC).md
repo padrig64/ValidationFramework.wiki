@@ -1,4 +1,4 @@
-This page explains the origin of the ValidationFramework, the problems it is means to solve and the philosophy behind it.
+This page explains the origin of the ValidationFramework, the problems it is meant to solve and the philosophy behind it.
 
 # Motivation
 
