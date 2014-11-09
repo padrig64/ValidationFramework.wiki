@@ -165,4 +165,11 @@ WindowResizableProperty        | Boolean   | Boolean   | Represents the "resizab
 
 Transformers can be used in some data providers, rules, result handlers and validators to convert or aggregate the manipulated data.
 
-There are no specific transformer for Swing yet. Refer to the [Quick Reference: Core](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-Core) page.
+Here is a list of all concrete transformers available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
+
+Transformer                         | Input   | Output  | Description
+------------------------------------|---------|---------|-------------------------------------------------
+JTableRowIndexToModelTransformer    | Integer | Integer | Converts a view row index input to a model row index.
+JTableRowIndexToViewTransformer     | Integer | Integer | Converts a model row index input to a view row index.
+JTableColumnIndexToModelTransformer | Integer | Integer | Converts a view column index input to a model column index.
+JTableColumnIndexToViewTransformer  | Integer | Integer | Converts a model column index input to a view column index.
