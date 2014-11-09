@@ -7,7 +7,7 @@ Triggers start the validation process when validation is needed.
 Here is a list of all concrete triggers available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
 Component           | Trigger                                   | Description
---------------------|-------------------------------------------|---------------------------------------------
+--------------------|-------------------------------------------|-----------------------------------------
 -                   | ActionTrigger                             | Triggered whenever the Action (and therefore ActionListener) is performed.
 -                   | InvokeLaterTrigger                        | Trigger wrapper to re-schedule later on the Event Dispatch Thread.
 Component           | ComponentKeyStrokeTrigger                 | Triggered whenever registered key strokes happen on the specified component.
@@ -51,7 +51,7 @@ Data provides retrieve the data to be validation the triggers are initiated.
 Here is a list of all concrete data providers available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
 Component           | Data provider                             | Output                | Description
---------------------|-------------------------------------------|-----------------------|---------------------
+--------------------|-------------------------------------------|-----------------------|-----------------
 ButtonGroup         | ButtonGroupSelectedIndexProvider          | Integer               | Provides the index of the selected checkbox, radio button or toggle button in the button group.
 ButtonGroup         | ButtonGroupSelectedButtonModelProvider    | ButtonModel           | Provides the return value of ButtonGroup#getSelection().
 JCheckBox           | JCheckBoxValueProvider                    | Boolean               | Same as JToggleButtonValueProvider and provided for convenience.
@@ -88,7 +88,7 @@ Rules validate the data from the data providers and produce results.
 Here is a list of all concrete rules available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
 Rule                             | Input  | Output  | Description
----------------------------------|--------|---------|--------------------------------------
+---------------------------------|--------|---------|-----------------------------------------------------
 JFormattedTextFieldFormatterRule | String | Boolean | Checks that the String can be successfully parsed using the Formatter object of a JFormattedTextField.
 JSpinnerFormatterRule            | String | Boolean | Checks that the String can be successfully parsed using the Formatter object of the JFormattedTextField editor of a JSpinner.
 
@@ -99,7 +99,7 @@ Result handlers process the results of the rules.
 Here is a list of all concrete result handlers available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
 Result handler                            | Input   | Description
-------------------------------------------|---------|---------------------------------------------------------
+------------------------------------------|---------|-----------------------------------------------------
 CellIconBooleanFeedback                   | Boolean | Shows an icon decoration/overlay with tooltip on a table cell.
 ComponentDisablingBooleanResultHandler    | Boolean | Disables (respectively enables) some components when the result is valid (respectively invalid).
 ComponentEnablingBooleanResultHandler     | Boolean | Enables (respectively disables) some components when the result is valid (respectively invalid).
@@ -122,7 +122,7 @@ Properties can be used for many purposes, including the implementation of condit
 Here is a list of all concrete properties available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
 Property                       | Read      | Write     | Description
--------------------------------|-----------|-----------|--------------------------------------------------------
+-------------------------------|-----------|-----------|--------------------------------------------------
 AbstractComponentProperty      | <T>       | <T>       | Abstraction of a property representing a bean property of a component that can be monitored using a PropertyChangeListener.
 ButtonPressedProperty          | Boolean   | -         | Represents the "pressed" state of an AbstractButton.
 ComponentBackgroundProperty    | Color     | Color     | Represents the "background" bean property of a Component.
@@ -141,10 +141,16 @@ JButtonPressedProperty         | Boolean   | -         | Same as ButtonPressedPr
 JButtonTextProperty            | String    | String    | Represents the "text" bean property of a JButton.
 JComboBoxSelectedIndexProperty | Integer   | Integer   | Represents the selected index of a JComboBox.
 JComboBoxSelectedValueProperty | Integer   | Integer   | Represents the selected value/item of a JComboBox.
+JDialogTitleProperty           | String    | String    | Represents the "title" bean property of a JDialog.
 JFormattedTextFieldProperty    | Object    | Object    | Represents the "value" bean property of a JFormattedTextField.
+JFrameTitleProperty            | String    | String    | Represents the "title" bean property of a JFrame.
 JLabelIconProperty             | Icon      | Icon      | Represents the "icon" bean property of a JLabel.
 JLabelTextProperty             | String    | String    | Represents the "text" bean property of a JLabel.
+JListSelectedItemCountProperty | Integer   | -         | Represents the number of selected items in a JList.
 JMenuItemPressedProperty       | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
+JTableRowCountProperty         | Integer   | -         | Represents the number of (view) rows in a JTable.
+JTableSelectedRowCountProperty | Integer   | -         | Represents the number of selected rows in a JTable.
+JTableSelectedRowIndexProperty | Integer   | -         | Represents the view index of the selected row in a JTable.
 JTextComponentEditableProperty | Boolean   | Boolean   | Represents the "editable" bean property of a text component (or a textfield, text area, etc.).
 JTextComponentTextProperty     | String    | String    | Represents the contents of the document of a text component (or a textfield, text area, etc.).
 JToggleButtonPressedProperty   | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
