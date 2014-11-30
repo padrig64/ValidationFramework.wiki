@@ -26,7 +26,7 @@ The ValidationFramework provides facilities to implement the complete validation
 
 Additionally, the ValidationFramework provides the following concepts:
 
- 1. **Properties**: they are readable and/or writable entities that can be used in a binding mechanism to help in implementing dynamic conditional logic (for instance, enabling/disabling components whenever some properties change, changing the value of components based on some other properties, etc.).
+ 1. **Properties**: they are observable values, sets, lists and maps that can be used in a binding mechanism to help in implementing dynamic conditional logic (for instance, enabling/disabling components whenever some properties change, changing the value of components based on some other properties, etc.).
  1. **Transformers**: they transform data on-demand (for instance, casting, calling toString(), unit conversion, etc.), and can be used to transform the input and/or output of data providers, rules, result handlers and properties.
 
 # Documentation
