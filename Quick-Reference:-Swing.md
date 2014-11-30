@@ -121,47 +121,48 @@ Properties can be used for many purposes, including the implementation of condit
 
 Here is a list of all concrete properties available in the [validationframework-swing] (https://github.com/padrig64/ValidationFramework/tree/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing) module:
 
-Property                       | Read      | Write     | Description
--------------------------------|-----------|-----------|--------------------------------------------------
-AbstractComponentProperty      | <T>       | <T>       | Abstraction of a property representing a bean property of a component that can be monitored using a PropertyChangeListener.
-ActionProperty                 | <T>       | <T>       | Represents a specified bean property of an action that can be monitored using a PropertyChangeListener.
-ButtonPressedProperty          | Boolean   | -         | Represents the "pressed" state of an AbstractButton.
-ComponentBackgroundProperty    | Color     | Color     | Represents the "background" bean property of a Component.
-ComponentEnabledProperty       | Boolean   | Boolean   | Represents the "enabled" bean property of a Component.
-ComponentFocusedProperty       | Boolean   | -         | Represents the focused state of a Component.
-ComponentForegroundProperty    | Color     | Color     | Represents the "foreground" bean property of a Component.
-ComponentLocationProperty      | Point     | -         | Represents the location of a Component relatively to its parent.
-ComponentMaximumSizeProperty   | Dimension | Dimension | Represents the maximum size of a Component.
-ComponentMinimumSizeProperty   | Dimension | Dimension | Represents the minimum size of a Component.
-ComponentPreferredSizeProperty | Dimension | Dimension | Represents the preferred size of a Component.
-ComponentRolloverProperty      | Boolean   | -         | Represents the (mouse) rollover state of a Component.
-ComponentSizeProperty          | Dimension | Dimension | Represents the current size of a Component.
-ComponentVisibleProperty       | Boolean   | Boolean   | Represents the "visible" bean property of a Component.
-JButtonIconProperty            | Icon      | Icon      | Represents the "icon" bean property of a JButton.
-JButtonMnemonicProperty        | Integer   | Integer   | Represents the "mnemonic" bean property of a JButton.
-JButtonPressedProperty         | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
-JButtonTextProperty            | String    | String    | Represents the "text" bean property of a JButton.
-JComboBoxSelectedIndexProperty | Integer   | Integer   | Represents the selected index of a JComboBox.
-JComboBoxSelectedValueProperty | Integer   | Integer   | Represents the selected value/item of a JComboBox.
-JDialogTitleProperty           | String    | String    | Represents the "title" bean property of a JDialog.
-JFormattedTextFieldProperty    | Object    | Object    | Represents the "value" bean property of a JFormattedTextField.
-JFrameTitleProperty            | String    | String    | Represents the "title" bean property of a JFrame.
-JLabelIconProperty             | Icon      | Icon      | Represents the "icon" bean property of a JLabel.
-JLabelTextProperty             | String    | String    | Represents the "text" bean property of a JLabel.
-JListSelectedItemCountProperty | Integer   | -         | Represents the number of selected items in a JList.
-JMenuItemPressedProperty       | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
-JTableRowCountProperty         | Integer   | -         | Represents the number of (view) rows in a JTable.
-JTableSelectedRowCountProperty | Integer   | -         | Represents the number of selected rows in a JTable.
-JTableSelectedRowIndexProperty | Integer   | -         | Represents the view index of the selected row in a JTable.
-JTextComponentEditableProperty | Boolean   | Boolean   | Represents the "editable" bean property of a text component (or a textfield, text area, etc.).
-JTextComponentTextProperty     | String    | String    | Represents the contents of the document of a text component (or a textfield, text area, etc.).
-JToggleButtonPressedProperty   | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
-JToggleButtonSelectedProperty  | Boolean   | Boolean   | Represents the "selected" bean property of a toggle button (or a JCheckBox, JRadioButton, JToggleButton).
-JComponentToolTipTextProperty  | String    | String    | Represents the "toolTipText" bean property of a JComponent.
-SimpleColorProperty            | Color     | Color     | SimpleProperty having a Color value.
-SimpleFontProperty             | Font      | Font      | SimpleProperty having a Font value.
-SimpleIconProperty             | Icon      | Icon      | SimpleProperty having a Icon value.
-WindowResizableProperty        | Boolean   | Boolean   | Represents the "resizable" bean property of a Window.
+Property                        | Read      | Write     | Description
+--------------------------------|-----------|-----------|-------------------------------------------------
+AbstractComponentProperty       | <T>       | <T>       | Abstraction of a property representing a bean property of a component that can be monitored using a PropertyChangeListener.
+ActionProperty                  | <T>       | <T>       | Represents a specified bean property of an action that can be monitored using a PropertyChangeListener.
+ButtonPressedProperty           | Boolean   | -         | Represents the "pressed" state of an AbstractButton.
+ComponentBackgroundProperty     | Color     | Color     | Represents the "background" bean property of a Component.
+ComponentEnabledProperty        | Boolean   | Boolean   | Represents the "enabled" bean property of a Component.
+ComponentFocusedProperty        | Boolean   | -         | Represents the focused state of a Component.
+ComponentForegroundProperty     | Color     | Color     | Represents the "foreground" bean property of a Component.
+ComponentLocationProperty       | Point     | -         | Represents the location of a Component relatively to its parent.
+ComponentMaximumSizeProperty    | Dimension | Dimension | Represents the maximum size of a Component.
+ComponentMinimumSizeProperty    | Dimension | Dimension | Represents the minimum size of a Component.
+ComponentPreferredSizeProperty  | Dimension | Dimension | Represents the preferred size of a Component.
+ComponentRolloverProperty       | Boolean   | -         | Represents the (mouse) rollover state of a Component.
+ComponentSizeProperty           | Dimension | Dimension | Represents the current size of a Component.
+ComponentVisibleProperty        | Boolean   | Boolean   | Represents the "visible" bean property of a Component.
+JButtonIconProperty             | Icon      | Icon      | Represents the "icon" bean property of a JButton.
+JButtonMnemonicProperty         | Integer   | Integer   | Represents the "mnemonic" bean property of a JButton.
+JButtonPressedProperty          | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
+JButtonTextProperty             | String    | String    | Represents the "text" bean property of a JButton.
+JComboBoxSelectedIndexProperty  | Integer   | Integer   | Represents the selected index of a JComboBox.
+JComboBoxSelectedValueProperty  | Integer   | Integer   | Represents the selected value/item of a JComboBox.
+JDialogTitleProperty            | String    | String    | Represents the "title" bean property of a JDialog.
+JFormattedTextFieldProperty     | Object    | Object    | Represents the "value" bean property of a JFormattedTextField.
+JFrameTitleProperty             | String    | String    | Represents the "title" bean property of a JFrame.
+JLabelIconProperty              | Icon      | Icon      | Represents the "icon" bean property of a JLabel.
+JLabelDisplayedMnemonicProperty | Integer   | Integer   | Represents the "displayedMnemonic" bean property of a JLabel.
+JLabelTextProperty              | String    | String    | Represents the "text" bean property of a JLabel.
+JListSelectedItemCountProperty  | Integer   | -         | Represents the number of selected items in a JList.
+JMenuItemPressedProperty        | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
+JTableRowCountProperty          | Integer   | -         | Represents the number of (view) rows in a JTable.
+JTableSelectedRowCountProperty  | Integer   | -         | Represents the number of selected rows in a JTable.
+JTableSelectedRowIndexProperty  | Integer   | -         | Represents the view index of the selected row in a JTable.
+JTextComponentEditableProperty  | Boolean   | Boolean   | Represents the "editable" bean property of a text component (or a textfield, text area, etc.).
+JTextComponentTextProperty      | String    | String    | Represents the contents of the document of a text component (or a textfield, text area, etc.).
+JToggleButtonPressedProperty    | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
+JToggleButtonSelectedProperty   | Boolean   | Boolean   | Represents the "selected" bean property of a toggle button (or a JCheckBox, JRadioButton, JToggleButton).
+JComponentToolTipTextProperty   | String    | String    | Represents the "toolTipText" bean property of a JComponent.
+SimpleColorProperty             | Color     | Color     | SimpleProperty having a Color value.
+SimpleFontProperty              | Font      | Font      | SimpleProperty having a Font value.
+SimpleIconProperty              | Icon      | Icon      | SimpleProperty having a Icon value.
+WindowResizableProperty         | Boolean   | Boolean   | Represents the "resizable" bean property of a Window.
 
 # Transformers
 
