@@ -124,6 +124,7 @@ Here is a list of all concrete properties available in the [validationframework-
 Property                       | Read      | Write     | Description
 -------------------------------|-----------|-----------|--------------------------------------------------
 AbstractComponentProperty      | <T>       | <T>       | Abstraction of a property representing a bean property of a component that can be monitored using a PropertyChangeListener.
+ActionProperty                 | <T>       | <T>       | Represents a specified bean property of an action that can be monitored using a PropertyChangeListener.
 ButtonPressedProperty          | Boolean   | -         | Represents the "pressed" state of an AbstractButton.
 ComponentBackgroundProperty    | Color     | Color     | Represents the "background" bean property of a Component.
 ComponentEnabledProperty       | Boolean   | Boolean   | Represents the "enabled" bean property of a Component.
@@ -137,6 +138,7 @@ ComponentRolloverProperty      | Boolean   | -         | Represents the (mouse) 
 ComponentSizeProperty          | Dimension | Dimension | Represents the current size of a Component.
 ComponentVisibleProperty       | Boolean   | Boolean   | Represents the "visible" bean property of a Component.
 JButtonIconProperty            | Icon      | Icon      | Represents the "icon" bean property of a JButton.
+JButtonMnemonicProperty        | Integer   | Integer   | Represents the "mnemonic" bean property of a JButton.
 JButtonPressedProperty         | Boolean   | -         | Same as ButtonPressedProperty and provided for convenience.
 JButtonTextProperty            | String    | String    | Represents the "text" bean property of a JButton.
 JComboBoxSelectedIndexProperty | Integer   | Integer   | Represents the selected index of a JComboBox.
