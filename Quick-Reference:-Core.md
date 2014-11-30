@@ -119,6 +119,7 @@ SimpleMapProperty                    | \<T\>           | \<T\>     | Simple impl
 SimpleNumberProperty                 | Number          | Number    | SimpleProperty having a Number value.
 SimpleObjectProperty                 | Object          | Object    | SimpleProperty having an Object value.
 SimpleProperty                       | \<T\>           | \<T\>     | Simple implementation of a property that is both readable and writable.
+SimpleSetProperty                    | \<T\>           | \<T\>     | Simple implementation of set property that is both readable and writable.
 SimpleShortProperty                  | Short           | Short     | SimpleProperty having a Short value.
 SimpleStringProperty                 | String          | String    | SimpleProperty having a String value.
 
@@ -155,3 +156,4 @@ NumberToShortTransformer              | Number                | Short           
 OrBooleanAggregator                   | Collection\<Boolean\> | Boolean         | Performs the OR operation with all input booleans of the collection.
 ParseTransformer                      | String                | \<O\>           | Uses a Format object to parse the input string and return the parsed object.
 ToStringTransformer                   | \<I\>                 | String          | Uses the toString() method of the input object of type \<I\>.
+TrimTransformer                       | String                | String          | Uses the trim() method of the input string.
