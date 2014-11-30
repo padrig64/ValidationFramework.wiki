@@ -99,9 +99,11 @@ Property                             | Read            | Write     | Description
 AbstractReadableProperty             | \<R\>           | -         | Convenient abstract implementation of an inhibitable readable property.
 AbstractReadableListProperty         | \<R\>           | -         | Convenient abstract implementation of a readable list property.
 AbstractReadableMapProperty          | \<R\>           | -         | Convenient abstract implementation of a readable map property.
+AbstractReadableSetProperty          | \<R\>           | -         | Convenient abstract implementation of a readable set property.
 AbstractReadableWritableProperty     | \<R\>           | \<W\>     | Convenient abstract implementation of an inhibitable property that is both readable and writable.
 AbstractReadableWritableListProperty | \<R\>           | \<W\>     | Convenient abstract implementation of a list property that is both readable and writable.
 AbstractReadableWritableMapProperty  | \<R\>           | \<W\>     | Convenient abstract implementation of a map property that is both readable and writable.
+AbstractReadableWritableSetProperty  | \<R\>           | \<W\>     | Convenient abstract implementation of a set property that is both readable and writable.
 CompositeReadableProperty            | Collection\<R\> | -         | Property encapsulating other readable properties having values of a same type.
 CompositeWritableProperty            | -               | \<W\>     | Property encapsulating other writable properties having values of a same type.
 NegateBooleanPropertyWrapper         | Boolean         | -         | Wrapper to negate a boolean property.
