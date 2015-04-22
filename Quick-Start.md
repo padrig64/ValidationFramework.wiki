@@ -18,7 +18,7 @@ If you are using Maven and have access to the internet from your development env
     <version>FILL_IT_IN</version>
 </dependency>
 
-<!-- If you are using JavaFX (for Java 7 and up) -->
+<!-- If you are using JavaFX (for Java 8 and up) -->
 <dependency>
     <groupId>com.google.code.validationframework</groupId>
     <artifactId>validationframework-javafx</artifact>
