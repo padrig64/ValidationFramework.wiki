@@ -19,6 +19,8 @@ Concrete implementations of the AbstractComponentDecoration class must implement
 * getHeight(): returns the decoration height in pixels;
 * paint(Graphics): paints the decoration on the specified Graphics context. Note that coordinates (0,0) correspond to the top left corner of the decoration, not the decorated component.
 
+In addition to that, the followDecoratedComponent() method can be called whenever conditions have changed and the decoration needs to be realigned, resized and repainted.
+
 # Anchored location
 
 The location of the decoration is made more dynamic by nature, using an [AnchorLink](https://github.com/padrig64/ValidationFramework/blob/master/validationframework-swing/src/main/java/com/google/code/validationframework/swing/decoration/anchor/AnchorLink.java) passed in the constructor or setAnchorLink(AnchorLink) method.
