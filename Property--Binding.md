@@ -37,7 +37,10 @@ Binder.read(readableProperty).write(writableProperty);
 
 Slaving a writable property to a readable property after transforming it can be done as follows:
 ```java
-Binder.read(readableProperty).transform(transformer1).transform(transformer2).write(writableProperty);
+Binder.read(readableProperty)
+      .transform(transformer1)
+      .transform(transformer2)
+      .write(writableProperty);
 ```
 
 Slaving several writable properties to a readable property can be done as follows:
@@ -47,7 +50,9 @@ Binder.read(readableProperty).write(writableProperty1, writableProperty2);
 
 Slaving a writable property to several readable properties after combining them can be done as follows:
 ```java
-Binder.read(readableProperty1, readableProperty3).transform(aggregator).write(writableProperty);
+Binder.read(readableProperty1, readableProperty3)
+      .transform(aggregator)
+      .write(writableProperty);
 ```
 
 Refer to the source code for more information on what is available in the [API package](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/api/property).
