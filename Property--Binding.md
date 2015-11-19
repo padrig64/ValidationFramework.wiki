@@ -24,6 +24,8 @@ Properties implement the `ReadableProperty` interface, the `WritableProperty` in
 
 The `ReadableProperty` interface allows to add `ValueChangeListener`s and to get the property value. The `WritableProperty` interface allows to set the property value.
 
+## Direct binding
+
 The `Binder` utility class allows you to simply slave one or several properties to one or several properties, possibly transforming their values. The transformation is done by specifying a `Transformer` or a series of `Transformer`s. Refer to the Quick Reference pages of this Wiki for more information on `Transformer`s.
 
 Here are some examples of usage.
@@ -49,6 +51,12 @@ Binder.read(readableProperty1, readableProperty3).transform(aggregator).write(wr
 ```
 
 Refer to the source code for more information on what is available in the [API package](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/api/property).
+
+## Wrapping
+
+Currently proposed as an experimental feature, property binding by wrapping will allow you to compose and transform properties in an easy and extensible way.
+
+More information will come soon.
 
 # Base support
 
