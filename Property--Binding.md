@@ -92,4 +92,4 @@ However, convenient property wrappers may be provided in the ValidationFramework
 
 # Use in validators
 
-Property support will soon be added to the validator builders, such as the `GeneralValidatorBuilder`, what will allow you to use properties as trigger (any readable property), data provider (any readable property), rule (any readable/writable property), result handler (any writable property), or even transformers (any readable/writable property).
+The use of properties is supported by the `GeneralValidatorBuilder`. Any readable property can be used as a trigger and/or a data provider. Any readable-writable property can be used as a rule. And any writable property can be used as a result handler.
