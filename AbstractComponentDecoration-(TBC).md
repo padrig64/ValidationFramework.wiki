@@ -2,7 +2,7 @@ This page introduces the [AbstractComponentDecoration](https://github.com/padrig
 
 # General information
 
-It provides similar functionality to the [AbstractComponentDecorator](http://sourceforge.net/p/furbelow/code/) described on [The Rabbit Hole blog](http://rabbit-hole.blogspot.nl/2006/04/decoratingoverpainting-swing.html).
+It provides similar functionality to the [AbstractComponentDecorator](http://sourceforge.net/p/furbelow/code/HEAD/tree/trunk/src/furbelow/) described on [The Rabbit Hole blog](http://rabbit-hole.blogspot.nl/2006/04/decoratingoverpainting-swing.html).
 
 However, the AbstractComponentDecoration is provided under a more permissive [license](https://raw.github.com/padrig64/ValidationFramework/master/LICENSE.txt).
 
