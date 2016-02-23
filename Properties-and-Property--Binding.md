@@ -39,6 +39,8 @@ So a property that is only writable is not observable.
 
 The property binding API of the ValidationFramework can be seen as a flow: whenever the value of a property changes, the value is read from the property, possibly transformed one or several times, and finally written to another property.
 
+The binding API enforces strong typing. So it is not possible to slave a property holding a Boolean value to a property holding a String without transforming the value explicitly.
+
 Note that it is possible to bind properties in both directions.
 
 Also, it is possible to slave a single property to a collection of properties, to slave several properties to a single property, and to slave several properties to several other properties.
@@ -96,13 +98,22 @@ Binder.read(readableProperty1, readableProperty3)
       .write(writableProperty);
 ```
 
-Refer to the source code for more information on what is available in the [API package](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/api/property).
+Please refer to the [API source code](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/api/property) and its Javadoc for more information.
 
-## Wrapping
+## Binding by wrapping
 
 Currently proposed as an experimental feature, property binding by wrapping will allow you to compose and transform properties in an easy and extensible way.
 
-More information will come soon.
+The ValidationFramework will provide builders to compose properties out of other properties, using various operators, such as `and()`, `or()`, `not()`, `isEmpty()`, `toString()`, `multiply()`, etc.
+
+For example, the following will be possible:
+```java
+ReadableProperty<Boolean> loginAllowed = and(isNotEmpty(username),
+                                             isNotEmpty(password),
+                                             confirmed);
+```
+
+Binding by wrapping will be available starting from release 4.0.0.
 
 # Base support
 
@@ -118,7 +129,7 @@ Refer to the source code for more information on what is available in the [Base 
 
 # Swing support
 
-The Swing support package provides some common properties for Swing components. They can directly match the bean properties of the AWT/Swing components, for instance, `ComponentEnabledProperty`, `ComponentVisibleProperty`, `ForegroundProperty`, `DocumentTextProperty`, etc., or even be other properties, such as `ComponentRolloverProperty`, `ComponentFocusedProperty`.
+The Swing support package provides common properties for Swing components. They can directly match the bean properties of the AWT/Swing components, for instance, `ComponentEnabledProperty`, `ComponentVisibleProperty`, `ForegroundProperty`, `DocumentTextProperty`, etc., or even be other properties, such as `ComponentRolloverProperty`, `ComponentFocusedProperty`.
 
 This makes it easy to implement conditional logic in applications.
 
