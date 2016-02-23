@@ -31,7 +31,7 @@ A readable property:
 So a readable property is observable.
 
 A writable property:
-* only provides a setter method to set its value.
+* provides a setter method to set its value.
 
 So a property that is only writable is not observable.
 
@@ -47,13 +47,23 @@ Additionally, it is possible to add your own change listener on a property to pe
 
 ## Inhibition
 
-Finally, it is possible to inhibit the firing of change events. This can be particularly handy to avoid firing useless change events. For example: when setting the value of a property several times, where only the last change is actually relevant; or when adding several properties to a composite property (for instance, at initialization time) and only one change event that englobes all additions should be fired.
+Properties can be inhibited to prevent the firing of change events.
+
+This can be particularly handy to avoid firing useless change events. For example: when setting the value of a property several times, where only the last change is actually relevant; or when adding several properties to a composite property (for instance, at initialization time) and only one change event that englobes all additions should be fired.
+
+Inhibition is therefore meant to be temporary.
+
+Note that the ValidationFramework currently only supports inhibition on single-value properties, not only set properties, list properties or map properties.
 
 # API
 
-Properties implement the `ReadableProperty` interface, the `WritableProperty` interface, or both.
+Single-value properties implement the `ReadableProperty` interface, the `WritableProperty` interface, or both.
 
 The `ReadableProperty` interface allows to add `ValueChangeListener`s and to get the property value. The `WritableProperty` interface allows to set the property value.
+
+Similarly, set properties implement the `ReadableSetProperty` and/or `WritableSetProperty` interfaces; list properties implement the `ReadableListProperty` and/or `WritableListProperty` interfaces; and map properties implement the `ReadableMapProperty` and/or `WritableMapProperty` interfaces.
+
+Please refer to the source code and Javadoc for more information: https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/api/property
 
 ## Direct binding
 
