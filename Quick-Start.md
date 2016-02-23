@@ -51,7 +51,7 @@ The following examples show you how to quickly validate Swing components input u
 
 ## Validation of a single field
 
-Suppose you want to validate a single input field and make sure it does not empty:
+Suppose you want to validate a single input field and make sure it is not empty:
 ```java
 import static com.google.code.validationframework.base.validator.generalvalidator.dsl.GeneralValidatorBuilder.on;
 ...
