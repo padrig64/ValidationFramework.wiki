@@ -63,7 +63,7 @@ The `ReadableProperty` interface allows to add `ValueChangeListener`s and to get
 
 Similarly, set properties implement the `ReadableSetProperty` and/or `WritableSetProperty` interfaces; list properties implement the `ReadableListProperty` and/or `WritableListProperty` interfaces; and map properties implement the `ReadableMapProperty` and/or `WritableMapProperty` interfaces.
 
-Please refer to the source code and Javadoc for more information: https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/api/property
+Please refer to the [API source code](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/api/property) and its Javadoc for more information.
 
 ## Direct binding
 
