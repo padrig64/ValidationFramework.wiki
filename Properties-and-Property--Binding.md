@@ -4,9 +4,38 @@ This page briefly presents the property binding capability of the ValidationFram
 
 The proposed binding mechanism is somewhat similar to what JavaFX proposes: properties can be transformed, combined and slaved to other properties.
 
-The idea is not to replace or re-implement the whole mechanism of JavaFX, but rather to provide similar concepts in a very lightweight manner for non-JavaFX applications. Even though there are big differences with JavaFX property binding, this is particularly interesting for Swing applications to greatly reduce boilerplate code when adding listeners and reacting on events.
+The idea is not to replace or re-implement the whole mechanism of JavaFX, but rather to provide similar concepts in a very lightweight manner for non-JavaFX applications. Even though there are big differences with JavaFX property binding, this is particularly interesting for Swing applications to greatly reduce boilerplate code when adding event listeners and reacting on events.
+
+Properties and property binding will have a more prominent role in the ValidationFramework in the future, as they not only provide a convenient mechanism to perform validation, but more generally to implement the conditional logic of a user interface (e.g. enable login button only when username and password fields are filled in).
 
 # Concepts
+
+## Properties
+
+Properties can typically be seen as observable entities that are wrappers around one value or a collection of values.
+
+There four kinds of property:
+* Property: wrapper around a single value (any Object);
+* Set property: wrapper around a [Set](https://docs.oracle.com/javase/tutorial/collections/interfaces/set.html);
+* List property: wrapper around a [List](https://docs.oracle.com/javase/tutorial/collections/interfaces/list.html);
+* Map property: wrapper around a [Map](https://docs.oracle.com/javase/tutorial/collections/interfaces/map.html).
+
+## Readable and/or writable properties
+
+Actually, not all properties are observable. Properties can be readable, writable or both.
+
+A readable property:
+* provides a getter method to retrieve its value;
+* gives the possibility to add value change listeners to be notified whenever the value has changed (i.e. whenever a call to the getter would return a different value).
+
+So a readable property is observable.
+
+A writable property:
+* only provides a setter method to set its value.
+
+So a property that is only writable is not observable.
+
+## Binding
 
 The property binding API of the ValidationFramework can be seen as a flow: whenever the value of a property changes, the value is read from the property, possibly transformed one or several times, and finally written to another property.
 
@@ -15,6 +44,8 @@ Note that it is possible to bind properties in both directions.
 Also, it is possible to slave a single property to a collection of properties, to slave several properties to a single property, and to slave several properties to several other properties.
 
 Additionally, it is possible to add your own change listener on a property to perform an action if you want to do more than just setting the value of a slave property.
+
+## Inhibition
 
 Finally, it is possible to inhibit the firing of change events. This can be particularly handy to avoid firing useless change events. For example: when setting the value of a property several times, where only the last change is actually relevant; or when adding several properties to a composite property (for instance, at initialization time) and only one change event that englobes all additions should be fired.
 
