@@ -106,11 +106,11 @@ Currently proposed as an experimental feature, property binding by wrapping will
 
 The ValidationFramework will provide builders to compose properties out of other properties, using various operators, such as `and()`, `or()`, `not()`, `isEmpty()`, `toString()`, `multiply()`, etc.
 
-For example, the following will be possible:
+For example, the following construction will be possible:
 ```java
 ReadableProperty<Boolean> loginAllowed = and(isNotEmpty(username),
                                              isNotEmpty(password),
-                                             confirmed);
+                                             iConfirmTicked);
 ```
 
 Binding by wrapping will be available starting from release 4.0.0.
@@ -119,13 +119,13 @@ Binding by wrapping will be available starting from release 4.0.0.
 
 The provided binding framework proposes simple readable/writable properties for basic data types, such as the `SimpleBooleanProperty`, `SimpleStringProperty`, `SimpleIntegerProperty`, etc.
 
-These simple properties simple hold a value of the given type and that can be read and written.
+These simple properties hold a value of the given type and that can be read and written.
 
 Note that it is also possible to instantiate a simple property for your own data type using the `SimpleProperty<T>`.
 
 Furthermore, the base package also convenient composite readable and/or writable properties.
 
-Refer to the source code for more information on what is available in the [Base package](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base/property).
+Please refer to the [base package source code](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base/property) and its Javadoc for more information.
 
 # Swing support
 
