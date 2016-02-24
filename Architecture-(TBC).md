@@ -22,3 +22,15 @@ Other artifacts will be added in the future, for instance, a layer to support co
 * **validationframework.javafx**: Packaging containing implements related to JavaFX. Triggers based on properties and observable objects, data providers retrieving the value of properties, result handlers decorating nodes, etc., are examples of package contents.
 
 Please refer to the Javadoc for further package decomposition and documentation.
+
+# Core packages
+
+_TBC..._
+
+# Swing packages
+
+_TBC..._
+
+# JavaFX packages
+
+_TBC..._
