@@ -33,12 +33,12 @@ For example, the concrete implementation [IconComponentDecoration](https://githu
 
 # Dynamic size
 
-TBC
+_TBC..._
 
 # Input events handling
 
-TBC
+_TBC..._
 
 # Clipping
 
-TBC
+_TBC..._
