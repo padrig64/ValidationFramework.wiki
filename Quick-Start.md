@@ -147,7 +147,11 @@ collect(nameResultCollector)        // On any validation result of the name text
 initialTrigger.trigger();
 ```
 
-## Going further
+# Property-based conditional logic
+
+_TBC..._
+
+# Going further
 
 For more examples of input validation in Swing and JavaFX, you may check the [validationframework-demo](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-demo/src/main/java/com/google/code/validationframework/demo) module in the source code.
 
