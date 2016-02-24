@@ -147,7 +147,7 @@ collect(nameResultCollector)        // On any validation result of the name text
 initialTrigger.trigger();
 ```
 
-# Property-based conditional logic
+## Property-based conditional logic
 
 _TBC..._
 
