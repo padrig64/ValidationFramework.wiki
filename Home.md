@@ -32,9 +32,7 @@ Additionally, the ValidationFramework provides the following concepts:
 # Documentation
 
 * [Quick Start](https://github.com/padrig64/ValidationFramework/wiki/Quick-Start)
-* [Quick Reference: Core](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-Core)
-* [Quick Reference: Swing](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-Swing)
-* [Quick Reference: JavaFX](https://github.com/padrig64/ValidationFramework/wiki/Quick-Reference:-JavaFX)
+* [Properties and Binding](https://github.com/padrig64/ValidationFramework/wiki/Properties-and-Binding)
 * Javadoc: see Javadoc comments in [source code](https://github.com/padrig64/ValidationFramework/)
 * [Other Wiki pages](https://github.com/padrig64/ValidationFramework/wiki/_pages)
 
