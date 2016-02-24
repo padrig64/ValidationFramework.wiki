@@ -22,34 +22,3 @@ Other artifacts will be added in the future, for instance, a layer to support co
 * **validationframework.javafx**: Packaging containing implements related to JavaFX. Triggers based on properties and observable objects, data providers retrieving the value of properties, result handlers decorating nodes, etc., are examples of package contents.
 
 Please refer to the Javadoc for further package decomposition and documentation.
-
-# Core classes
-
-## Triggers
-[[images/CoreTriggers.class.png|Core triggers class diagram]]
-
-## Data providers
-[[images/CoreDataProviders.class.png|Core data providers class diagram]]
-
-## Rules
-TODO
-
-## Result handlers
-TODO
-
-## Validators
-TODO
-
-# Swing support classes
-
-## Triggers
-[[images/SwingTriggers.class.png|Swing triggers class diagram]]
-
-## Data providers
-[[images/SwingDataProviders.class.png|Swing data providers class diagram]]
-
-## Rules
-TODO
-
-## Result handlers
-TODO
