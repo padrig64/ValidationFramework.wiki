@@ -14,7 +14,7 @@ Properties and property binding will have a more prominent role in the Validatio
 
 Properties can typically be seen as observable entities that are wrappers around one value or a collection of values.
 
-There four kinds of property:
+The ValidationFramework provides four kinds of property:
 * Property: wrapper around a single value (any Object);
 * Set property: wrapper around a [Set](https://docs.oracle.com/javase/tutorial/collections/interfaces/set.html);
 * List property: wrapper around a [List](https://docs.oracle.com/javase/tutorial/collections/interfaces/list.html);
