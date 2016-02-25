@@ -123,7 +123,7 @@ These simple properties hold a value of the given type and that can be read and 
 
 Note that it is also possible to instantiate a simple property for your own data type using the `SimpleProperty<T>`.
 
-Furthermore, the base package also convenient composite readable and/or writable properties.
+Furthermore, the `base` package also contains convenient composite readable and/or writable properties.
 
 Please refer to the [base package source code](https://github.com/padrig64/ValidationFramework/tree/master/validationframework-core/src/main/java/com/google/code/validationframework/base/property) and its Javadoc for more information.
 
