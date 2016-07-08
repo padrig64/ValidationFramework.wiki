@@ -45,4 +45,4 @@ Additionally, the ValidationFramework provides the following concepts:
 
 # License
 
-The ValidationFramework is provided under the [Simplified BSD License (2-clause)](https://raw.github.com/padrig64/ValidationFramework/master/LICENSE.txt).
+The ValidationFramework is provided under the [Simplified BSD License (2-clause)](https://raw.githubusercontent.com/padrig64/ValidationFramework/master/LICENSE.md).
